@@ -18,7 +18,7 @@
         <link rel="prev" href="../05-modeling-space/">
       
       
-        <link rel="next" href="../07-modeling-concepts/">
+        <link rel="next" href="../07-knowledge-graphs/">
       
       
       <link rel="icon" href="../../img/favicon.ico">
@@ -26,7 +26,7 @@
     
     
       
-        <title>Chapter 6: Modeling Time - Graph Data Modeling</title>
+        <title>Modeling Time - Graph Data Modeling</title>
       
     
     
@@ -73,7 +73,7 @@
       
         <meta  property="og:type"  content="website" >
       
-        <meta  property="og:title"  content="Chapter 6: Modeling Time - Graph Data Modeling" >
+        <meta  property="og:title"  content="Modeling Time - Graph Data Modeling" >
       
         <meta  property="og:description"  content="An undergraduate college-level course on graph data modeling with AI. All content licensed Creative Commons ShareAlike Attribution Noncommercial" >
       
@@ -89,7 +89,7 @@
       
         <meta  name="twitter:card"  content="summary_large_image" >
       
-        <meta  name="twitter:title"  content="Chapter 6: Modeling Time - Graph Data Modeling" >
+        <meta  name="twitter:title"  content="Modeling Time - Graph Data Modeling" >
       
         <meta  name="twitter:description"  content="An undergraduate college-level course on graph data modeling with AI. All content licensed Creative Commons ShareAlike Attribution Noncommercial" >
       
@@ -114,7 +114,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#chapter-6-modeling-time" class="md-skip">
+        <a href="#modeling-time" class="md-skip">
           Skip to content
         </a>
       
@@ -149,7 +149,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Chapter 6: Modeling Time
+              Modeling Time
             
           </span>
         </div>
@@ -437,10 +437,6 @@
           
         
       
-        
-          
-        
-      
     
     
     
@@ -492,7 +488,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 1: Introduction to Graph Data Modeling
+    Introduction to Graph Data Modeling
   </span>
   
 
@@ -509,11 +505,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../02-concepts/" class="md-nav__link">
+      <a href="../02-graph-fundamentals/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 2: Graph Data Modeling Concepts
+    Graph Fundamentals
   </span>
   
 
@@ -534,7 +530,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 3: Modeling Customers
+    Modeling Customers
   </span>
   
 
@@ -555,7 +551,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 4: Modeling Products
+    Modeling Products
   </span>
   
 
@@ -576,7 +572,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 5: Modeling Space
+    Modeling Space
   </span>
   
 
@@ -606,7 +602,7 @@
           
   
   <span class="md-ellipsis">
-    Chapter 6: Modeling Time
+    Modeling Time
   </span>
   
 
@@ -617,7 +613,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 6: Modeling Time
+    Modeling Time
   </span>
   
 
@@ -639,122 +635,29 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#the-datetime-structure" class="md-nav__link">
+  <a href="#summary" class="md-nav__link">
     <span class="md-ellipsis">
-      The DateTime Structure
+      Summary
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#time-trees" class="md-nav__link">
+  <a href="#concepts-covered" class="md-nav__link">
     <span class="md-ellipsis">
-      Time Trees
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Time Trees">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#years" class="md-nav__link">
-    <span class="md-ellipsis">
-      Years
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#months" class="md-nav__link">
-    <span class="md-ellipsis">
-      Months
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#days" class="md-nav__link">
-    <span class="md-ellipsis">
-      Days
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#hours" class="md-nav__link">
-    <span class="md-ellipsis">
-      Hours
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#minutes" class="md-nav__link">
-    <span class="md-ellipsis">
-      Minutes
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#seconds" class="md-nav__link">
-    <span class="md-ellipsis">
-      Seconds
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#milliseconds" class="md-nav__link">
-    <span class="md-ellipsis">
-      Milliseconds
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#financial-time" class="md-nav__link">
-    <span class="md-ellipsis">
-      Financial Time
+      Concepts Covered
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#exceptions" class="md-nav__link">
+  <a href="#learning-objectives" class="md-nav__link">
     <span class="md-ellipsis">
-      Exceptions
+      Learning Objectives
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="Exceptions">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#daylight-savings-time" class="md-nav__link">
-    <span class="md-ellipsis">
-      Daylight Savings Time
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -774,11 +677,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../07-modeling-concepts/" class="md-nav__link">
+      <a href="../07-knowledge-graphs/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 7: Modeling Concepts
+    Knowledge Graphs and Concepts
   </span>
   
 
@@ -799,7 +702,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 8: Modeling Language
+    Modeling Language
   </span>
   
 
@@ -816,11 +719,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../09-modeling-fraud/" class="md-nav__link">
+      <a href="../09-fraud-detection/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 9: Modeling Fraud and Investigations
+    Fraud Detection
   </span>
   
 
@@ -837,11 +740,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../10-modeling-healthcare/" class="md-nav__link">
+      <a href="../10-healthcare-modeling/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 10: Modeling Healthcare
+    Healthcare Modeling
   </span>
   
 
@@ -862,7 +765,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 11: Entity Resolution
+    Entity Resolution
   </span>
   
 
@@ -883,7 +786,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 12: Digital Twins
+    Digital Twins
   </span>
   
 
@@ -900,11 +803,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../13-modeling-scenes/" class="md-nav__link">
+      <a href="../13-scene-graphs/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 13: Modeling Scenes
+    Scene Graphs
   </span>
   
 
@@ -925,7 +828,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 14: Modeling Business Rules
+    Modeling Rules
   </span>
   
 
@@ -946,7 +849,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 15: Modeling Code
+    Modeling Code
   </span>
   
 
@@ -963,11 +866,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../16-modeling-security-threats/" class="md-nav__link">
+      <a href="../16-security-threats/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 16: Modeling Security Threats
+    Security Threat Modeling
   </span>
   
 
@@ -984,11 +887,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../17-modeling-processes/" class="md-nav__link">
+      <a href="../17-process-events/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 17: Modeling Business Processes
+    Process and Event Modeling
   </span>
   
 
@@ -1005,11 +908,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../18-modeling-learning/" class="md-nav__link">
+      <a href="../18-learning-systems/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 18: Modeling Learning
+    Learning Systems
   </span>
   
 
@@ -1026,11 +929,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../19-modeling-causality/" class="md-nav__link">
+      <a href="../19-causality/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 19: Modeling Causality
+    Causality Modeling
   </span>
   
 
@@ -1047,11 +950,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../20-modeling-linage/" class="md-nav__link">
+      <a href="../20-lineage-provenance/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 20: Modeling Linage
+    Lineage and Provenance
   </span>
   
 
@@ -1072,7 +975,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 21: Modeling Metadata
+    Metadata Modeling
   </span>
   
 
@@ -1089,11 +992,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../22-modeling-supply-chains/" class="md-nav__link">
+      <a href="../22-supply-chains/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 22: Modeling Supply Chains
+    Supply Chain Modeling
   </span>
   
 
@@ -1110,11 +1013,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../23-bitemporal-modeling/" class="md-nav__link">
+      <a href="../23-bitemporal/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 23: Bitemporal Modeling
+    Bitemporal Modeling
   </span>
   
 
@@ -1131,11 +1034,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../24-advanced-topics/" class="md-nav__link">
+      <a href="../24-model-evolution/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 24: Advanced Topics
+    Model Evolution
   </span>
   
 
@@ -1152,11 +1055,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../25-model-evolution/" class="md-nav__link">
+      <a href="../25-brain-architecture/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 25: Model Evolution
+    Brain Architecture
   </span>
   
 
@@ -1173,32 +1076,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../26-brain/" class="md-nav__link">
+      <a href="../26-ai-futures/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 26: Modeling Intelligence: The Brain and Reference Frames
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../27-ai-futures/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Chapter 27: AI and the Future of World Models
+    AI and Graph Futures
   </span>
   
 
@@ -1210,6 +1092,61 @@
             
           </ul>
         </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../learning-graph/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Learning Graph
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
       
     </li>
   
@@ -1280,6 +1217,10 @@
   
     
     
+      
+        
+          
+        
       
         
           
@@ -1476,122 +1417,29 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#the-datetime-structure" class="md-nav__link">
+  <a href="#summary" class="md-nav__link">
     <span class="md-ellipsis">
-      The DateTime Structure
+      Summary
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#time-trees" class="md-nav__link">
+  <a href="#concepts-covered" class="md-nav__link">
     <span class="md-ellipsis">
-      Time Trees
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Time Trees">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#years" class="md-nav__link">
-    <span class="md-ellipsis">
-      Years
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#months" class="md-nav__link">
-    <span class="md-ellipsis">
-      Months
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#days" class="md-nav__link">
-    <span class="md-ellipsis">
-      Days
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#hours" class="md-nav__link">
-    <span class="md-ellipsis">
-      Hours
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#minutes" class="md-nav__link">
-    <span class="md-ellipsis">
-      Minutes
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#seconds" class="md-nav__link">
-    <span class="md-ellipsis">
-      Seconds
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#milliseconds" class="md-nav__link">
-    <span class="md-ellipsis">
-      Milliseconds
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#financial-time" class="md-nav__link">
-    <span class="md-ellipsis">
-      Financial Time
+      Concepts Covered
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#exceptions" class="md-nav__link">
+  <a href="#learning-objectives" class="md-nav__link">
     <span class="md-ellipsis">
-      Exceptions
+      Learning Objectives
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="Exceptions">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#daylight-savings-time" class="md-nav__link">
-    <span class="md-ellipsis">
-      Daylight Savings Time
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -1618,19 +1466,30 @@
   
 
 
-<h1 id="chapter-6-modeling-time">Chapter 6: Modeling Time</h1>
-<h2 id="the-datetime-structure">The DateTime Structure</h2>
-<h2 id="time-trees">Time Trees</h2>
-<h3 id="years">Years</h3>
-<h3 id="months">Months</h3>
-<h3 id="days">Days</h3>
-<h3 id="hours">Hours</h3>
-<h3 id="minutes">Minutes</h3>
-<h3 id="seconds">Seconds</h3>
-<h3 id="milliseconds">Milliseconds</h3>
-<h2 id="financial-time">Financial Time</h2>
-<h2 id="exceptions">Exceptions</h2>
-<h3 id="daylight-savings-time">Daylight Savings Time</h3>
+<h1 id="modeling-time">Modeling Time</h1>
+<h2 id="summary">Summary</h2>
+<p>This chapter explores how to model temporal data in graphs. We cover DateTime structures, time trees with year/month/day hierarchies, precision requirements, financial calendars, organizational calendars, and handling time exceptions like daylight savings.</p>
+<h2 id="concepts-covered">Concepts Covered</h2>
+<ol>
+<li>DateTime Structure</li>
+<li>Time Trees</li>
+<li>Year/Month/Day Hierarchy</li>
+<li>Hour/Minute/Second</li>
+<li>Millisecond Precision</li>
+<li>Financial Time</li>
+<li>Organization Calendar</li>
+<li>Time Exceptions</li>
+<li>Daylight Savings Time</li>
+</ol>
+<h2 id="learning-objectives">Learning Objectives</h2>
+<p>By the end of this chapter, students will be able to:</p>
+<ul>
+<li>Design time tree structures for temporal navigation</li>
+<li>Model date and time with appropriate precision levels</li>
+<li>Create organizational and financial calendars</li>
+<li>Handle time zones and daylight savings transitions</li>
+<li>Connect events and entities to temporal nodes</li>
+</ul>
 
 
 
@@ -1671,7 +1530,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../05-modeling-space/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Chapter 5: Modeling Space">
+          <a href="../05-modeling-space/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Modeling Space">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -1681,20 +1540,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Chapter 5: Modeling Space
+                Modeling Space
               </div>
             </div>
           </a>
         
         
           
-          <a href="../07-modeling-concepts/" class="md-footer__link md-footer__link--next" aria-label="Next: Chapter 7: Modeling Concepts">
+          <a href="../07-knowledge-graphs/" class="md-footer__link md-footer__link--next" aria-label="Next: Knowledge Graphs and Concepts">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Chapter 7: Modeling Concepts
+                Knowledge Graphs and Concepts
               </div>
             </div>
             <div class="md-footer__button md-icon">

@@ -15,10 +15,10 @@
         <link rel="canonical" href="https://dmccreary.github.io/graph-data-modeling-course/chapters/08-modeling-language/">
       
       
-        <link rel="prev" href="../07-modeling-concepts/">
+        <link rel="prev" href="../07-knowledge-graphs/">
       
       
-        <link rel="next" href="../09-modeling-fraud/">
+        <link rel="next" href="../09-fraud-detection/">
       
       
       <link rel="icon" href="../../img/favicon.ico">
@@ -26,7 +26,7 @@
     
     
       
-        <title>Chapter 8: Modeling Language - Graph Data Modeling</title>
+        <title>Modeling Language - Graph Data Modeling</title>
       
     
     
@@ -73,7 +73,7 @@
       
         <meta  property="og:type"  content="website" >
       
-        <meta  property="og:title"  content="Chapter 8: Modeling Language - Graph Data Modeling" >
+        <meta  property="og:title"  content="Modeling Language - Graph Data Modeling" >
       
         <meta  property="og:description"  content="An undergraduate college-level course on graph data modeling with AI. All content licensed Creative Commons ShareAlike Attribution Noncommercial" >
       
@@ -89,7 +89,7 @@
       
         <meta  name="twitter:card"  content="summary_large_image" >
       
-        <meta  name="twitter:title"  content="Chapter 8: Modeling Language - Graph Data Modeling" >
+        <meta  name="twitter:title"  content="Modeling Language - Graph Data Modeling" >
       
         <meta  name="twitter:description"  content="An undergraduate college-level course on graph data modeling with AI. All content licensed Creative Commons ShareAlike Attribution Noncommercial" >
       
@@ -114,7 +114,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#chapter-8-modeling-language" class="md-skip">
+        <a href="#modeling-language" class="md-skip">
           Skip to content
         </a>
       
@@ -149,7 +149,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Chapter 8: Modeling Language
+              Modeling Language
             
           </span>
         </div>
@@ -437,10 +437,6 @@
           
         
       
-        
-          
-        
-      
     
     
     
@@ -492,7 +488,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 1: Introduction to Graph Data Modeling
+    Introduction to Graph Data Modeling
   </span>
   
 
@@ -509,11 +505,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../02-concepts/" class="md-nav__link">
+      <a href="../02-graph-fundamentals/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 2: Graph Data Modeling Concepts
+    Graph Fundamentals
   </span>
   
 
@@ -534,7 +530,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 3: Modeling Customers
+    Modeling Customers
   </span>
   
 
@@ -555,7 +551,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 4: Modeling Products
+    Modeling Products
   </span>
   
 
@@ -576,7 +572,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 5: Modeling Space
+    Modeling Space
   </span>
   
 
@@ -597,7 +593,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 6: Modeling Time
+    Modeling Time
   </span>
   
 
@@ -614,11 +610,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../07-modeling-concepts/" class="md-nav__link">
+      <a href="../07-knowledge-graphs/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 7: Modeling Concepts
+    Knowledge Graphs and Concepts
   </span>
   
 
@@ -648,7 +644,7 @@
           
   
   <span class="md-ellipsis">
-    Chapter 8: Modeling Language
+    Modeling Language
   </span>
   
 
@@ -659,7 +655,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 8: Modeling Language
+    Modeling Language
   </span>
   
 
@@ -681,89 +677,29 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#natural-language-processing" class="md-nav__link">
+  <a href="#summary" class="md-nav__link">
     <span class="md-ellipsis">
-      Natural Language Processing
+      Summary
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#modeling-words" class="md-nav__link">
+  <a href="#concepts-covered" class="md-nav__link">
     <span class="md-ellipsis">
-      Modeling Words
+      Concepts Covered
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#modeling-sentences" class="md-nav__link">
+  <a href="#learning-objectives" class="md-nav__link">
     <span class="md-ellipsis">
-      Modeling Sentences
+      Learning Objectives
     </span>
   </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#modeling-paragraphs" class="md-nav__link">
-    <span class="md-ellipsis">
-      Modeling Paragraphs
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#modeling-documents" class="md-nav__link">
-    <span class="md-ellipsis">
-      Modeling Documents
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#document-processing-pipelines" class="md-nav__link">
-    <span class="md-ellipsis">
-      Document Processing Pipelines
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#case-study-wordnet" class="md-nav__link">
-    <span class="md-ellipsis">
-      Case Study: WordNet
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Case Study: WordNet">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#synonyms" class="md-nav__link">
-    <span class="md-ellipsis">
-      Synonyms
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#opposites" class="md-nav__link">
-    <span class="md-ellipsis">
-      Opposites
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -783,11 +719,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../09-modeling-fraud/" class="md-nav__link">
+      <a href="../09-fraud-detection/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 9: Modeling Fraud and Investigations
+    Fraud Detection
   </span>
   
 
@@ -804,11 +740,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../10-modeling-healthcare/" class="md-nav__link">
+      <a href="../10-healthcare-modeling/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 10: Modeling Healthcare
+    Healthcare Modeling
   </span>
   
 
@@ -829,7 +765,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 11: Entity Resolution
+    Entity Resolution
   </span>
   
 
@@ -850,7 +786,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 12: Digital Twins
+    Digital Twins
   </span>
   
 
@@ -867,11 +803,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../13-modeling-scenes/" class="md-nav__link">
+      <a href="../13-scene-graphs/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 13: Modeling Scenes
+    Scene Graphs
   </span>
   
 
@@ -892,7 +828,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 14: Modeling Business Rules
+    Modeling Rules
   </span>
   
 
@@ -913,7 +849,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 15: Modeling Code
+    Modeling Code
   </span>
   
 
@@ -930,11 +866,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../16-modeling-security-threats/" class="md-nav__link">
+      <a href="../16-security-threats/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 16: Modeling Security Threats
+    Security Threat Modeling
   </span>
   
 
@@ -951,11 +887,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../17-modeling-processes/" class="md-nav__link">
+      <a href="../17-process-events/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 17: Modeling Business Processes
+    Process and Event Modeling
   </span>
   
 
@@ -972,11 +908,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../18-modeling-learning/" class="md-nav__link">
+      <a href="../18-learning-systems/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 18: Modeling Learning
+    Learning Systems
   </span>
   
 
@@ -993,11 +929,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../19-modeling-causality/" class="md-nav__link">
+      <a href="../19-causality/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 19: Modeling Causality
+    Causality Modeling
   </span>
   
 
@@ -1014,11 +950,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../20-modeling-linage/" class="md-nav__link">
+      <a href="../20-lineage-provenance/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 20: Modeling Linage
+    Lineage and Provenance
   </span>
   
 
@@ -1039,7 +975,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 21: Modeling Metadata
+    Metadata Modeling
   </span>
   
 
@@ -1056,11 +992,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../22-modeling-supply-chains/" class="md-nav__link">
+      <a href="../22-supply-chains/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 22: Modeling Supply Chains
+    Supply Chain Modeling
   </span>
   
 
@@ -1077,11 +1013,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../23-bitemporal-modeling/" class="md-nav__link">
+      <a href="../23-bitemporal/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 23: Bitemporal Modeling
+    Bitemporal Modeling
   </span>
   
 
@@ -1098,11 +1034,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../24-advanced-topics/" class="md-nav__link">
+      <a href="../24-model-evolution/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 24: Advanced Topics
+    Model Evolution
   </span>
   
 
@@ -1119,11 +1055,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../25-model-evolution/" class="md-nav__link">
+      <a href="../25-brain-architecture/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 25: Model Evolution
+    Brain Architecture
   </span>
   
 
@@ -1140,32 +1076,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../26-brain/" class="md-nav__link">
+      <a href="../26-ai-futures/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 26: Modeling Intelligence: The Brain and Reference Frames
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../27-ai-futures/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Chapter 27: AI and the Future of World Models
+    AI and Graph Futures
   </span>
   
 
@@ -1177,6 +1092,61 @@
             
           </ul>
         </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../learning-graph/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Learning Graph
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
       
     </li>
   
@@ -1247,6 +1217,10 @@
   
     
     
+      
+        
+          
+        
       
         
           
@@ -1443,89 +1417,29 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#natural-language-processing" class="md-nav__link">
+  <a href="#summary" class="md-nav__link">
     <span class="md-ellipsis">
-      Natural Language Processing
+      Summary
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#modeling-words" class="md-nav__link">
+  <a href="#concepts-covered" class="md-nav__link">
     <span class="md-ellipsis">
-      Modeling Words
+      Concepts Covered
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#modeling-sentences" class="md-nav__link">
+  <a href="#learning-objectives" class="md-nav__link">
     <span class="md-ellipsis">
-      Modeling Sentences
+      Learning Objectives
     </span>
   </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#modeling-paragraphs" class="md-nav__link">
-    <span class="md-ellipsis">
-      Modeling Paragraphs
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#modeling-documents" class="md-nav__link">
-    <span class="md-ellipsis">
-      Modeling Documents
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#document-processing-pipelines" class="md-nav__link">
-    <span class="md-ellipsis">
-      Document Processing Pipelines
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#case-study-wordnet" class="md-nav__link">
-    <span class="md-ellipsis">
-      Case Study: WordNet
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Case Study: WordNet">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#synonyms" class="md-nav__link">
-    <span class="md-ellipsis">
-      Synonyms
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#opposites" class="md-nav__link">
-    <span class="md-ellipsis">
-      Opposites
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
@@ -1552,16 +1466,34 @@
   
 
 
-<h1 id="chapter-8-modeling-language">Chapter 8: Modeling Language</h1>
-<h2 id="natural-language-processing">Natural Language Processing</h2>
-<h2 id="modeling-words">Modeling Words</h2>
-<h2 id="modeling-sentences">Modeling Sentences</h2>
-<h2 id="modeling-paragraphs">Modeling Paragraphs</h2>
-<h2 id="modeling-documents">Modeling Documents</h2>
-<h2 id="document-processing-pipelines">Document Processing Pipelines</h2>
-<h2 id="case-study-wordnet">Case Study: WordNet</h2>
-<h3 id="synonyms">Synonyms</h3>
-<h3 id="opposites">Opposites</h3>
+<h1 id="modeling-language">Modeling Language</h1>
+<h2 id="summary">Summary</h2>
+<p>This chapter covers how to model language and text in graphs. We explore word-level modeling with WordNet, NLP techniques for entity extraction, document modeling at sentence, paragraph, and document levels, and linguistic relationships like synonyms and antonyms.</p>
+<h2 id="concepts-covered">Concepts Covered</h2>
+<ol>
+<li>Language in Graphs</li>
+<li>Words in Graphs</li>
+<li>WordNet</li>
+<li>NLP Basics</li>
+<li>Entity Extraction</li>
+<li>Sentence Modeling</li>
+<li>Paragraph Modeling</li>
+<li>Document Modeling</li>
+<li>Document Pipelines</li>
+<li>Synonyms</li>
+<li>Synonym Rings</li>
+<li>Antonyms</li>
+</ol>
+<h2 id="learning-objectives">Learning Objectives</h2>
+<p>By the end of this chapter, students will be able to:</p>
+<ul>
+<li>Model words and their relationships using graph structures</li>
+<li>Apply NLP techniques to extract entities from text</li>
+<li>Design document models at multiple granularity levels</li>
+<li>Build document processing pipelines with graph outputs</li>
+<li>Implement synonym rings and antonym relationships</li>
+<li>Connect WordNet concepts to domain-specific models</li>
+</ul>
 
 
 
@@ -1602,7 +1534,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../07-modeling-concepts/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Chapter 7: Modeling Concepts">
+          <a href="../07-knowledge-graphs/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Knowledge Graphs and Concepts">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -1612,20 +1544,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Chapter 7: Modeling Concepts
+                Knowledge Graphs and Concepts
               </div>
             </div>
           </a>
         
         
           
-          <a href="../09-modeling-fraud/" class="md-footer__link md-footer__link--next" aria-label="Next: Chapter 9: Modeling Fraud and Investigations">
+          <a href="../09-fraud-detection/" class="md-footer__link md-footer__link--next" aria-label="Next: Fraud Detection">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Chapter 9: Modeling Fraud and Investigations
+                Fraud Detection
               </div>
             </div>
             <div class="md-footer__button md-icon">

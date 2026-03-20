@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="An undergraduate college-level course on graph data modeling with AI. All content licensed Creative Commons ShareAlike Attribution Noncommercial">
+        <meta name="description" content="Learn how to model products in graph databases including taxonomies, embeddings, reviews, and fraud detection">
       
       
         <meta name="author" content="Dan McCreary">
@@ -26,7 +26,7 @@
     
     
       
-        <title>Chapter 4: Modeling Products - Graph Data Modeling</title>
+        <title>Modeling Products - Graph Data Modeling</title>
       
     
     
@@ -73,9 +73,9 @@
       
         <meta  property="og:type"  content="website" >
       
-        <meta  property="og:title"  content="Chapter 4: Modeling Products - Graph Data Modeling" >
+        <meta  property="og:title"  content="Modeling Products - Graph Data Modeling" >
       
-        <meta  property="og:description"  content="An undergraduate college-level course on graph data modeling with AI. All content licensed Creative Commons ShareAlike Attribution Noncommercial" >
+        <meta  property="og:description"  content="Learn how to model products in graph databases including taxonomies, embeddings, reviews, and fraud detection" >
       
         <meta  property="og:image"  content="https://dmccreary.github.io/graph-data-modeling-course/assets/images/social/chapters/04-modeling-products/index.png" >
       
@@ -89,9 +89,9 @@
       
         <meta  name="twitter:card"  content="summary_large_image" >
       
-        <meta  name="twitter:title"  content="Chapter 4: Modeling Products - Graph Data Modeling" >
+        <meta  name="twitter:title"  content="Modeling Products - Graph Data Modeling" >
       
-        <meta  name="twitter:description"  content="An undergraduate college-level course on graph data modeling with AI. All content licensed Creative Commons ShareAlike Attribution Noncommercial" >
+        <meta  name="twitter:description"  content="Learn how to model products in graph databases including taxonomies, embeddings, reviews, and fraud detection" >
       
         <meta  name="twitter:image"  content="https://dmccreary.github.io/graph-data-modeling-course/assets/images/social/chapters/04-modeling-products/index.png" >
       
@@ -114,7 +114,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#chapter-4-modeling-products" class="md-skip">
+        <a href="#modeling-products" class="md-skip">
           Skip to content
         </a>
       
@@ -149,7 +149,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Chapter 4: Modeling Products
+              Modeling Products
             
           </span>
         </div>
@@ -437,10 +437,6 @@
           
         
       
-        
-          
-        
-      
     
     
     
@@ -492,7 +488,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 1: Introduction to Graph Data Modeling
+    Introduction to Graph Data Modeling
   </span>
   
 
@@ -509,11 +505,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../02-concepts/" class="md-nav__link">
+      <a href="../02-graph-fundamentals/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 2: Graph Data Modeling Concepts
+    Graph Fundamentals
   </span>
   
 
@@ -534,7 +530,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 3: Modeling Customers
+    Modeling Customers
   </span>
   
 
@@ -564,7 +560,7 @@
           
   
   <span class="md-ellipsis">
-    Chapter 4: Modeling Products
+    Modeling Products
   </span>
   
 
@@ -575,7 +571,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 4: Modeling Products
+    Modeling Products
   </span>
   
 
@@ -597,54 +593,792 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#product-lists" class="md-nav__link">
+  <a href="#summary" class="md-nav__link">
     <span class="md-ellipsis">
-      Product Lists
+      Summary
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#product-groupings" class="md-nav__link">
+  <a href="#concepts-covered" class="md-nav__link">
     <span class="md-ellipsis">
-      Product Groupings
+      Concepts Covered
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#product-taxonomies" class="md-nav__link">
+  <a href="#learning-objectives" class="md-nav__link">
     <span class="md-ellipsis">
-      Product Taxonomies
+      Learning Objectives
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#multiple-taxonomies" class="md-nav__link">
+  <a href="#introduction-why-products-are-the-heart-of-e-commerce-graphs" class="md-nav__link">
     <span class="md-ellipsis">
-      Multiple Taxonomies
+      Introduction: Why Products Are the Heart of E-Commerce Graphs
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#product-classification-tools" class="md-nav__link">
+  <a href="#product-lists-the-foundation-of-product-modeling" class="md-nav__link">
     <span class="md-ellipsis">
-      Product Classification Tools
+      Product Lists: The Foundation of Product Modeling
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Product Lists: The Foundation of Product Modeling">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-makes-a-product-node" class="md-nav__link">
+    <span class="md-ellipsis">
+      What Makes a Product Node?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#creating-your-first-product-nodes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Creating Your First Product Nodes
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Creating Your First Product Nodes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-basic-product-node-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Basic Product Node Structure
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#product-groupings-organizing-products-into-collections" class="md-nav__link">
+    <span class="md-ellipsis">
+      Product Groupings: Organizing Products into Collections
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Product Groupings: Organizing Products into Collections">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#types-of-product-groupings" class="md-nav__link">
+    <span class="md-ellipsis">
+      Types of Product Groupings
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modeling-groupings-as-nodes-vs-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      Modeling Groupings as Nodes vs Properties
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Modeling Groupings as Nodes vs Properties">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-product-grouping-relationships" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Product Grouping Relationships
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#product-taxonomies-building-hierarchical-classification-systems" class="md-nav__link">
+    <span class="md-ellipsis">
+      Product Taxonomies: Building Hierarchical Classification Systems
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Product Taxonomies: Building Hierarchical Classification Systems">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-power-of-hierarchical-classification" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Power of Hierarchical Classification
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modeling-taxonomies-with-graph-relationships" class="md-nav__link">
+    <span class="md-ellipsis">
+      Modeling Taxonomies with Graph Relationships
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#taxonomy-depth-considerations" class="md-nav__link">
+    <span class="md-ellipsis">
+      Taxonomy Depth Considerations
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Taxonomy Depth Considerations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-product-taxonomy-tree" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Product Taxonomy Tree
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#multiple-taxonomies-when-one-classification-isnt-enough" class="md-nav__link">
+    <span class="md-ellipsis">
+      Multiple Taxonomies: When One Classification Isn't Enough
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Multiple Taxonomies: When One Classification Isn't Enough">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-multiple-taxonomies-matter" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why Multiple Taxonomies Matter
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#implementing-multiple-taxonomies" class="md-nav__link">
+    <span class="md-ellipsis">
+      Implementing Multiple Taxonomies
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Implementing Multiple Taxonomies">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-multiple-overlapping-taxonomies" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Multiple Overlapping Taxonomies
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#classification-tools-ai-powered-product-categorization" class="md-nav__link">
+    <span class="md-ellipsis">
+      Classification Tools: AI-Powered Product Categorization
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Classification Tools: AI-Powered Product Categorization">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#traditional-rule-based-classification" class="md-nav__link">
+    <span class="md-ellipsis">
+      Traditional Rule-Based Classification
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#machine-learning-classification" class="md-nav__link">
+    <span class="md-ellipsis">
+      Machine Learning Classification
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#graph-enhanced-classification" class="md-nav__link">
+    <span class="md-ellipsis">
+      Graph-Enhanced Classification
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Graph-Enhanced Classification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-ai-classification-pipeline" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: AI Classification Pipeline
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#product-similarity-finding-products-that-go-together" class="md-nav__link">
+    <span class="md-ellipsis">
+      Product Similarity: Finding Products That Go Together
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Product Similarity: Finding Products That Go Together">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#types-of-similarity" class="md-nav__link">
+    <span class="md-ellipsis">
+      Types of Similarity
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#calculating-similarity-scores" class="md-nav__link">
+    <span class="md-ellipsis">
+      Calculating Similarity Scores
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Calculating Similarity Scores">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-product-similarity-microsim" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Product Similarity MicroSim
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#product-embeddings-vectors-for-semantic-similarity" class="md-nav__link">
+    <span class="md-ellipsis">
+      Product Embeddings: Vectors for Semantic Similarity
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Product Embeddings: Vectors for Semantic Similarity">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-are-embeddings" class="md-nav__link">
+    <span class="md-ellipsis">
+      What Are Embeddings?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#generating-product-embeddings" class="md-nav__link">
+    <span class="md-ellipsis">
+      Generating Product Embeddings
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#storing-embeddings-in-graph-databases" class="md-nav__link">
+    <span class="md-ellipsis">
+      Storing Embeddings in Graph Databases
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-power-of-semantic-search" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Power of Semantic Search
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Power of Semantic Search">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-embedding-space-visualization" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Embedding Space Visualization
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#product-metadata-enriching-your-product-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      Product Metadata: Enriching Your Product Graph
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Product Metadata: Enriching Your Product Graph">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#types-of-product-metadata" class="md-nav__link">
+    <span class="md-ellipsis">
+      Types of Product Metadata
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#metadata-as-properties-vs-separate-nodes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Metadata as Properties vs Separate Nodes
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#building-rich-product-profiles" class="md-nav__link">
+    <span class="md-ellipsis">
+      Building Rich Product Profiles
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#product-reviews-the-voice-of-the-customer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Product Reviews: The Voice of the Customer
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Product Reviews: The Voice of the Customer">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#modeling-reviews-as-nodes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Modeling Reviews as Nodes
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#review-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      Review Properties
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-customer-review-product-triangle" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Customer-Review-Product Triangle
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Customer-Review-Product Triangle">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-review-relationship-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Review Relationship Model
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#review-sentiment-understanding-what-customers-feel" class="md-nav__link">
+    <span class="md-ellipsis">
+      Review Sentiment: Understanding What Customers Feel
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Review Sentiment: Understanding What Customers Feel">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#beyond-star-ratings" class="md-nav__link">
+    <span class="md-ellipsis">
+      Beyond Star Ratings
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#aspect-based-sentiment" class="md-nav__link">
+    <span class="md-ellipsis">
+      Aspect-Based Sentiment
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#storing-sentiment-in-your-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      Storing Sentiment in Your Graph
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#using-sentiment-for-recommendations" class="md-nav__link">
+    <span class="md-ellipsis">
+      Using Sentiment for Recommendations
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Using Sentiment for Recommendations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-sentiment-analysis-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Sentiment Analysis Dashboard
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fake-reviews-the-dark-side-of-social-proof" class="md-nav__link">
+    <span class="md-ellipsis">
+      Fake Reviews: The Dark Side of Social Proof
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Fake Reviews: The Dark Side of Social Proof">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#types-of-fake-reviews" class="md-nav__link">
+    <span class="md-ellipsis">
+      Types of Fake Reviews
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-fake-reviews-matter-for-product-graphs" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why Fake Reviews Matter for Product Graphs
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#red-flags-for-fake-reviews" class="md-nav__link">
+    <span class="md-ellipsis">
+      Red Flags for Fake Reviews
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#review-fraud-detection-graph-analytics-to-the-rescue" class="md-nav__link">
+    <span class="md-ellipsis">
+      Review Fraud Detection: Graph Analytics to the Rescue
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Review Fraud Detection: Graph Analytics to the Rescue">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-graphs-excel-at-fraud-detection" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why Graphs Excel at Fraud Detection
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#graph-based-fraud-signals" class="md-nav__link">
+    <span class="md-ellipsis">
+      Graph-Based Fraud Signals
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Graph-Based Fraud Signals">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#signal-1-reviewer-network-density" class="md-nav__link">
+    <span class="md-ellipsis">
+      Signal 1: Reviewer Network Density
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#signal-2-temporal-patterns" class="md-nav__link">
+    <span class="md-ellipsis">
+      Signal 2: Temporal Patterns
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#signal-3-reviewer-product-bipartite-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      Signal 3: Reviewer-Product Bipartite Analysis
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#signal-4-account-characteristics" class="md-nav__link">
+    <span class="md-ellipsis">
+      Signal 4: Account Characteristics
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#building-a-fraud-score" class="md-nav__link">
+    <span class="md-ellipsis">
+      Building a Fraud Score
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Building a Fraud Score">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-review-fraud-detection-network" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Review Fraud Detection Network
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#diagram-fraud-detection-microsim" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Fraud Detection MicroSim
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#putting-it-all-together-the-product-graph-ecosystem" class="md-nav__link">
+    <span class="md-ellipsis">
+      Putting It All Together: The Product Graph Ecosystem
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Putting It All Together: The Product Graph Ecosystem">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-complete-product-graph-schema" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Complete Product Graph Schema
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-value-chain" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Value Chain
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#real-world-impact" class="md-nav__link">
+    <span class="md-ellipsis">
+      Real-World Impact
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-takeaways" class="md-nav__link">
+    <span class="md-ellipsis">
+      Key Takeaways
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#product-metadata" class="md-nav__link">
+  <a href="#exercises" class="md-nav__link">
     <span class="md-ellipsis">
-      Product Metadata
+      Exercises
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#whats-next" class="md-nav__link">
+    <span class="md-ellipsis">
+      What's Next?
     </span>
   </a>
   
@@ -670,7 +1404,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 5: Modeling Space
+    Modeling Space
   </span>
   
 
@@ -691,7 +1425,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 6: Modeling Time
+    Modeling Time
   </span>
   
 
@@ -708,11 +1442,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../07-modeling-concepts/" class="md-nav__link">
+      <a href="../07-knowledge-graphs/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 7: Modeling Concepts
+    Knowledge Graphs and Concepts
   </span>
   
 
@@ -733,7 +1467,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 8: Modeling Language
+    Modeling Language
   </span>
   
 
@@ -750,11 +1484,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../09-modeling-fraud/" class="md-nav__link">
+      <a href="../09-fraud-detection/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 9: Modeling Fraud and Investigations
+    Fraud Detection
   </span>
   
 
@@ -771,11 +1505,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../10-modeling-healthcare/" class="md-nav__link">
+      <a href="../10-healthcare-modeling/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 10: Modeling Healthcare
+    Healthcare Modeling
   </span>
   
 
@@ -796,7 +1530,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 11: Entity Resolution
+    Entity Resolution
   </span>
   
 
@@ -817,7 +1551,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 12: Digital Twins
+    Digital Twins
   </span>
   
 
@@ -834,11 +1568,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../13-modeling-scenes/" class="md-nav__link">
+      <a href="../13-scene-graphs/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 13: Modeling Scenes
+    Scene Graphs
   </span>
   
 
@@ -859,7 +1593,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 14: Modeling Business Rules
+    Modeling Rules
   </span>
   
 
@@ -880,7 +1614,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 15: Modeling Code
+    Modeling Code
   </span>
   
 
@@ -897,11 +1631,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../16-modeling-security-threats/" class="md-nav__link">
+      <a href="../16-security-threats/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 16: Modeling Security Threats
+    Security Threat Modeling
   </span>
   
 
@@ -918,11 +1652,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../17-modeling-processes/" class="md-nav__link">
+      <a href="../17-process-events/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 17: Modeling Business Processes
+    Process and Event Modeling
   </span>
   
 
@@ -939,11 +1673,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../18-modeling-learning/" class="md-nav__link">
+      <a href="../18-learning-systems/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 18: Modeling Learning
+    Learning Systems
   </span>
   
 
@@ -960,11 +1694,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../19-modeling-causality/" class="md-nav__link">
+      <a href="../19-causality/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 19: Modeling Causality
+    Causality Modeling
   </span>
   
 
@@ -981,11 +1715,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../20-modeling-linage/" class="md-nav__link">
+      <a href="../20-lineage-provenance/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 20: Modeling Linage
+    Lineage and Provenance
   </span>
   
 
@@ -1006,7 +1740,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 21: Modeling Metadata
+    Metadata Modeling
   </span>
   
 
@@ -1023,11 +1757,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../22-modeling-supply-chains/" class="md-nav__link">
+      <a href="../22-supply-chains/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 22: Modeling Supply Chains
+    Supply Chain Modeling
   </span>
   
 
@@ -1044,11 +1778,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../23-bitemporal-modeling/" class="md-nav__link">
+      <a href="../23-bitemporal/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 23: Bitemporal Modeling
+    Bitemporal Modeling
   </span>
   
 
@@ -1065,11 +1799,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../24-advanced-topics/" class="md-nav__link">
+      <a href="../24-model-evolution/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 24: Advanced Topics
+    Model Evolution
   </span>
   
 
@@ -1086,11 +1820,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../25-model-evolution/" class="md-nav__link">
+      <a href="../25-brain-architecture/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 25: Model Evolution
+    Brain Architecture
   </span>
   
 
@@ -1107,32 +1841,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../26-brain/" class="md-nav__link">
+      <a href="../26-ai-futures/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 26: Modeling Intelligence: The Brain and Reference Frames
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../27-ai-futures/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Chapter 27: AI and the Future of World Models
+    AI and Graph Futures
   </span>
   
 
@@ -1144,6 +1857,61 @@
             
           </ul>
         </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../learning-graph/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Learning Graph
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
       
     </li>
   
@@ -1214,6 +1982,10 @@
   
     
     
+      
+        
+          
+        
       
         
           
@@ -1410,54 +2182,792 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#product-lists" class="md-nav__link">
+  <a href="#summary" class="md-nav__link">
     <span class="md-ellipsis">
-      Product Lists
+      Summary
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#product-groupings" class="md-nav__link">
+  <a href="#concepts-covered" class="md-nav__link">
     <span class="md-ellipsis">
-      Product Groupings
+      Concepts Covered
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#product-taxonomies" class="md-nav__link">
+  <a href="#learning-objectives" class="md-nav__link">
     <span class="md-ellipsis">
-      Product Taxonomies
+      Learning Objectives
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#multiple-taxonomies" class="md-nav__link">
+  <a href="#introduction-why-products-are-the-heart-of-e-commerce-graphs" class="md-nav__link">
     <span class="md-ellipsis">
-      Multiple Taxonomies
+      Introduction: Why Products Are the Heart of E-Commerce Graphs
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#product-classification-tools" class="md-nav__link">
+  <a href="#product-lists-the-foundation-of-product-modeling" class="md-nav__link">
     <span class="md-ellipsis">
-      Product Classification Tools
+      Product Lists: The Foundation of Product Modeling
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Product Lists: The Foundation of Product Modeling">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-makes-a-product-node" class="md-nav__link">
+    <span class="md-ellipsis">
+      What Makes a Product Node?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#creating-your-first-product-nodes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Creating Your First Product Nodes
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Creating Your First Product Nodes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-basic-product-node-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Basic Product Node Structure
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#product-groupings-organizing-products-into-collections" class="md-nav__link">
+    <span class="md-ellipsis">
+      Product Groupings: Organizing Products into Collections
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Product Groupings: Organizing Products into Collections">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#types-of-product-groupings" class="md-nav__link">
+    <span class="md-ellipsis">
+      Types of Product Groupings
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modeling-groupings-as-nodes-vs-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      Modeling Groupings as Nodes vs Properties
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Modeling Groupings as Nodes vs Properties">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-product-grouping-relationships" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Product Grouping Relationships
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#product-taxonomies-building-hierarchical-classification-systems" class="md-nav__link">
+    <span class="md-ellipsis">
+      Product Taxonomies: Building Hierarchical Classification Systems
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Product Taxonomies: Building Hierarchical Classification Systems">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-power-of-hierarchical-classification" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Power of Hierarchical Classification
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modeling-taxonomies-with-graph-relationships" class="md-nav__link">
+    <span class="md-ellipsis">
+      Modeling Taxonomies with Graph Relationships
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#taxonomy-depth-considerations" class="md-nav__link">
+    <span class="md-ellipsis">
+      Taxonomy Depth Considerations
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Taxonomy Depth Considerations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-product-taxonomy-tree" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Product Taxonomy Tree
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#multiple-taxonomies-when-one-classification-isnt-enough" class="md-nav__link">
+    <span class="md-ellipsis">
+      Multiple Taxonomies: When One Classification Isn't Enough
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Multiple Taxonomies: When One Classification Isn't Enough">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-multiple-taxonomies-matter" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why Multiple Taxonomies Matter
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#implementing-multiple-taxonomies" class="md-nav__link">
+    <span class="md-ellipsis">
+      Implementing Multiple Taxonomies
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Implementing Multiple Taxonomies">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-multiple-overlapping-taxonomies" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Multiple Overlapping Taxonomies
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#classification-tools-ai-powered-product-categorization" class="md-nav__link">
+    <span class="md-ellipsis">
+      Classification Tools: AI-Powered Product Categorization
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Classification Tools: AI-Powered Product Categorization">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#traditional-rule-based-classification" class="md-nav__link">
+    <span class="md-ellipsis">
+      Traditional Rule-Based Classification
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#machine-learning-classification" class="md-nav__link">
+    <span class="md-ellipsis">
+      Machine Learning Classification
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#graph-enhanced-classification" class="md-nav__link">
+    <span class="md-ellipsis">
+      Graph-Enhanced Classification
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Graph-Enhanced Classification">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-ai-classification-pipeline" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: AI Classification Pipeline
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#product-similarity-finding-products-that-go-together" class="md-nav__link">
+    <span class="md-ellipsis">
+      Product Similarity: Finding Products That Go Together
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Product Similarity: Finding Products That Go Together">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#types-of-similarity" class="md-nav__link">
+    <span class="md-ellipsis">
+      Types of Similarity
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#calculating-similarity-scores" class="md-nav__link">
+    <span class="md-ellipsis">
+      Calculating Similarity Scores
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Calculating Similarity Scores">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-product-similarity-microsim" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Product Similarity MicroSim
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#product-embeddings-vectors-for-semantic-similarity" class="md-nav__link">
+    <span class="md-ellipsis">
+      Product Embeddings: Vectors for Semantic Similarity
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Product Embeddings: Vectors for Semantic Similarity">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-are-embeddings" class="md-nav__link">
+    <span class="md-ellipsis">
+      What Are Embeddings?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#generating-product-embeddings" class="md-nav__link">
+    <span class="md-ellipsis">
+      Generating Product Embeddings
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#storing-embeddings-in-graph-databases" class="md-nav__link">
+    <span class="md-ellipsis">
+      Storing Embeddings in Graph Databases
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-power-of-semantic-search" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Power of Semantic Search
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Power of Semantic Search">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-embedding-space-visualization" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Embedding Space Visualization
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#product-metadata-enriching-your-product-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      Product Metadata: Enriching Your Product Graph
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Product Metadata: Enriching Your Product Graph">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#types-of-product-metadata" class="md-nav__link">
+    <span class="md-ellipsis">
+      Types of Product Metadata
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#metadata-as-properties-vs-separate-nodes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Metadata as Properties vs Separate Nodes
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#building-rich-product-profiles" class="md-nav__link">
+    <span class="md-ellipsis">
+      Building Rich Product Profiles
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#product-reviews-the-voice-of-the-customer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Product Reviews: The Voice of the Customer
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Product Reviews: The Voice of the Customer">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#modeling-reviews-as-nodes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Modeling Reviews as Nodes
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#review-properties" class="md-nav__link">
+    <span class="md-ellipsis">
+      Review Properties
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-customer-review-product-triangle" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Customer-Review-Product Triangle
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Customer-Review-Product Triangle">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-review-relationship-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Review Relationship Model
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#review-sentiment-understanding-what-customers-feel" class="md-nav__link">
+    <span class="md-ellipsis">
+      Review Sentiment: Understanding What Customers Feel
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Review Sentiment: Understanding What Customers Feel">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#beyond-star-ratings" class="md-nav__link">
+    <span class="md-ellipsis">
+      Beyond Star Ratings
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#aspect-based-sentiment" class="md-nav__link">
+    <span class="md-ellipsis">
+      Aspect-Based Sentiment
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#storing-sentiment-in-your-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      Storing Sentiment in Your Graph
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#using-sentiment-for-recommendations" class="md-nav__link">
+    <span class="md-ellipsis">
+      Using Sentiment for Recommendations
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Using Sentiment for Recommendations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-sentiment-analysis-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Sentiment Analysis Dashboard
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fake-reviews-the-dark-side-of-social-proof" class="md-nav__link">
+    <span class="md-ellipsis">
+      Fake Reviews: The Dark Side of Social Proof
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Fake Reviews: The Dark Side of Social Proof">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#types-of-fake-reviews" class="md-nav__link">
+    <span class="md-ellipsis">
+      Types of Fake Reviews
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-fake-reviews-matter-for-product-graphs" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why Fake Reviews Matter for Product Graphs
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#red-flags-for-fake-reviews" class="md-nav__link">
+    <span class="md-ellipsis">
+      Red Flags for Fake Reviews
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#review-fraud-detection-graph-analytics-to-the-rescue" class="md-nav__link">
+    <span class="md-ellipsis">
+      Review Fraud Detection: Graph Analytics to the Rescue
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Review Fraud Detection: Graph Analytics to the Rescue">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#why-graphs-excel-at-fraud-detection" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why Graphs Excel at Fraud Detection
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#graph-based-fraud-signals" class="md-nav__link">
+    <span class="md-ellipsis">
+      Graph-Based Fraud Signals
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Graph-Based Fraud Signals">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#signal-1-reviewer-network-density" class="md-nav__link">
+    <span class="md-ellipsis">
+      Signal 1: Reviewer Network Density
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#signal-2-temporal-patterns" class="md-nav__link">
+    <span class="md-ellipsis">
+      Signal 2: Temporal Patterns
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#signal-3-reviewer-product-bipartite-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      Signal 3: Reviewer-Product Bipartite Analysis
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#signal-4-account-characteristics" class="md-nav__link">
+    <span class="md-ellipsis">
+      Signal 4: Account Characteristics
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#building-a-fraud-score" class="md-nav__link">
+    <span class="md-ellipsis">
+      Building a Fraud Score
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Building a Fraud Score">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-review-fraud-detection-network" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Review Fraud Detection Network
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#diagram-fraud-detection-microsim" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Fraud Detection MicroSim
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#putting-it-all-together-the-product-graph-ecosystem" class="md-nav__link">
+    <span class="md-ellipsis">
+      Putting It All Together: The Product Graph Ecosystem
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Putting It All Together: The Product Graph Ecosystem">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-complete-product-graph-schema" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Complete Product Graph Schema
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-value-chain" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Value Chain
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#real-world-impact" class="md-nav__link">
+    <span class="md-ellipsis">
+      Real-World Impact
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-takeaways" class="md-nav__link">
+    <span class="md-ellipsis">
+      Key Takeaways
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#product-metadata" class="md-nav__link">
+  <a href="#exercises" class="md-nav__link">
     <span class="md-ellipsis">
-      Product Metadata
+      Exercises
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#whats-next" class="md-nav__link">
+    <span class="md-ellipsis">
+      What's Next?
     </span>
   </a>
   
@@ -1486,13 +2996,1561 @@
   
 
 
-<h1 id="chapter-4-modeling-products">Chapter 4: Modeling Products</h1>
-<h2 id="product-lists">Product Lists</h2>
-<h2 id="product-groupings">Product Groupings</h2>
-<h2 id="product-taxonomies">Product Taxonomies</h2>
-<h2 id="multiple-taxonomies">Multiple Taxonomies</h2>
-<h2 id="product-classification-tools">Product Classification Tools</h2>
-<h2 id="product-metadata">Product Metadata</h2>
+<h1 id="modeling-products">Modeling Products</h1>
+<h2 id="summary">Summary</h2>
+<p>This chapter covers how to model products in a graph database, including product taxonomies, groupings, classifications, product reviews and product review fraud
+detection. We explore how to use embeddings and vector stores for product similarity and recommendation systems.
+We will also explore how product reviews and customer sentiment are critical
+in modeling products and recommending products.  We also take
+a look at how product reviews can negatively impact sales and how
+graph databases can be used to detect fake and fraudulent product reviews.</p>
+<h2 id="concepts-covered">Concepts Covered</h2>
+<ol>
+<li>Product Lists</li>
+<li>Product Groupings</li>
+<li>Product Taxonomies</li>
+<li>Multiple Taxonomies</li>
+<li>Classification Tools</li>
+<li>Product Similarity</li>
+<li>Product Embeddings</li>
+<li>Product Metadata</li>
+<li>Product Reviews</li>
+<li>Review Sentiment</li>
+<li>Fake Reviews</li>
+<li>Review Fraud Detection</li>
+</ol>
+<h2 id="learning-objectives">Learning Objectives</h2>
+<p>By the end of this chapter, students will be able to:</p>
+<ul>
+<li>Design product nodes with appropriate properties and metadata</li>
+<li>Create hierarchical product taxonomies using graph relationships</li>
+<li>Implement multiple overlapping classification systems</li>
+<li>Use embeddings to calculate product similarity</li>
+<li>Model customer generated product reviews</li>
+<li>Model customer review credibility</li>
+<li>Build recommendation systems based on product relationships</li>
+</ul>
+<hr />
+<h2 id="introduction-why-products-are-the-heart-of-e-commerce-graphs">Introduction: Why Products Are the Heart of E-Commerce Graphs</h2>
+<p>Imagine you're browsing Amazon, looking for a new laptop. Within seconds, the site shows you not just laptops, but also laptop bags, wireless mice, USB-C hubs, and that ergonomic keyboard you didn't know you needed. How does Amazon know? The answer lies in one of the most sophisticated product graphs ever built—a network containing <strong>over 100 billion nodes</strong> that models every product, category, review, and relationship in their ecosystem.</p>
+<p>Here's a number that should make you sit up straight: <strong>35% of Amazon's revenue comes from or is influenced by their recommendation engine</strong>. In 2021, Amazon's annual revenue hit approximately $469.8 billion. Do the math, and you'll find that their product graph drives somewhere between <strong>$150 to $170 billion in sales annually</strong>. That's not a typo—world-class product modeling isn't just a nice academic exercise; it's worth more than the GDP of many countries.</p>
+<p>The good news? The same techniques that power Amazon's recommendation engine are accessible to you. By the end of this chapter, you'll understand how to model products, create taxonomies, calculate similarity, handle reviews, and even detect when someone's trying to game the system with fake reviews.</p>
+<p>Let's dive in!</p>
+<h2 id="product-lists-the-foundation-of-product-modeling">Product Lists: The Foundation of Product Modeling</h2>
+<p>Before we can build sophisticated product graphs, we need to understand the humble <strong>product list</strong>—the starting point for any product data model. A product list is simply a collection of product nodes, each representing a distinct item available for sale or consideration.</p>
+<h3 id="what-makes-a-product-node">What Makes a Product Node?</h3>
+<p>Every product in your graph needs a node. But what properties should that node have? Here's a typical structure:</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Description</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>product_id</td>
+<td>String</td>
+<td>Unique identifier</td>
+<td>"PROD-123456"</td>
+</tr>
+<tr>
+<td>name</td>
+<td>String</td>
+<td>Product display name</td>
+<td>"Wireless Gaming Mouse"</td>
+</tr>
+<tr>
+<td>description</td>
+<td>Text</td>
+<td>Detailed product info</td>
+<td>"Ergonomic design with..."</td>
+</tr>
+<tr>
+<td>price</td>
+<td>Decimal</td>
+<td>Current selling price</td>
+<td>49.99</td>
+</tr>
+<tr>
+<td>sku</td>
+<td>String</td>
+<td>Stock keeping unit</td>
+<td>"WGM-BLK-001"</td>
+</tr>
+<tr>
+<td>upc</td>
+<td>String</td>
+<td>Universal product code</td>
+<td>"012345678901"</td>
+</tr>
+<tr>
+<td>brand</td>
+<td>String</td>
+<td>Manufacturer brand</td>
+<td>"TechPro"</td>
+</tr>
+<tr>
+<td>weight</td>
+<td>Decimal</td>
+<td>Shipping weight (kg)</td>
+<td>0.15</td>
+</tr>
+<tr>
+<td>created_date</td>
+<td>DateTime</td>
+<td>When added to catalog</td>
+<td>2024-01-15</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">Pro Tip: SKU vs UPC</p>
+<p><strong>SKU (Stock Keeping Unit)</strong> is internal to your organization—you define it. <strong>UPC (Universal Product Code)</strong> is the barcode standard used across retailers. A single product might have different SKUs at Walmart vs Target, but the UPC stays the same. Graph databases excel at linking these identifiers together!</p>
+</div>
+<h3 id="creating-your-first-product-nodes">Creating Your First Product Nodes</h3>
+<p>When building a product list, start simple. Create nodes for each product and establish the basic properties. As your graph matures, you'll add relationships to connect products to categories, reviews, and other products.</p>
+<p>Here's a conceptual view of what your initial product nodes might look like:</p>
+<ul>
+<li><strong>Node Label:</strong> <code>Product</code></li>
+<li><strong>Required Properties:</strong> product_id, name, price</li>
+<li><strong>Optional Properties:</strong> description, brand, weight, dimensions</li>
+</ul>
+<p>The beauty of graph databases is their schema flexibility—you can add new properties anytime without restructuring your entire database. Got a new product category that needs a "battery_life" property? Just add it to those nodes. No migrations required.</p>
+<h4 id="diagram-basic-product-node-structure">Diagram: Basic Product Node Structure</h4>
+<details markdown="1">
+<summary>Basic Product Node Structure</summary>
+Type: graph-model
+
+Purpose: Illustrate the basic structure of a Product node with its essential properties and initial relationships
+
+Bloom Taxonomy: Remember (L1)
+
+Learning Objective: Students will be able to recall the essential properties that define a product node in a graph database
+
+Node types:
+1. Product (green rounded rectangle)
+   - Properties shown: product_id, name, price, sku, brand
+   - Example: "Wireless Gaming Mouse"
+
+2. Property Box (light blue rectangles)
+   - Individual boxes for each property
+   - Connected to product node with thin lines
+
+Visual layout:
+- Central Product node with property boxes radiating outward
+- Properties grouped logically (identifiers on left, descriptive on right, numeric on bottom)
+
+Color scheme:
+- Product node: Forest green (#228B22)
+- Property boxes: Light sky blue (#87CEEB)
+- Connecting lines: Gray (#808080)
+
+Implementation: vis-network with hierarchical layout
+Canvas size: 600x400px
+</details>
+
+<h2 id="product-groupings-organizing-products-into-collections">Product Groupings: Organizing Products into Collections</h2>
+<p>Once you have individual products, the next logical step is grouping them. <strong>Product groupings</strong> allow you to organize products into collections that make sense for browsing, marketing, and analysis.</p>
+<h3 id="types-of-product-groupings">Types of Product Groupings</h3>
+<p>Product groupings come in several flavors:</p>
+<ol>
+<li><strong>Brand Collections</strong> - All products from a single manufacturer</li>
+<li><strong>Seasonal Collections</strong> - Holiday specials, summer items, back-to-school</li>
+<li><strong>Price Tiers</strong> - Budget, mid-range, premium</li>
+<li><strong>Bundle Groups</strong> - Products frequently purchased together</li>
+<li><strong>Promotional Groups</strong> - Flash sales, clearance, featured items</li>
+</ol>
+<h3 id="modeling-groupings-as-nodes-vs-properties">Modeling Groupings as Nodes vs Properties</h3>
+<p>Here's where graph modeling gets interesting. You have two choices for representing groupings:</p>
+<p><strong>Option A: Grouping as a Node</strong>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code>(Product)-[:BELONGS_TO]-&gt;(ProductGroup)
+</code></pre></div></td></tr></table></div></p>
+<p><strong>Option B: Grouping as a Property</strong>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code>(Product {group: &quot;Summer Collection&quot;})
+</code></pre></div></td></tr></table></div></p>
+<p>Which should you choose? Consider this comparison:</p>
+<table>
+<thead>
+<tr>
+<th>Consideration</th>
+<th>Node Approach</th>
+<th>Property Approach</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Multiple groups per product</td>
+<td>✅ Easy</td>
+<td>❌ Requires arrays</td>
+</tr>
+<tr>
+<td>Group metadata (dates, manager)</td>
+<td>✅ Yes</td>
+<td>❌ No</td>
+</tr>
+<tr>
+<td>Query performance</td>
+<td>Slightly slower</td>
+<td>Faster for simple queries</td>
+</tr>
+<tr>
+<td>Flexibility</td>
+<td>Very high</td>
+<td>Limited</td>
+</tr>
+<tr>
+<td>Best for</td>
+<td>Complex grouping hierarchies</td>
+<td>Simple, static groups</td>
+</tr>
+</tbody>
+</table>
+<p>For most e-commerce applications, the node approach wins because products typically belong to multiple overlapping groups, and those groups have their own properties (like start/end dates for promotions).</p>
+<h4 id="diagram-product-grouping-relationships">Diagram: Product Grouping Relationships</h4>
+<details markdown="1">
+<summary>Product Grouping Relationships</summary>
+Type: graph-model
+
+Purpose: Demonstrate how products connect to multiple grouping nodes simultaneously
+
+Bloom Taxonomy: Understand (L2)
+
+Learning Objective: Students will be able to explain how product groupings work as nodes and how a single product can belong to multiple groups
+
+Node types:
+1. Product (green circles)
+   - 4 sample products: "Laptop", "Laptop Bag", "USB Mouse", "Webcam"
+
+2. ProductGroup (orange rounded rectangles)
+   - "Electronics" (brand collection)
+   - "Work From Home Bundle" (bundle group)
+   - "Back to School" (seasonal)
+   - "Premium Tech" (price tier)
+
+Edge types:
+- BELONGS_TO (solid blue arrows from products to groups)
+- Products connect to multiple groups showing overlap
+
+Sample data showing one product (Laptop) belonging to:
+- Electronics
+- Work From Home Bundle
+- Back to School
+- Premium Tech
+
+Layout: Bipartite-style with products on left, groups on right
+
+Interactive features:
+- Hover over product: highlight all its groups
+- Hover over group: highlight all products in that group
+
+Color scheme:
+- Products: Green (#32CD32)
+- Groups: Orange (#FFA500)
+- Edges: Blue (#4169E1)
+
+Implementation: vis-network with physics enabled
+Canvas size: 700x500px
+</details>
+
+<h2 id="product-taxonomies-building-hierarchical-classification-systems">Product Taxonomies: Building Hierarchical Classification Systems</h2>
+<p>Now we're getting to the really powerful stuff. A <strong>product taxonomy</strong> is a hierarchical classification system that organizes products into categories and subcategories. Think of it as a family tree for your products.</p>
+<h3 id="the-power-of-hierarchical-classification">The Power of Hierarchical Classification</h3>
+<p>Taxonomies enable:</p>
+<ul>
+<li><strong>Navigation</strong>: Customers can browse from "Electronics" → "Computers" → "Laptops" → "Gaming Laptops"</li>
+<li><strong>Inheritance</strong>: Properties defined at higher levels cascade down</li>
+<li><strong>Aggregation</strong>: "How many products do we have in Electronics?" becomes a simple graph query</li>
+<li><strong>Recommendations</strong>: "You're looking at Gaming Laptops? Here are Gaming Keyboards from the sibling category"</li>
+</ul>
+<h3 id="modeling-taxonomies-with-graph-relationships">Modeling Taxonomies with Graph Relationships</h3>
+<p>The most natural way to model a taxonomy is with <code>PARENT_OF</code> or <code>CHILD_OF</code> relationships:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span></pre></div></td><td class="code"><div><pre><span></span><code>(Electronics)-[:PARENT_OF]-&gt;(Computers)
+(Computers)-[:PARENT_OF]-&gt;(Laptops)
+(Laptops)-[:PARENT_OF]-&gt;(Gaming Laptops)
+(Gaming Laptop XYZ)-[:IN_CATEGORY]-&gt;(Gaming Laptops)
+</code></pre></div></td></tr></table></div>
+<p>This creates a tree structure that's incredibly efficient to traverse. Want all products in "Electronics"? Start at the Electronics node and traverse down through all descendants.</p>
+<h3 id="taxonomy-depth-considerations">Taxonomy Depth Considerations</h3>
+<p>How deep should your taxonomy go? Here's a guideline:</p>
+<table>
+<thead>
+<tr>
+<th>Depth Level</th>
+<th>Example</th>
+<th>Use Case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Level 1</td>
+<td>Electronics</td>
+<td>Broad navigation</td>
+</tr>
+<tr>
+<td>Level 2</td>
+<td>Computers</td>
+<td>Department pages</td>
+</tr>
+<tr>
+<td>Level 3</td>
+<td>Laptops</td>
+<td>Category pages</td>
+</tr>
+<tr>
+<td>Level 4</td>
+<td>Gaming Laptops</td>
+<td>Subcategory pages</td>
+</tr>
+<tr>
+<td>Level 5</td>
+<td>15-inch Gaming Laptops</td>
+<td>Filter results</td>
+</tr>
+<tr>
+<td>Level 6+</td>
+<td>Specific specs</td>
+<td>Usually too deep</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition warning">
+<p class="admonition-title">Taxonomy Depth Trade-off</p>
+<p>Deeper taxonomies provide more precise classification but require more maintenance and can confuse customers with too many choices. Most successful e-commerce sites stay between 3-5 levels deep.</p>
+</div>
+<h4 id="diagram-product-taxonomy-tree">Diagram: Product Taxonomy Tree</h4>
+<details markdown="1">
+<summary>Product Taxonomy Tree Structure</summary>
+Type: graph-model
+
+Purpose: Visualize a hierarchical product taxonomy showing the tree structure from broad categories to specific products
+
+Bloom Taxonomy: Understand (L2)
+
+Learning Objective: Students will be able to explain how hierarchical taxonomies organize products from general categories to specific items
+
+Node types:
+1. Category (gold rectangles)
+   - Root: "All Products"
+   - Level 1: "Electronics", "Clothing", "Home & Garden"
+   - Level 2 (under Electronics): "Computers", "Audio", "Mobile"
+   - Level 3 (under Computers): "Laptops", "Desktops", "Tablets"
+   - Level 4 (under Laptops): "Gaming Laptops", "Business Laptops", "Ultrabooks"
+
+2. Product (green circles at leaf positions)
+   - 2-3 products under "Gaming Laptops"
+
+Edge types:
+- PARENT_OF (solid arrows pointing downward)
+- IN_CATEGORY (dashed arrows from products to leaf categories)
+
+Layout: Hierarchical tree with root at top
+
+Visual styling:
+- Category nodes increase in size at higher levels
+- Edge labels show relationship type
+- Depth levels distinguished by node color intensity
+
+Color scheme:
+- Categories: Gold gradient (darker at top, lighter at bottom)
+- Products: Green (#32CD32)
+- PARENT_OF edges: Black
+- IN_CATEGORY edges: Blue dashed
+
+Interactive features:
+- Click category: expand/collapse children
+- Hover: show count of descendant products
+
+Implementation: vis-network with hierarchical layout, direction: UD (up-down)
+Canvas size: 800x600px
+</details>
+
+<h2 id="multiple-taxonomies-when-one-classification-isnt-enough">Multiple Taxonomies: When One Classification Isn't Enough</h2>
+<p>Here's where things get really interesting. In the real world, products don't fit neatly into a single hierarchy. A laptop might be classified by:</p>
+<ul>
+<li><strong>Product Type</strong>: Electronics → Computers → Laptops</li>
+<li><strong>Brand</strong>: Dell → XPS Series</li>
+<li><strong>Use Case</strong>: Gaming → High-Performance</li>
+<li><strong>Price Point</strong>: Premium ($1000+)</li>
+<li><strong>Customer Segment</strong>: Students, Professionals, Gamers</li>
+</ul>
+<p>Welcome to the world of <strong>multiple taxonomies</strong> (also called faceted classification).</p>
+<h3 id="why-multiple-taxonomies-matter">Why Multiple Taxonomies Matter</h3>
+<p>Consider a customer searching for a laptop:</p>
+<ul>
+<li>Customer A browses by brand (they're loyal to Apple)</li>
+<li>Customer B browses by price (budget is tight)</li>
+<li>Customer C browses by use case (needs it for video editing)</li>
+</ul>
+<p>With multiple taxonomies, all three customers find what they need through different paths—and your recommendation engine understands that these paths converge on similar products.</p>
+<h3 id="implementing-multiple-taxonomies">Implementing Multiple Taxonomies</h3>
+<p>The graph approach handles this elegantly. Create separate taxonomy trees for each classification scheme:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span></pre></div></td><td class="code"><div><pre><span></span><code>// Product Type Taxonomy
+(ProductType:Root)-[:PARENT_OF]-&gt;(Electronics)-[:PARENT_OF]-&gt;(Laptops)
+
+// Brand Taxonomy
+(Brand:Root)-[:PARENT_OF]-&gt;(Dell)-[:PARENT_OF]-&gt;(XPS)
+
+// Use Case Taxonomy
+(UseCase:Root)-[:PARENT_OF]-&gt;(Gaming)-[:PARENT_OF]-&gt;(HighPerformance)
+
+// Product connects to all relevant leaf nodes
+(Dell XPS 15)-[:IN_CATEGORY]-&gt;(Laptops)
+(Dell XPS 15)-[:IN_BRAND]-&gt;(XPS)
+(Dell XPS 15)-[:FOR_USE_CASE]-&gt;(HighPerformance)
+</code></pre></div></td></tr></table></div>
+<h4 id="diagram-multiple-overlapping-taxonomies">Diagram: Multiple Overlapping Taxonomies</h4>
+<details markdown="1">
+<summary>Multiple Overlapping Taxonomies</summary>
+Type: graph-model
+
+Purpose: Demonstrate how a single product can be classified in multiple independent taxonomy hierarchies simultaneously
+
+Bloom Taxonomy: Analyze (L4)
+
+Learning Objective: Students will be able to analyze how multiple classification systems can coexist and intersect at the product level
+
+Node types:
+1. Taxonomy Root (diamond shapes, different colors for each taxonomy)
+   - "Product Type" (blue)
+   - "Brand" (orange)
+   - "Use Case" (purple)
+   - "Price Tier" (green)
+
+2. Category Nodes (circles, colored by taxonomy)
+   - Product Type branch: Electronics → Computers → Laptops
+   - Brand branch: Dell → XPS Series
+   - Use Case branch: Creative Work → Video Editing
+   - Price Tier branch: Premium → $1500+
+
+3. Product Node (large central star shape)
+   - "Dell XPS 15 Pro"
+
+Edge types:
+- PARENT_OF (within each taxonomy tree)
+- IN_CATEGORY, IN_BRAND, FOR_USE_CASE, IN_PRICE_TIER (from product to leaf nodes)
+
+Layout: Product in center with four taxonomy trees radiating outward in quadrants
+
+Visual styling:
+- Each taxonomy uses consistent color
+- Edges from product to categories use respective taxonomy colors
+- Product node is emphasized with larger size and distinct shape
+
+Interactive features:
+- Toggle individual taxonomies on/off
+- Click product to highlight all its classifications
+- Hover taxonomy root to highlight entire tree
+
+Color scheme:
+- Product Type: Blue (#4169E1)
+- Brand: Orange (#FF8C00)
+- Use Case: Purple (#9370DB)
+- Price Tier: Green (#228B22)
+- Product: Gold (#FFD700)
+
+Implementation: vis-network with custom positioning
+Canvas size: 800x700px
+</details>
+
+<h2 id="classification-tools-ai-powered-product-categorization">Classification Tools: AI-Powered Product Categorization</h2>
+<p>Manually classifying thousands of products is tedious and error-prone. Enter <strong>classification tools</strong>—software that automatically assigns products to taxonomy categories.</p>
+<h3 id="traditional-rule-based-classification">Traditional Rule-Based Classification</h3>
+<p>The simplest approach uses rules:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span></pre></div></td><td class="code"><div><pre><span></span><code>IF product.name CONTAINS &quot;laptop&quot;
+   AND product.weight &lt; 3kg
+   THEN classify as &quot;Laptops&quot;
+
+IF product.brand = &quot;Apple&quot;
+   AND product.name CONTAINS &quot;MacBook&quot;
+   THEN classify as &quot;Apple/MacBook&quot;
+</code></pre></div></td></tr></table></div>
+<p>Rules work well for clear-cut cases but struggle with:</p>
+<ul>
+<li>New products that don't match existing patterns</li>
+<li>Ambiguous products (is a tablet with a keyboard a laptop?)</li>
+<li>Products described inconsistently</li>
+</ul>
+<h3 id="machine-learning-classification">Machine Learning Classification</h3>
+<p>Modern classification tools use ML models trained on existing product catalogs:</p>
+<ol>
+<li><strong>Text Classification</strong>: Analyze product names and descriptions</li>
+<li><strong>Image Classification</strong>: Analyze product photos</li>
+<li><strong>Feature-Based Classification</strong>: Use structured attributes (weight, dimensions, price)</li>
+</ol>
+<p>The best systems combine all three approaches.</p>
+<h3 id="graph-enhanced-classification">Graph-Enhanced Classification</h3>
+<p>Here's where graph databases shine. By analyzing the structure of your existing product graph, you can improve classification accuracy:</p>
+<ul>
+<li><strong>Neighbor Analysis</strong>: "Similar products are in this category, so this new product probably belongs there too"</li>
+<li><strong>Path Analysis</strong>: "Products that share these attributes typically follow this taxonomy path"</li>
+<li><strong>Co-purchase Analysis</strong>: "Products frequently bought together often share categories"</li>
+</ul>
+<h4 id="diagram-ai-classification-pipeline">Diagram: AI Classification Pipeline</h4>
+<details markdown="1">
+<summary>AI Classification Pipeline</summary>
+Type: workflow
+
+Purpose: Illustrate the process of automatically classifying new products using AI and graph analysis
+
+Bloom Taxonomy: Apply (L3)
+
+Learning Objective: Students will be able to apply understanding of classification tools to describe how new products get automatically categorized
+
+Visual style: Flowchart with rounded rectangles for processes and diamonds for decisions
+
+Steps:
+1. Start: "New Product Added"
+   Hover text: "Product enters system with name, description, images, and attributes"
+
+2. Process: "Text Analysis"
+   Hover text: "NLP model analyzes product name and description for category signals"
+
+3. Process: "Image Analysis"
+   Hover text: "Computer vision model identifies product type from images"
+
+4. Process: "Attribute Matching"
+   Hover text: "Compare structured attributes (weight, size, price) with category norms"
+
+5. Process: "Graph Neighbor Analysis"
+   Hover text: "Find similar products in graph and check their categories"
+
+6. Process: "Confidence Scoring"
+   Hover text: "Combine all signals into category predictions with confidence scores"
+
+7. Decision: "Confidence > 90%?"
+   Hover text: "Check if AI is confident enough for auto-classification"
+
+8a. Process: "Auto-Classify" (if yes)
+    Hover text: "Automatically assign to predicted categories"
+
+8b. Process: "Human Review Queue" (if no)
+    Hover text: "Route to human reviewer for manual classification"
+
+9. Process: "Update Product Graph"
+   Hover text: "Add classification relationships to product node"
+
+10. End: "Product Classified"
+    Hover text: "Product is now searchable and navigable via taxonomy"
+
+Color coding:
+- AI processes: Blue
+- Decision points: Yellow
+- Human intervention: Orange
+- Graph operations: Green
+
+Swimlanes:
+- AI System
+- Graph Database
+- Human Reviewer (for low-confidence cases)
+
+Implementation: Mermaid flowchart or custom SVG
+</details>
+
+<h2 id="product-similarity-finding-products-that-go-together">Product Similarity: Finding Products That Go Together</h2>
+<p>"Customers who bought this also bought..." You've seen this recommendation hundreds of times. Behind it lies the concept of <strong>product similarity</strong>—determining how "alike" two products are.</p>
+<h3 id="types-of-similarity">Types of Similarity</h3>
+<p>There are several ways to measure product similarity:</p>
+<ol>
+<li><strong>Attribute Similarity</strong>: Products share the same brand, category, or specifications</li>
+<li><strong>Co-purchase Similarity</strong>: Products are frequently bought together</li>
+<li><strong>Co-view Similarity</strong>: Products are frequently viewed in the same session</li>
+<li><strong>Description Similarity</strong>: Product descriptions use similar language</li>
+<li><strong>Visual Similarity</strong>: Products look alike in images</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Similarity Type</th>
+<th>Best For</th>
+<th>Graph Representation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Attribute</td>
+<td>"More like this"</td>
+<td>Shared category nodes</td>
+</tr>
+<tr>
+<td>Co-purchase</td>
+<td>"Frequently bought together"</td>
+<td>Weighted PURCHASED_WITH edges</td>
+</tr>
+<tr>
+<td>Co-view</td>
+<td>"Others also viewed"</td>
+<td>Weighted VIEWED_WITH edges</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>"Similar items"</td>
+<td>Embedding similarity</td>
+</tr>
+<tr>
+<td>Visual</td>
+<td>Fashion, furniture</td>
+<td>Image embedding similarity</td>
+</tr>
+</tbody>
+</table>
+<h3 id="calculating-similarity-scores">Calculating Similarity Scores</h3>
+<p>In a graph database, similarity can be calculated using:</p>
+<p><strong>Path-based similarity</strong>: How many hops apart are two products through shared categories?
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span></pre></div></td><td class="code"><div><pre><span></span><code>(Product A)-[:IN_CATEGORY]-&gt;(Gaming Laptops)&lt;-[:IN_CATEGORY]-(Product B)
+// Distance = 2 hops = High similarity
+</code></pre></div></td></tr></table></div></p>
+<p><strong>Jaccard Similarity</strong>: What fraction of properties do two products share?
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code>shared_categories / total_categories = similarity_score
+</code></pre></div></td></tr></table></div></p>
+<p><strong>Weighted Co-occurrence</strong>: How often are products interacted with together?
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code>purchases_together / (purchases_A + purchases_B - purchases_together)
+</code></pre></div></td></tr></table></div></p>
+<h4 id="diagram-product-similarity-microsim">Diagram: Product Similarity MicroSim</h4>
+<details markdown="1">
+<summary>Product Similarity Explorer MicroSim</summary>
+Type: microsim
+
+Purpose: Allow students to explore how different similarity metrics produce different product recommendations
+
+Bloom Taxonomy: Analyze (L4)
+
+Learning Objective: Students will be able to analyze how different similarity metrics (attribute, co-purchase, co-view) produce different results for the same product
+
+Canvas layout (800x600px):
+- Left side (500x600): Product graph visualization
+- Right side (300x600): Control panel and results
+
+Visual elements:
+- Central "selected product" node (large, gold)
+- Surrounding product nodes (smaller, colored by similarity score)
+- Edges showing relationships (different colors for different relationship types)
+- Similarity scores displayed as node labels
+- Heat map coloring (red = high similarity, blue = low similarity)
+
+Interactive controls:
+- Dropdown: Select a product as the "source"
+- Radio buttons: Choose similarity metric
+  - Attribute-based
+  - Co-purchase
+  - Co-view
+  - Combined
+- Slider: Number of similar products to show (5-20)
+- Slider: Minimum similarity threshold (0.0-1.0)
+- Checkbox: Show relationship edges
+- Button: "Calculate Similarity"
+
+Default parameters:
+- Source product: First product in list
+- Metric: Combined
+- Show top: 10 products
+- Threshold: 0.3
+- Show edges: true
+
+Behavior:
+- When metric changes, recalculate and animate nodes moving to new positions
+- Products fade in/out based on threshold
+- Edge thickness indicates relationship strength
+- Hover over product shows detailed similarity breakdown
+- Click product to make it the new source
+
+Sample data:
+- 20 products across 3 categories (Electronics, Home, Sports)
+- Pre-calculated similarity matrices for each metric
+- Co-purchase data from simulated transactions
+
+Implementation notes:
+- Use p5.js for rendering
+- Store similarity matrices as 2D arrays
+- Use spring physics for natural node positioning
+- Animate transitions with easing functions
+</details>
+
+<h2 id="product-embeddings-vectors-for-semantic-similarity">Product Embeddings: Vectors for Semantic Similarity</h2>
+<p>Here's where graph modeling meets modern AI. <strong>Product embeddings</strong> are vector representations of products that capture their semantic meaning in a high-dimensional space.</p>
+<h3 id="what-are-embeddings">What Are Embeddings?</h3>
+<p>An embedding is a list of numbers (typically 128-1024 values) that represents a product. Products with similar embeddings are semantically similar, even if they don't share explicit attributes.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span></pre></div></td><td class="code"><div><pre><span></span><code>&quot;Sony WH-1000XM5 Headphones&quot; → [0.23, -0.45, 0.87, ..., 0.12]
+&quot;Bose QuietComfort Ultra&quot;    → [0.21, -0.47, 0.85, ..., 0.15]
+// Very similar vectors = very similar products!
+
+&quot;Garden Hose&quot;                → [-0.56, 0.34, -0.12, ..., 0.78]
+// Very different vector = very different product
+</code></pre></div></td></tr></table></div>
+<h3 id="generating-product-embeddings">Generating Product Embeddings</h3>
+<p>Embeddings can be generated from:</p>
+<ol>
+<li><strong>Text Embeddings</strong>: Run product descriptions through models like BERT, sentence-transformers, or OpenAI's embedding API</li>
+<li><strong>Image Embeddings</strong>: Run product images through CNN models like ResNet or CLIP</li>
+<li><strong>Graph Embeddings</strong>: Use Node2Vec or GraphSAGE to learn embeddings from the product graph structure</li>
+<li><strong>Hybrid Embeddings</strong>: Combine multiple sources for richer representations</li>
+</ol>
+<h3 id="storing-embeddings-in-graph-databases">Storing Embeddings in Graph Databases</h3>
+<p>Modern graph databases support vector storage and similarity search:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span></pre></div></td><td class="code"><div><pre><span></span><code>// Store embedding as property
+CREATE (p:Product {
+  name: &quot;Wireless Headphones&quot;,
+  embedding: [0.23, -0.45, 0.87, ...]
+})
+
+// Find similar products using cosine similarity
+MATCH (p:Product {name: &quot;Wireless Headphones&quot;})
+CALL db.index.vector.queryNodes(&#39;product_embeddings&#39;, 10, p.embedding)
+YIELD node, score
+RETURN node.name, score
+</code></pre></div></td></tr></table></div>
+<h3 id="the-power-of-semantic-search">The Power of Semantic Search</h3>
+<p>With embeddings, you can find products that are conceptually similar even without shared categories:</p>
+<ul>
+<li>Query: "something to listen to music while running"</li>
+<li>Results: Wireless earbuds, sport headphones, armband phone holders</li>
+<li>Why: The embedding model understands the semantic intent!</li>
+</ul>
+<h4 id="diagram-embedding-space-visualization">Diagram: Embedding Space Visualization</h4>
+<details markdown="1">
+<summary>Product Embedding Space Visualization</summary>
+Type: chart
+
+Purpose: Show how products cluster in embedding space based on semantic similarity
+
+Bloom Taxonomy: Understand (L2)
+
+Learning Objective: Students will be able to explain how embeddings map products into vector space where distance corresponds to semantic similarity
+
+Chart type: 2D scatter plot (showing PCA/t-SNE reduced embeddings)
+
+Data:
+- 50 products from 5 categories
+- Each point represents a product
+- Position = 2D projection of embedding vector
+- Color = product category
+- Size = price (larger = more expensive)
+
+Categories and colors:
+- Headphones/Audio: Blue
+- Laptops: Green
+- Smartphones: Orange
+- Smart Home: Purple
+- Accessories: Gray
+
+Key features to show:
+- Clear clustering by category
+- Some overlap between related categories (audio accessories near headphones)
+- Outliers that don't fit neatly (hybrid products)
+
+Annotations:
+- Circles drawn around major clusters with labels
+- Arrow showing "semantic distance" between two products
+- Example of cross-category similarity (laptop bag near laptops)
+
+Interactive features:
+- Hover to see product name and details
+- Click to highlight all products in same category
+- Zoom and pan to explore clusters
+- Toggle category visibility
+
+Implementation: Plotly.js or Chart.js with scatter plot
+Canvas size: 700x600px
+</details>
+
+<h2 id="product-metadata-enriching-your-product-graph">Product Metadata: Enriching Your Product Graph</h2>
+<p><strong>Product metadata</strong> encompasses all the additional information that enriches your product nodes beyond basic attributes. Good metadata transforms a simple product listing into a powerful, queryable knowledge asset.</p>
+<h3 id="types-of-product-metadata">Types of Product Metadata</h3>
+<ul>
+<li><strong>Technical Specifications</strong>: Dimensions, weight, materials, compatibility</li>
+<li><strong>Media Assets</strong>: Image URLs, video links, 360° views, AR models</li>
+<li><strong>Compliance Data</strong>: Certifications, safety ratings, country of origin</li>
+<li><strong>Inventory Data</strong>: Stock levels, warehouse locations, restock dates</li>
+<li><strong>Marketing Data</strong>: Keywords, search tags, promotional flags</li>
+<li><strong>Analytics Data</strong>: View counts, conversion rates, return rates</li>
+</ul>
+<h3 id="metadata-as-properties-vs-separate-nodes">Metadata as Properties vs Separate Nodes</h3>
+<p>When should metadata be a property on the Product node vs a separate connected node?</p>
+<table>
+<thead>
+<tr>
+<th>Store as Property</th>
+<th>Store as Separate Node</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Single values (weight, price)</td>
+<td>Shared values (brand, manufacturer)</td>
+</tr>
+<tr>
+<td>Product-specific data</td>
+<td>Reusable across products</td>
+</tr>
+<tr>
+<td>Rarely queried independently</td>
+<td>Frequently filtered/aggregated</td>
+</tr>
+<tr>
+<td>Simple types (string, number)</td>
+<td>Complex structures with own attributes</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Example</strong>: Brand should be a node because thousands of products share the same brand, and you might want to store brand metadata (logo, description, country).</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code>// Brand as separate node
+(Product)-[:MADE_BY]-&gt;(Brand {name: &quot;Apple&quot;, country: &quot;USA&quot;, logo_url: &quot;...&quot;})
+
+// vs Brand as property (less flexible)
+(Product {brand: &quot;Apple&quot;})
+</code></pre></div></td></tr></table></div>
+<h3 id="building-rich-product-profiles">Building Rich Product Profiles</h3>
+<p>A well-modeled product in a graph might have connections to:</p>
+<ul>
+<li>Categories (multiple taxonomies)</li>
+<li>Brand/Manufacturer</li>
+<li>Suppliers</li>
+<li>Reviews</li>
+<li>Customers who purchased</li>
+<li>Related/similar products</li>
+<li>Price history</li>
+<li>Inventory locations</li>
+</ul>
+<p>This network of relationships is what makes graph databases so powerful for e-commerce—you can traverse any path to answer complex questions.</p>
+<h2 id="product-reviews-the-voice-of-the-customer">Product Reviews: The Voice of the Customer</h2>
+<p>We've modeled products beautifully, but we're missing something crucial: what do customers actually think? <strong>Product reviews</strong> add a critical dimension to your product graph.</p>
+<h3 id="modeling-reviews-as-nodes">Modeling Reviews as Nodes</h3>
+<p>Reviews deserve their own nodes because they have:</p>
+<ul>
+<li>Their own properties (text, rating, date, helpful votes)</li>
+<li>Relationships to both products AND customers</li>
+<li>Potential for sentiment analysis and NLP</li>
+</ul>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code>(Customer)-[:WROTE]-&gt;(Review)-[:REVIEWS]-&gt;(Product)
+</code></pre></div></td></tr></table></div>
+<p>This structure enables powerful queries:</p>
+<ul>
+<li>"Find all 5-star reviews for this product"</li>
+<li>"Find customers who frequently write detailed reviews"</li>
+<li>"Find products with reviews mentioning 'battery life'"</li>
+</ul>
+<h3 id="review-properties">Review Properties</h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>review_id</td>
+<td>String</td>
+<td>Unique identifier</td>
+</tr>
+<tr>
+<td>rating</td>
+<td>Integer</td>
+<td>Star rating (1-5)</td>
+</tr>
+<tr>
+<td>title</td>
+<td>String</td>
+<td>Review headline</td>
+</tr>
+<tr>
+<td>body</td>
+<td>Text</td>
+<td>Full review text</td>
+</tr>
+<tr>
+<td>date</td>
+<td>DateTime</td>
+<td>When review was posted</td>
+</tr>
+<tr>
+<td>helpful_votes</td>
+<td>Integer</td>
+<td>Upvotes from other customers</td>
+</tr>
+<tr>
+<td>verified_purchase</td>
+<td>Boolean</td>
+<td>Customer actually bought it</td>
+</tr>
+<tr>
+<td>images</td>
+<td>Array</td>
+<td>Customer-uploaded photos</td>
+</tr>
+</tbody>
+</table>
+<h3 id="the-customer-review-product-triangle">The Customer-Review-Product Triangle</h3>
+<p>This three-way relationship unlocks insights:</p>
+<ul>
+<li><strong>For Products</strong>: Aggregate ratings, identify common complaints</li>
+<li><strong>For Customers</strong>: Understand preferences, build trust profiles</li>
+<li><strong>For Reviews</strong>: Validate authenticity, surface helpful content</li>
+</ul>
+<h4 id="diagram-review-relationship-model">Diagram: Review Relationship Model</h4>
+<details markdown="1">
+<summary>Customer-Review-Product Relationship Model</summary>
+Type: graph-model
+
+Purpose: Illustrate the three-way relationship between customers, reviews, and products
+
+Bloom Taxonomy: Understand (L2)
+
+Learning Objective: Students will be able to explain how reviews connect customers and products and what properties each node type contains
+
+Node types:
+1. Customer (blue circles)
+   - Properties: customer_id, name, member_since, review_count
+   - 3 sample customers
+
+2. Review (yellow stars)
+   - Properties: rating, title, date, helpful_votes, verified_purchase
+   - 5 sample reviews (mix of ratings)
+
+3. Product (green rectangles)
+   - Properties: name, average_rating, review_count
+   - 2 sample products
+
+Edge types:
+1. WROTE (customer to review)
+   - Solid blue arrow
+   - Properties: none
+
+2. REVIEWS (review to product)
+   - Solid green arrow
+   - Properties: none
+
+3. PURCHASED (customer to product)
+   - Dashed orange arrow
+   - Properties: purchase_date, order_id
+
+Sample data showing:
+- One customer with 3 reviews across 2 products
+- One product with reviews from multiple customers
+- Mix of verified and unverified purchases
+
+Layout: Three rows - customers top, reviews middle, products bottom
+
+Visual styling:
+- Review node size varies with rating (5-star = largest)
+- Review color intensity varies with helpful_votes
+- Verified purchase edge shown differently than unverified
+
+Interactive features:
+- Click customer: highlight all their reviews
+- Click product: highlight all its reviews
+- Click review: show full details panel
+
+Color scheme:
+- Customers: Blue (#4169E1)
+- Reviews: Yellow (#FFD700) with rating-based intensity
+- Products: Green (#228B22)
+- WROTE edges: Blue
+- REVIEWS edges: Green
+- PURCHASED edges: Orange dashed
+
+Implementation: vis-network
+Canvas size: 700x500px
+</details>
+
+<h2 id="review-sentiment-understanding-what-customers-feel">Review Sentiment: Understanding What Customers Feel</h2>
+<p>A 4-star rating tells you something, but what exactly? <strong>Sentiment analysis</strong> digs deeper into review text to understand customer emotions and opinions.</p>
+<h3 id="beyond-star-ratings">Beyond Star Ratings</h3>
+<p>Consider these two 3-star reviews:</p>
+<blockquote>
+<p>"The product works great for basic tasks, but I expected more features at this price point."</p>
+<p>"Arrived damaged but customer service sent a replacement immediately. Product itself is excellent."</p>
+</blockquote>
+<p>Both are 3 stars, but the sentiment is quite different! The first suggests a mismatch between expectations and value. The second describes a great product with a shipping problem.</p>
+<h3 id="aspect-based-sentiment">Aspect-Based Sentiment</h3>
+<p>Modern sentiment analysis identifies sentiment for specific <strong>aspects</strong> of a product:</p>
+<table>
+<thead>
+<tr>
+<th>Aspect</th>
+<th>Sentiment</th>
+<th>Confidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Build Quality</td>
+<td>Positive</td>
+<td>0.92</td>
+</tr>
+<tr>
+<td>Battery Life</td>
+<td>Negative</td>
+<td>0.87</td>
+</tr>
+<tr>
+<td>Price/Value</td>
+<td>Neutral</td>
+<td>0.65</td>
+</tr>
+<tr>
+<td>Customer Service</td>
+<td>Positive</td>
+<td>0.94</td>
+</tr>
+</tbody>
+</table>
+<h3 id="storing-sentiment-in-your-graph">Storing Sentiment in Your Graph</h3>
+<p>You can store sentiment analysis results as:</p>
+<ol>
+<li><strong>Review Properties</strong>: Add sentiment_score, detected_aspects to Review nodes</li>
+<li><strong>Separate Sentiment Nodes</strong>: For complex multi-aspect analysis</li>
+<li><strong>Product Aggregate Properties</strong>: average_sentiment, top_complaints</li>
+</ol>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span></pre></div></td><td class="code"><div><pre><span></span><code>(Review {
+  rating: 4,
+  body: &quot;Great headphones but battery dies fast...&quot;,
+  overall_sentiment: 0.6,
+  aspects: [&quot;sound_quality:positive&quot;, &quot;battery:negative&quot;]
+})
+</code></pre></div></td></tr></table></div>
+<h3 id="using-sentiment-for-recommendations">Using Sentiment for Recommendations</h3>
+<p>Sentiment data supercharges recommendations:</p>
+<ul>
+<li>"Show me products with positive battery life sentiment"</li>
+<li>"Find alternatives to products where customers complain about durability"</li>
+<li>"Recommend products where verified purchasers express satisfaction"</li>
+</ul>
+<h4 id="diagram-sentiment-analysis-dashboard">Diagram: Sentiment Analysis Dashboard</h4>
+<details markdown="1">
+<summary>Review Sentiment Analysis Dashboard</summary>
+Type: infographic
+
+Purpose: Visualize aggregated sentiment analysis results for a product's reviews
+
+Bloom Taxonomy: Analyze (L4)
+
+Learning Objective: Students will be able to analyze sentiment patterns across multiple product reviews to identify strengths and weaknesses
+
+Layout: Dashboard with multiple components
+
+Components:
+1. Overall Sentiment Gauge (top left)
+   - Semicircle gauge showing overall sentiment score (0-100)
+   - Color gradient from red (negative) through yellow (neutral) to green (positive)
+   - Current value highlighted with needle
+
+2. Star Rating Distribution (top right)
+   - Horizontal bar chart showing count of 1-5 star reviews
+   - Bars colored by sentiment: even 4-star reviews can have negative sentiment
+
+3. Aspect Sentiment Chart (middle)
+   - Horizontal diverging bar chart
+   - Aspects listed: Sound Quality, Comfort, Battery Life, Build Quality, Value
+   - Bars extend left (negative) or right (positive)
+   - Bar length indicates number of mentions
+   - Bar color indicates sentiment strength
+
+4. Sentiment Over Time (bottom left)
+   - Line chart showing average sentiment by month
+   - Useful for tracking if product quality changed
+
+5. Word Cloud (bottom right)
+   - Most common words from positive reviews in green
+   - Most common words from negative reviews in red
+   - Size indicates frequency
+
+Interactive features:
+- Click aspect bar to see example reviews mentioning that aspect
+- Hover over timeline to see specific month's sentiment breakdown
+- Click word in cloud to filter to reviews containing it
+
+Sample data for "Wireless Gaming Headset":
+- Overall sentiment: 72/100
+- 450 total reviews
+- Top positive aspects: Sound Quality, Comfort
+- Top negative aspects: Battery Life, Microphone Quality
+
+Color scheme:
+- Positive: Green gradient (#228B22 to #90EE90)
+- Negative: Red gradient (#DC143C to #FFA07A)
+- Neutral: Yellow (#FFD700)
+- Background: Light gray (#F5F5F5)
+
+Implementation: Chart.js or D3.js for charts, HTML/CSS for layout
+Canvas size: 900x700px
+</details>
+
+<h2 id="fake-reviews-the-dark-side-of-social-proof">Fake Reviews: The Dark Side of Social Proof</h2>
+<p>Here's an uncomfortable truth: <strong>fake reviews are everywhere</strong>. Studies suggest that 30-40% of online reviews may be fake or manipulated. For graph database practitioners, this presents both a challenge and an opportunity.</p>
+<h3 id="types-of-fake-reviews">Types of Fake Reviews</h3>
+<ol>
+<li><strong>Purchased Reviews</strong>: Sellers pay for positive reviews</li>
+<li><strong>Competitor Attacks</strong>: Negative reviews to harm rival products</li>
+<li><strong>Review Rings</strong>: Networks of accounts that review each other's products</li>
+<li><strong>Incentivized Reviews</strong>: "Free product in exchange for review"</li>
+<li><strong>Bot-Generated Reviews</strong>: Automated posting of generic content</li>
+</ol>
+<h3 id="why-fake-reviews-matter-for-product-graphs">Why Fake Reviews Matter for Product Graphs</h3>
+<p>Fake reviews corrupt your data:</p>
+<ul>
+<li><strong>Ratings become unreliable</strong>: Average ratings no longer reflect true quality</li>
+<li><strong>Recommendations skew</strong>: Systems recommend products with manipulated reviews</li>
+<li><strong>Customer trust erodes</strong>: Users lose faith in your platform</li>
+<li><strong>Legal liability</strong>: FTC and other regulators are cracking down</li>
+</ul>
+<h3 id="red-flags-for-fake-reviews">Red Flags for Fake Reviews</h3>
+<table>
+<thead>
+<tr>
+<th>Pattern</th>
+<th>What It Suggests</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Many reviews posted in short timeframe</td>
+<td>Review bombing campaign</td>
+</tr>
+<tr>
+<td>Generic language, no specific details</td>
+<td>Bot or template-generated</td>
+</tr>
+<tr>
+<td>Reviewer has only reviewed one product</td>
+<td>Created for single purpose</td>
+</tr>
+<tr>
+<td>Reviewer posts many reviews same day</td>
+<td>Professional reviewer or bot</td>
+</tr>
+<tr>
+<td>Product has only 5-star OR 1-star reviews</td>
+<td>Manipulation on both sides</td>
+</tr>
+<tr>
+<td>Review sentiment doesn't match rating</td>
+<td>Copy-pasted wrong text</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition danger">
+<p class="admonition-title">The Fake Review Problem is Serious</p>
+<p>Amazon removed over 200 million suspected fake reviews in 2022 alone. Platforms that don't address this problem lose customer trust—and potentially face legal action. Graph databases are uniquely suited to detect these patterns through relationship analysis.</p>
+</div>
+<h2 id="review-fraud-detection-graph-analytics-to-the-rescue">Review Fraud Detection: Graph Analytics to the Rescue</h2>
+<p>This is where graph databases demonstrate their superpower. <strong>Review fraud detection</strong> using graph analysis can identify patterns that traditional approaches miss.</p>
+<h3 id="why-graphs-excel-at-fraud-detection">Why Graphs Excel at Fraud Detection</h3>
+<p>Fraud is fundamentally a network problem. Fraudsters don't operate in isolation—they form networks:</p>
+<ul>
+<li>Reviewers connected by IP addresses</li>
+<li>Accounts created around the same time</li>
+<li>Review patterns that coordinate across products</li>
+<li>Payment methods shared across accounts</li>
+</ul>
+<p>Graph databases can traverse these hidden connections instantly.</p>
+<h3 id="graph-based-fraud-signals">Graph-Based Fraud Signals</h3>
+<h4 id="signal-1-reviewer-network-density">Signal 1: Reviewer Network Density</h4>
+<p>Legitimate reviewers have sparse connections. Fraudulent review rings have dense connections.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code>// Find reviewers who share IP addresses
+MATCH (r1:Reviewer)-[:USES_IP]-&gt;(ip:IPAddress)&lt;-[:USES_IP]-(r2:Reviewer)
+WHERE r1 &lt;&gt; r2
+RETURN r1, r2, ip, count(*) as shared_sessions
+ORDER BY shared_sessions DESC
+</code></pre></div></td></tr></table></div>
+<h4 id="signal-2-temporal-patterns">Signal 2: Temporal Patterns</h4>
+<p>Real reviews trickle in over time. Fake campaigns show bursts.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code>// Detect review bursts
+MATCH (p:Product)&lt;-[:REVIEWS]-(r:Review)
+WITH p, date(r.date) as review_date, count(*) as daily_reviews
+WHERE daily_reviews &gt; 10
+RETURN p.name, review_date, daily_reviews
+</code></pre></div></td></tr></table></div>
+<h4 id="signal-3-reviewer-product-bipartite-analysis">Signal 3: Reviewer-Product Bipartite Analysis</h4>
+<p>When you project reviewers and products into a bipartite graph, fraud rings become visible as unusual clustering.</p>
+<h4 id="signal-4-account-characteristics">Signal 4: Account Characteristics</h4>
+<p>New accounts, single-product reviewers, and accounts with burst activity patterns are suspicious.</p>
+<h3 id="building-a-fraud-score">Building a Fraud Score</h3>
+<p>Combine multiple signals into a composite fraud score:</p>
+<table>
+<thead>
+<tr>
+<th>Signal</th>
+<th>Weight</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Network Clustering</td>
+<td>0.25</td>
+<td>Shared IPs, devices, payment methods</td>
+</tr>
+<tr>
+<td>Temporal Burst</td>
+<td>0.20</td>
+<td>Reviews in short time window</td>
+</tr>
+<tr>
+<td>Account Age</td>
+<td>0.15</td>
+<td>New accounts are riskier</td>
+</tr>
+<tr>
+<td>Review Diversity</td>
+<td>0.15</td>
+<td>Single-product reviewers suspicious</td>
+</tr>
+<tr>
+<td>Linguistic Analysis</td>
+<td>0.15</td>
+<td>Generic/templated language</td>
+</tr>
+<tr>
+<td>Rating Pattern</td>
+<td>0.10</td>
+<td>All 5-star or all 1-star is suspicious</td>
+</tr>
+</tbody>
+</table>
+<p>Products or reviewers with fraud scores above a threshold get flagged for human review.</p>
+<h4 id="diagram-review-fraud-detection-network">Diagram: Review Fraud Detection Network</h4>
+<details markdown="1">
+<summary>Review Fraud Detection Network Visualization</summary>
+Type: graph-model
+
+Purpose: Visualize how graph analysis reveals hidden connections in a fraudulent review network
+
+Bloom Taxonomy: Evaluate (L5)
+
+Learning Objective: Students will be able to evaluate graph patterns to distinguish legitimate reviewer behavior from fraudulent review ring activity
+
+Node types:
+1. Reviewer (circles)
+   - Legitimate reviewers: Blue, scattered
+   - Suspicious reviewers: Red, clustered together
+   - Properties: account_age, review_count, fraud_score
+
+2. Product (squares)
+   - Normal products: Green
+   - Targeted products: Orange (receiving fake reviews)
+   - Properties: review_count, avg_rating, fraud_flag
+
+3. IP Address (small diamonds)
+   - Gray color
+   - Shown only when shared by multiple reviewers
+
+4. Review (small dots on edges)
+   - Color indicates rating (green=5, yellow=3, red=1)
+
+Edge types:
+1. WROTE_REVIEW (reviewer to product)
+   - Line style indicates review authenticity confidence
+   - Solid = likely legitimate
+   - Dashed = suspicious
+
+2. SHARES_IP (reviewer to IP to reviewer)
+   - Red lines connecting suspicious reviewers
+   - Show hidden network connections
+
+Sample scenario showing:
+- 20 legitimate reviewers with sparse connections
+- 8 fraudulent reviewers in tight cluster
+- 3 targeted products receiving coordinated reviews
+- IP addresses revealing connections between fraud accounts
+- Temporal annotations showing review burst timing
+
+Layout: Force-directed with fraud cluster emphasized
+
+Interactive features:
+- Toggle to show/hide IP connections
+- Slider to filter by fraud score threshold
+- Click reviewer to highlight all their reviews
+- Animation showing review timeline
+- Compare "before detection" vs "after detection" views
+
+Visual styling:
+- Legitimate subgraph: Calm blues and greens
+- Fraud subgraph: Angry reds and oranges
+- Connection lines: Thickness indicates strength of fraud signal
+- Cluster highlight: Red dashed boundary around fraud ring
+
+Color scheme:
+- Legitimate reviewers: Blue (#4169E1)
+- Suspicious reviewers: Red (#DC143C)
+- Normal products: Green (#228B22)
+- Targeted products: Orange (#FF8C00)
+- IP addresses: Gray (#808080)
+- Fraud connections: Red (#FF0000)
+
+Implementation: vis-network with custom clustering
+Canvas size: 900x700px
+</details>
+
+<h4 id="diagram-fraud-detection-microsim">Diagram: Fraud Detection MicroSim</h4>
+<details markdown="1">
+<summary>Review Fraud Detection MicroSim</summary>
+Type: microsim
+
+Purpose: Interactive simulation allowing students to adjust fraud detection parameters and see how different thresholds affect detection accuracy
+
+Bloom Taxonomy: Evaluate (L5)
+
+Learning Objective: Students will be able to evaluate trade-offs between fraud detection sensitivity and false positive rates
+
+Canvas layout (900x600px):
+- Left side (550x600): Network visualization of reviewers and products
+- Right side (350x600): Control panel and metrics
+
+Visual elements:
+- Reviewer nodes colored on gradient from green (legitimate) to red (suspicious)
+- Product nodes showing review count and fraud alert status
+- Edges representing reviews, thickness = rating
+- Real-time updating fraud scores
+- Confusion matrix display
+
+Interactive controls:
+- Slider: Network clustering threshold (0.1-1.0)
+- Slider: Temporal burst threshold (5-50 reviews/day)
+- Slider: Account age minimum (0-365 days)
+- Slider: Overall fraud score threshold (0.0-1.0)
+- Dropdown: Visualization mode (full network, fraud only, legitimate only)
+- Button: "Run Detection Algorithm"
+- Button: "Reveal Ground Truth"
+- Toggle: Show IP connections
+
+Metrics display (updating in real-time):
+- True Positives: Correctly identified fraud
+- False Positives: Legitimate flagged as fraud
+- True Negatives: Correctly identified legitimate
+- False Negatives: Missed fraud
+- Precision, Recall, F1 Score
+- ROC curve mini-chart
+
+Default parameters:
+- Network clustering: 0.5
+- Temporal burst: 15
+- Account age: 30 days
+- Fraud threshold: 0.6
+
+Behavior:
+- Adjusting sliders immediately recalculates fraud scores
+- Nodes animate color change as scores update
+- Ground truth revealed shows actual fraud vs legitimate
+- Confusion matrix updates with each parameter change
+- Students optimize parameters to maximize F1 score
+
+Sample data:
+- 100 reviewers (70 legitimate, 30 fraudulent)
+- 25 products
+- 500 reviews
+- Pre-computed features for each reviewer
+- Hidden "ground truth" labels for validation
+
+Implementation notes:
+- Use p5.js for rendering
+- Pre-calculate all features for responsive interaction
+- Store ground truth separately from displayed scores
+- Animate transitions smoothly
+- Track student's best F1 score achieved
+</details>
+
+<h2 id="putting-it-all-together-the-product-graph-ecosystem">Putting It All Together: The Product Graph Ecosystem</h2>
+<p>We've covered a lot of ground. Let's step back and see how all these concepts interconnect to form a complete product graph ecosystem.</p>
+<h3 id="the-complete-product-graph-schema">The Complete Product Graph Schema</h3>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span>
+<span class="normal">19</span>
+<span class="normal">20</span>
+<span class="normal">21</span>
+<span class="normal">22</span>
+<span class="normal">23</span>
+<span class="normal">24</span>
+<span class="normal">25</span>
+<span class="normal">26</span></pre></div></td><td class="code"><div><pre><span></span><code>// Core entities
+(:Product)
+(:Category)
+(:Brand)
+(:Customer)
+(:Review)
+(:Reviewer)
+
+// Product relationships
+(Product)-[:IN_CATEGORY]-&gt;(Category)
+(Product)-[:MADE_BY]-&gt;(Brand)
+(Product)-[:SIMILAR_TO {score: 0.87}]-&gt;(Product)
+(Product)-[:FREQUENTLY_BOUGHT_WITH]-&gt;(Product)
+
+// Taxonomy relationships
+(Category)-[:PARENT_OF]-&gt;(Category)
+(Category)-[:IN_TAXONOMY]-&gt;(Taxonomy)
+
+// Review relationships
+(Customer)-[:WROTE]-&gt;(Review)-[:REVIEWS]-&gt;(Product)
+(Customer)-[:PURCHASED]-&gt;(Product)
+
+// Fraud detection relationships
+(Reviewer)-[:USES_IP]-&gt;(IPAddress)
+(Reviewer)-[:USES_DEVICE]-&gt;(Device)
+(Review)-[:HAS_FRAUD_SCORE {score: 0.23}]-&gt;(Review)
+</code></pre></div></td></tr></table></div>
+<h3 id="the-value-chain">The Value Chain</h3>
+<p>Each concept we covered builds on the previous ones:</p>
+<ol>
+<li><strong>Product Lists</strong> → Basic nodes to work with</li>
+<li><strong>Product Groupings</strong> → Organize for browsing</li>
+<li><strong>Taxonomies</strong> → Enable navigation and inheritance</li>
+<li><strong>Multiple Taxonomies</strong> → Support diverse customer journeys</li>
+<li><strong>Classification Tools</strong> → Scale categorization</li>
+<li><strong>Product Similarity</strong> → Enable "more like this"</li>
+<li><strong>Product Embeddings</strong> → Semantic understanding</li>
+<li><strong>Product Metadata</strong> → Rich, queryable profiles</li>
+<li><strong>Product Reviews</strong> → Customer voice</li>
+<li><strong>Review Sentiment</strong> → Deep understanding</li>
+<li><strong>Fake Reviews</strong> → Threat awareness</li>
+<li><strong>Fraud Detection</strong> → Trust preservation</li>
+</ol>
+<h3 id="real-world-impact">Real-World Impact</h3>
+<p>Remember those Amazon numbers from the beginning? Now you understand HOW they achieve that:</p>
+<ul>
+<li><strong>100+ billion nodes</strong>: Products, customers, reviews, categories, all connected</li>
+<li><strong>35% of revenue from recommendations</strong>: Similarity, embeddings, co-purchase analysis</li>
+<li><strong>$150-170 billion annually</strong>: The compound effect of getting product modeling right</li>
+</ul>
+<p>Your product graph might start smaller, but the same principles apply. A well-modeled product graph is a strategic asset that:</p>
+<ul>
+<li>Increases average order value (better recommendations)</li>
+<li>Reduces returns (customers find what they actually need)</li>
+<li>Builds trust (authentic reviews, fraud detection)</li>
+<li>Enables AI (embeddings, semantic search, personalization)</li>
+</ul>
+<h2 id="key-takeaways">Key Takeaways</h2>
+<details class="success">
+<summary>Chapter Summary - Click to Expand</summary>
+<p><strong>Product Foundations</strong></p>
+<ul>
+<li>Product nodes need well-designed properties: IDs, names, prices, SKUs</li>
+<li>Product groupings enable organization for browsing and marketing</li>
+<li>Groupings work best as nodes (not properties) for flexibility</li>
+</ul>
+<p><strong>Taxonomies and Classification</strong></p>
+<ul>
+<li>Hierarchical taxonomies enable navigation and inheritance</li>
+<li>Multiple taxonomies support different customer browsing behaviors</li>
+<li>AI classification tools scale categorization of large catalogs</li>
+<li>Graph structure itself improves classification accuracy</li>
+</ul>
+<p><strong>Similarity and Recommendations</strong></p>
+<ul>
+<li>Product similarity can be attribute-based, behavior-based, or semantic</li>
+<li>Embeddings enable semantic similarity beyond explicit attributes</li>
+<li>Vector storage in graph databases powers modern semantic search</li>
+<li>The recommendation engine is worth billions to major retailers</li>
+</ul>
+<p><strong>Reviews and Trust</strong></p>
+<ul>
+<li>Reviews connect customers and products in powerful three-way relationships</li>
+<li>Sentiment analysis extracts meaning beyond star ratings</li>
+<li>Fake reviews are a serious problem affecting 30-40% of online reviews</li>
+<li>Graph analysis excels at detecting fraud through network patterns</li>
+</ul>
+<p><strong>Strategic Value</strong></p>
+<ul>
+<li>Amazon's product graph contains 100+ billion nodes</li>
+<li>35% of Amazon's revenue ($150-170B) is driven by recommendations</li>
+<li>World-class product modeling is a competitive advantage</li>
+<li>Graph databases are uniquely suited for this domain</li>
+</ul>
+</details>
+<h2 id="exercises">Exercises</h2>
+<ol>
+<li>
+<p><strong>Design a Product Schema</strong>: Create a graph schema for an online bookstore including products, authors, categories, and reviews. What properties would each node type have?</p>
+</li>
+<li>
+<p><strong>Multi-Taxonomy Challenge</strong>: A single product "Wireless Charging Pad" could be classified in multiple ways. Design at least 4 different taxonomies and show how the product connects to each.</p>
+</li>
+<li>
+<p><strong>Fraud Detection Query</strong>: Write a pseudo-query to find reviewers who have left more than 10 reviews in a single day, all with 5-star ratings.</p>
+</li>
+<li>
+<p><strong>Embedding Use Case</strong>: Describe how you would use product embeddings to build a "visually similar products" feature for a furniture store.</p>
+</li>
+<li>
+<p><strong>Business Case Analysis</strong>: If a smaller e-commerce site has $10 million in annual revenue and implements a recommendation engine that influences 20% of sales with a 15% uplift, what's the annual revenue impact?</p>
+</li>
+</ol>
+<h2 id="whats-next">What's Next?</h2>
+<p>Now that you understand product modeling, we're ready to tackle one of the most challenging aspects of any data model: <strong>space and location</strong>. In the next chapter, we'll explore how to model geographic data, calculate distances, and build location-aware applications using graph databases.</p>
+<p>Get ready to put products on the map—literally!</p>
 
 
 
@@ -1533,7 +4591,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../03-modeling-customers/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Chapter 3: Modeling Customers">
+          <a href="../03-modeling-customers/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Modeling Customers">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -1543,20 +4601,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Chapter 3: Modeling Customers
+                Modeling Customers
               </div>
             </div>
           </a>
         
         
           
-          <a href="../05-modeling-space/" class="md-footer__link md-footer__link--next" aria-label="Next: Chapter 5: Modeling Space">
+          <a href="../05-modeling-space/" class="md-footer__link md-footer__link--next" aria-label="Next: Modeling Space">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Chapter 5: Modeling Space
+                Modeling Space
               </div>
             </div>
             <div class="md-footer__button md-icon">

@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://dmccreary.github.io/graph-data-modeling-course/chapters/14-modeling-rules/">
       
       
-        <link rel="prev" href="../13-modeling-scenes/">
+        <link rel="prev" href="../13-scene-graphs/">
       
       
         <link rel="next" href="../15-modeling-code/">
@@ -26,7 +26,7 @@
     
     
       
-        <title>Chapter 14: Modeling Business Rules - Graph Data Modeling</title>
+        <title>Modeling Rules - Graph Data Modeling</title>
       
     
     
@@ -73,7 +73,7 @@
       
         <meta  property="og:type"  content="website" >
       
-        <meta  property="og:title"  content="Chapter 14: Modeling Business Rules - Graph Data Modeling" >
+        <meta  property="og:title"  content="Modeling Rules - Graph Data Modeling" >
       
         <meta  property="og:description"  content="An undergraduate college-level course on graph data modeling with AI. All content licensed Creative Commons ShareAlike Attribution Noncommercial" >
       
@@ -89,7 +89,7 @@
       
         <meta  name="twitter:card"  content="summary_large_image" >
       
-        <meta  name="twitter:title"  content="Chapter 14: Modeling Business Rules - Graph Data Modeling" >
+        <meta  name="twitter:title"  content="Modeling Rules - Graph Data Modeling" >
       
         <meta  name="twitter:description"  content="An undergraduate college-level course on graph data modeling with AI. All content licensed Creative Commons ShareAlike Attribution Noncommercial" >
       
@@ -114,7 +114,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#chapter-14-modeling-business-rules" class="md-skip">
+        <a href="#modeling-rules" class="md-skip">
           Skip to content
         </a>
       
@@ -149,7 +149,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Chapter 14: Modeling Business Rules
+              Modeling Rules
             
           </span>
         </div>
@@ -437,10 +437,6 @@
           
         
       
-        
-          
-        
-      
     
     
     
@@ -492,7 +488,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 1: Introduction to Graph Data Modeling
+    Introduction to Graph Data Modeling
   </span>
   
 
@@ -509,11 +505,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../02-concepts/" class="md-nav__link">
+      <a href="../02-graph-fundamentals/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 2: Graph Data Modeling Concepts
+    Graph Fundamentals
   </span>
   
 
@@ -534,7 +530,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 3: Modeling Customers
+    Modeling Customers
   </span>
   
 
@@ -555,7 +551,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 4: Modeling Products
+    Modeling Products
   </span>
   
 
@@ -576,7 +572,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 5: Modeling Space
+    Modeling Space
   </span>
   
 
@@ -597,7 +593,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 6: Modeling Time
+    Modeling Time
   </span>
   
 
@@ -614,11 +610,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../07-modeling-concepts/" class="md-nav__link">
+      <a href="../07-knowledge-graphs/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 7: Modeling Concepts
+    Knowledge Graphs and Concepts
   </span>
   
 
@@ -639,7 +635,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 8: Modeling Language
+    Modeling Language
   </span>
   
 
@@ -656,11 +652,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../09-modeling-fraud/" class="md-nav__link">
+      <a href="../09-fraud-detection/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 9: Modeling Fraud and Investigations
+    Fraud Detection
   </span>
   
 
@@ -677,11 +673,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../10-modeling-healthcare/" class="md-nav__link">
+      <a href="../10-healthcare-modeling/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 10: Modeling Healthcare
+    Healthcare Modeling
   </span>
   
 
@@ -702,7 +698,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 11: Entity Resolution
+    Entity Resolution
   </span>
   
 
@@ -723,7 +719,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 12: Digital Twins
+    Digital Twins
   </span>
   
 
@@ -740,11 +736,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../13-modeling-scenes/" class="md-nav__link">
+      <a href="../13-scene-graphs/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 13: Modeling Scenes
+    Scene Graphs
   </span>
   
 
@@ -774,7 +770,7 @@
           
   
   <span class="md-ellipsis">
-    Chapter 14: Modeling Business Rules
+    Modeling Rules
   </span>
   
 
@@ -785,7 +781,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 14: Modeling Business Rules
+    Modeling Rules
   </span>
   
 
@@ -807,87 +803,27 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#rule-engines" class="md-nav__link">
+  <a href="#summary" class="md-nav__link">
     <span class="md-ellipsis">
-      Rule Engines
+      Summary
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#rules-and-workflows" class="md-nav__link">
+  <a href="#concepts-covered" class="md-nav__link">
     <span class="md-ellipsis">
-      Rules and Workflows
+      Concepts Covered
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#rule-modeling" class="md-nav__link">
+  <a href="#learning-objectives" class="md-nav__link">
     <span class="md-ellipsis">
-      Rule Modeling
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Rule Modeling">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#business-process-modeling-notation" class="md-nav__link">
-    <span class="md-ellipsis">
-      Business Process Modeling Notation
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#decision-trees" class="md-nav__link">
-    <span class="md-ellipsis">
-      Decision Trees
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#validation-rules" class="md-nav__link">
-    <span class="md-ellipsis">
-      Validation Rules
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#data-mining" class="md-nav__link">
-    <span class="md-ellipsis">
-      Data Mining
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#rule-execution" class="md-nav__link">
-    <span class="md-ellipsis">
-      Rule Execution
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#exchanging-rules" class="md-nav__link">
-    <span class="md-ellipsis">
-      Exchanging Rules
+      Learning Objectives
     </span>
   </a>
   
@@ -913,7 +849,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 15: Modeling Code
+    Modeling Code
   </span>
   
 
@@ -930,11 +866,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../16-modeling-security-threats/" class="md-nav__link">
+      <a href="../16-security-threats/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 16: Modeling Security Threats
+    Security Threat Modeling
   </span>
   
 
@@ -951,11 +887,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../17-modeling-processes/" class="md-nav__link">
+      <a href="../17-process-events/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 17: Modeling Business Processes
+    Process and Event Modeling
   </span>
   
 
@@ -972,11 +908,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../18-modeling-learning/" class="md-nav__link">
+      <a href="../18-learning-systems/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 18: Modeling Learning
+    Learning Systems
   </span>
   
 
@@ -993,11 +929,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../19-modeling-causality/" class="md-nav__link">
+      <a href="../19-causality/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 19: Modeling Causality
+    Causality Modeling
   </span>
   
 
@@ -1014,11 +950,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../20-modeling-linage/" class="md-nav__link">
+      <a href="../20-lineage-provenance/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 20: Modeling Linage
+    Lineage and Provenance
   </span>
   
 
@@ -1039,7 +975,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 21: Modeling Metadata
+    Metadata Modeling
   </span>
   
 
@@ -1056,11 +992,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../22-modeling-supply-chains/" class="md-nav__link">
+      <a href="../22-supply-chains/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 22: Modeling Supply Chains
+    Supply Chain Modeling
   </span>
   
 
@@ -1077,11 +1013,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../23-bitemporal-modeling/" class="md-nav__link">
+      <a href="../23-bitemporal/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 23: Bitemporal Modeling
+    Bitemporal Modeling
   </span>
   
 
@@ -1098,11 +1034,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../24-advanced-topics/" class="md-nav__link">
+      <a href="../24-model-evolution/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 24: Advanced Topics
+    Model Evolution
   </span>
   
 
@@ -1119,11 +1055,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../25-model-evolution/" class="md-nav__link">
+      <a href="../25-brain-architecture/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 25: Model Evolution
+    Brain Architecture
   </span>
   
 
@@ -1140,32 +1076,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../26-brain/" class="md-nav__link">
+      <a href="../26-ai-futures/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 26: Modeling Intelligence: The Brain and Reference Frames
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../27-ai-futures/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Chapter 27: AI and the Future of World Models
+    AI and Graph Futures
   </span>
   
 
@@ -1177,6 +1092,61 @@
             
           </ul>
         </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../learning-graph/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Learning Graph
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
       
     </li>
   
@@ -1247,6 +1217,10 @@
   
     
     
+      
+        
+          
+        
       
         
           
@@ -1443,87 +1417,27 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#rule-engines" class="md-nav__link">
+  <a href="#summary" class="md-nav__link">
     <span class="md-ellipsis">
-      Rule Engines
+      Summary
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#rules-and-workflows" class="md-nav__link">
+  <a href="#concepts-covered" class="md-nav__link">
     <span class="md-ellipsis">
-      Rules and Workflows
+      Concepts Covered
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#rule-modeling" class="md-nav__link">
+  <a href="#learning-objectives" class="md-nav__link">
     <span class="md-ellipsis">
-      Rule Modeling
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Rule Modeling">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#business-process-modeling-notation" class="md-nav__link">
-    <span class="md-ellipsis">
-      Business Process Modeling Notation
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#decision-trees" class="md-nav__link">
-    <span class="md-ellipsis">
-      Decision Trees
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#validation-rules" class="md-nav__link">
-    <span class="md-ellipsis">
-      Validation Rules
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#data-mining" class="md-nav__link">
-    <span class="md-ellipsis">
-      Data Mining
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#rule-execution" class="md-nav__link">
-    <span class="md-ellipsis">
-      Rule Execution
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#exchanging-rules" class="md-nav__link">
-    <span class="md-ellipsis">
-      Exchanging Rules
+      Learning Objectives
     </span>
   </a>
   
@@ -1552,17 +1466,36 @@
   
 
 
-<h1 id="chapter-14-modeling-business-rules">Chapter 14: Modeling Business Rules</h1>
-<p><em>One of the most important decisions in any software architecture is where we place the rules engine.</em> - Scott Vandeleest </p>
-<h2 id="rule-engines">Rule Engines</h2>
-<h2 id="rules-and-workflows">Rules and Workflows</h2>
-<h2 id="rule-modeling">Rule Modeling</h2>
-<h3 id="business-process-modeling-notation">Business Process Modeling Notation</h3>
-<h2 id="decision-trees">Decision Trees</h2>
-<h2 id="validation-rules">Validation Rules</h2>
-<h2 id="data-mining">Data Mining</h2>
-<h2 id="rule-execution">Rule Execution</h2>
-<h2 id="exchanging-rules">Exchanging Rules</h2>
+<h1 id="modeling-rules">Modeling Rules</h1>
+<h2 id="summary">Summary</h2>
+<p>This chapter covers how to model business rules, workflows, and decision logic in graphs. We explore rule engines, in-graph rules, BPMN notation, decision trees, validation rules, and the performance advantages of graph-based rule execution.</p>
+<h2 id="concepts-covered">Concepts Covered</h2>
+<ol>
+<li>Rule Engines</li>
+<li>Context Transfer Challenge</li>
+<li>In-Graph Rules</li>
+<li>Rules and Workflows</li>
+<li>Rule Modeling</li>
+<li>BPMN Notation</li>
+<li>Decision Trees</li>
+<li>Validation Rules</li>
+<li>Data Mining</li>
+<li>Process Mining</li>
+<li>Rule Execution</li>
+<li>Rule Exchange</li>
+<li>Performance Advantage</li>
+</ol>
+<h2 id="learning-objectives">Learning Objectives</h2>
+<p>By the end of this chapter, students will be able to:</p>
+<ul>
+<li>Design rule models within graph databases</li>
+<li>Solve the context transfer challenge with in-graph rules</li>
+<li>Model workflows using BPMN notation in graphs</li>
+<li>Build decision trees as graph structures</li>
+<li>Implement validation rules as graph constraints</li>
+<li>Apply process mining to discover rules from data</li>
+<li>Explain the performance advantage of graph-based rules</li>
+</ul>
 
 
 
@@ -1603,7 +1536,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../13-modeling-scenes/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Chapter 13: Modeling Scenes">
+          <a href="../13-scene-graphs/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Scene Graphs">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -1613,20 +1546,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Chapter 13: Modeling Scenes
+                Scene Graphs
               </div>
             </div>
           </a>
         
         
           
-          <a href="../15-modeling-code/" class="md-footer__link md-footer__link--next" aria-label="Next: Chapter 15: Modeling Code">
+          <a href="../15-modeling-code/" class="md-footer__link md-footer__link--next" aria-label="Next: Modeling Code">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Chapter 15: Modeling Code
+                Modeling Code
               </div>
             </div>
             <div class="md-footer__button md-icon">

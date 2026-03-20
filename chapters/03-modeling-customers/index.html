@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="An undergraduate college-level course on graph data modeling with AI. All content licensed Creative Commons ShareAlike Attribution Noncommercial">
+        <meta name="description" content="Comprehensive guide to modeling customers in graph databases including individuals, households, corporations, and behavior tracking">
       
       
         <meta name="author" content="Dan McCreary">
@@ -15,7 +15,7 @@
         <link rel="canonical" href="https://dmccreary.github.io/graph-data-modeling-course/chapters/03-modeling-customers/">
       
       
-        <link rel="prev" href="../02-concepts/">
+        <link rel="prev" href="../02-graph-fundamentals/">
       
       
         <link rel="next" href="../04-modeling-products/">
@@ -26,7 +26,7 @@
     
     
       
-        <title>Chapter 3: Modeling Customers - Graph Data Modeling</title>
+        <title>Modeling Customers - Graph Data Modeling</title>
       
     
     
@@ -73,9 +73,9 @@
       
         <meta  property="og:type"  content="website" >
       
-        <meta  property="og:title"  content="Chapter 3: Modeling Customers - Graph Data Modeling" >
+        <meta  property="og:title"  content="Modeling Customers - Graph Data Modeling" >
       
-        <meta  property="og:description"  content="An undergraduate college-level course on graph data modeling with AI. All content licensed Creative Commons ShareAlike Attribution Noncommercial" >
+        <meta  property="og:description"  content="Comprehensive guide to modeling customers in graph databases including individuals, households, corporations, and behavior tracking" >
       
         <meta  property="og:image"  content="https://dmccreary.github.io/graph-data-modeling-course/assets/images/social/chapters/03-modeling-customers/index.png" >
       
@@ -89,9 +89,9 @@
       
         <meta  name="twitter:card"  content="summary_large_image" >
       
-        <meta  name="twitter:title"  content="Chapter 3: Modeling Customers - Graph Data Modeling" >
+        <meta  name="twitter:title"  content="Modeling Customers - Graph Data Modeling" >
       
-        <meta  name="twitter:description"  content="An undergraduate college-level course on graph data modeling with AI. All content licensed Creative Commons ShareAlike Attribution Noncommercial" >
+        <meta  name="twitter:description"  content="Comprehensive guide to modeling customers in graph databases including individuals, households, corporations, and behavior tracking" >
       
         <meta  name="twitter:image"  content="https://dmccreary.github.io/graph-data-modeling-course/assets/images/social/chapters/03-modeling-customers/index.png" >
       
@@ -114,7 +114,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#chapter-3-modeling-customers" class="md-skip">
+        <a href="#modeling-customers" class="md-skip">
           Skip to content
         </a>
       
@@ -149,7 +149,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Chapter 3: Modeling Customers
+              Modeling Customers
             
           </span>
         </div>
@@ -437,10 +437,6 @@
           
         
       
-        
-          
-        
-      
     
     
     
@@ -492,7 +488,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 1: Introduction to Graph Data Modeling
+    Introduction to Graph Data Modeling
   </span>
   
 
@@ -509,11 +505,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../02-concepts/" class="md-nav__link">
+      <a href="../02-graph-fundamentals/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 2: Graph Data Modeling Concepts
+    Graph Fundamentals
   </span>
   
 
@@ -543,7 +539,7 @@
           
   
   <span class="md-ellipsis">
-    Chapter 3: Modeling Customers
+    Modeling Customers
   </span>
   
 
@@ -554,7 +550,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 3: Modeling Customers
+    Modeling Customers
   </span>
   
 
@@ -576,37 +572,55 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#defining-customer" class="md-nav__link">
+  <a href="#summary" class="md-nav__link">
     <span class="md-ellipsis">
-      Defining Customer
+      Summary
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#customers-as-individuals" class="md-nav__link">
+  <a href="#concepts-covered" class="md-nav__link">
     <span class="md-ellipsis">
-      Customers as Individuals
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Customers as Individuals">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#locations-and-addresses" class="md-nav__link">
-    <span class="md-ellipsis">
-      Locations and Addresses
+      Concepts Covered
     </span>
   </a>
   
 </li>
+      
+        <li class="md-nav__item">
+  <a href="#learning-objectives" class="md-nav__link">
+    <span class="md-ellipsis">
+      Learning Objectives
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#introduction-the-customer-at-the-center" class="md-nav__link">
+    <span class="md-ellipsis">
+      Introduction: The Customer at the Center
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#customer-definition-what-exactly-is-a-customer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Customer Definition: What Exactly Is a Customer?
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Customer Definition: What Exactly Is a Customer?">
+      <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#modeling-households" class="md-nav__link">
+  <a href="#diagram-customer-entity-types" class="md-nav__link">
     <span class="md-ellipsis">
-      Modeling Households
+      Diagram: Customer Entity Types
     </span>
   </a>
   
@@ -618,46 +632,28 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#customers-as-companies" class="md-nav__link">
+  <a href="#individual-customers-the-person-behind-the-purchase" class="md-nav__link">
     <span class="md-ellipsis">
-      Customers as Companies
+      Individual Customers: The Person Behind the Purchase
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#customers-as-organizations" class="md-nav__link">
-    <span class="md-ellipsis">
-      Customers as Organizations
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#modeling-licenses" class="md-nav__link">
-    <span class="md-ellipsis">
-      Modeling Licenses
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#detecting-abuse" class="md-nav__link">
-    <span class="md-ellipsis">
-      Detecting Abuse
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Detecting Abuse">
+    <nav class="md-nav" aria-label="Individual Customers: The Person Behind the Purchase">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#ip-address-and-vpns" class="md-nav__link">
+  <a href="#diagram-individual-customer-node" class="md-nav__link">
     <span class="md-ellipsis">
-      IP address and VPNs
+      Diagram: Individual Customer Node
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#handling-multiple-identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      Handling Multiple Identities
     </span>
   </a>
   
@@ -665,6 +661,300 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#customer-locations-where-customers-exist-in-space" class="md-nav__link">
+    <span class="md-ellipsis">
+      Customer Locations: Where Customers Exist in Space
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Customer Locations: Where Customers Exist in Space">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-location-hierarchy" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Location Hierarchy
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#customer-addresses-the-street-level-view" class="md-nav__link">
+    <span class="md-ellipsis">
+      Customer Addresses: The Street-Level View
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Customer Addresses: The Street-Level View">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#shared-addresses" class="md-nav__link">
+    <span class="md-ellipsis">
+      Shared Addresses
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#household-modeling-customers-as-collectives" class="md-nav__link">
+    <span class="md-ellipsis">
+      Household Modeling: Customers as Collectives
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Household Modeling: Customers as Collectives">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-household-structure-microsim" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Household Structure MicroSim
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#household-vs-address" class="md-nav__link">
+    <span class="md-ellipsis">
+      Household vs. Address
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#family-relationships-blood-law-and-choice" class="md-nav__link">
+    <span class="md-ellipsis">
+      Family Relationships: Blood, Law, and Choice
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Family Relationships: Blood, Law, and Choice">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#family-relationships-enable-powerful-queries" class="md-nav__link">
+    <span class="md-ellipsis">
+      Family Relationships Enable Powerful Queries
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Family Relationships Enable Powerful Queries">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-family-relationship-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Family Relationship Graph
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#corporate-customers-when-your-customer-is-a-business" class="md-nav__link">
+    <span class="md-ellipsis">
+      Corporate Customers: When Your Customer Is a Business
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Corporate Customers: When Your Customer Is a Business">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#corporate-hierarchies" class="md-nav__link">
+    <span class="md-ellipsis">
+      Corporate Hierarchies
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Corporate Hierarchies">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-corporate-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Corporate Structure
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#organization-customers-beyond-corporations" class="md-nav__link">
+    <span class="md-ellipsis">
+      Organization Customers: Beyond Corporations
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#license-modeling-who-can-use-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      License Modeling: Who Can Use What
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="License Modeling: Who Can Use What">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-license-assignment-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: License Assignment Model
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#license-compliance-patterns" class="md-nav__link">
+    <span class="md-ellipsis">
+      License Compliance Patterns
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#abuse-detection-when-customers-behave-badly" class="md-nav__link">
+    <span class="md-ellipsis">
+      Abuse Detection: When Customers Behave Badly
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Abuse Detection: When Customers Behave Badly">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-abuse-detection-patterns" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Abuse Detection Patterns
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#building-an-abuse-score" class="md-nav__link">
+    <span class="md-ellipsis">
+      Building an Abuse Score
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ip-address-tracking-the-digital-fingerprint" class="md-nav__link">
+    <span class="md-ellipsis">
+      IP Address Tracking: The Digital Fingerprint
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="IP Address Tracking: The Digital Fingerprint">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-ip-tracking-microsim" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: IP Tracking MicroSim
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ip-address-as-shared-entity" class="md-nav__link">
+    <span class="md-ellipsis">
+      IP Address as Shared Entity
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#bringing-it-all-together-the-complete-customer-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      Bringing It All Together: The Complete Customer Graph
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Summary
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    <span class="md-ellipsis">
+      References
+    </span>
+  </a>
   
 </li>
       
@@ -688,7 +978,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 4: Modeling Products
+    Modeling Products
   </span>
   
 
@@ -709,7 +999,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 5: Modeling Space
+    Modeling Space
   </span>
   
 
@@ -730,7 +1020,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 6: Modeling Time
+    Modeling Time
   </span>
   
 
@@ -747,11 +1037,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../07-modeling-concepts/" class="md-nav__link">
+      <a href="../07-knowledge-graphs/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 7: Modeling Concepts
+    Knowledge Graphs and Concepts
   </span>
   
 
@@ -772,7 +1062,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 8: Modeling Language
+    Modeling Language
   </span>
   
 
@@ -789,11 +1079,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../09-modeling-fraud/" class="md-nav__link">
+      <a href="../09-fraud-detection/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 9: Modeling Fraud and Investigations
+    Fraud Detection
   </span>
   
 
@@ -810,11 +1100,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../10-modeling-healthcare/" class="md-nav__link">
+      <a href="../10-healthcare-modeling/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 10: Modeling Healthcare
+    Healthcare Modeling
   </span>
   
 
@@ -835,7 +1125,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 11: Entity Resolution
+    Entity Resolution
   </span>
   
 
@@ -856,7 +1146,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 12: Digital Twins
+    Digital Twins
   </span>
   
 
@@ -873,11 +1163,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../13-modeling-scenes/" class="md-nav__link">
+      <a href="../13-scene-graphs/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 13: Modeling Scenes
+    Scene Graphs
   </span>
   
 
@@ -898,7 +1188,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 14: Modeling Business Rules
+    Modeling Rules
   </span>
   
 
@@ -919,7 +1209,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 15: Modeling Code
+    Modeling Code
   </span>
   
 
@@ -936,11 +1226,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../16-modeling-security-threats/" class="md-nav__link">
+      <a href="../16-security-threats/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 16: Modeling Security Threats
+    Security Threat Modeling
   </span>
   
 
@@ -957,11 +1247,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../17-modeling-processes/" class="md-nav__link">
+      <a href="../17-process-events/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 17: Modeling Business Processes
+    Process and Event Modeling
   </span>
   
 
@@ -978,11 +1268,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../18-modeling-learning/" class="md-nav__link">
+      <a href="../18-learning-systems/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 18: Modeling Learning
+    Learning Systems
   </span>
   
 
@@ -999,11 +1289,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../19-modeling-causality/" class="md-nav__link">
+      <a href="../19-causality/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 19: Modeling Causality
+    Causality Modeling
   </span>
   
 
@@ -1020,11 +1310,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../20-modeling-linage/" class="md-nav__link">
+      <a href="../20-lineage-provenance/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 20: Modeling Linage
+    Lineage and Provenance
   </span>
   
 
@@ -1045,7 +1335,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 21: Modeling Metadata
+    Metadata Modeling
   </span>
   
 
@@ -1062,11 +1352,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../22-modeling-supply-chains/" class="md-nav__link">
+      <a href="../22-supply-chains/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 22: Modeling Supply Chains
+    Supply Chain Modeling
   </span>
   
 
@@ -1083,11 +1373,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../23-bitemporal-modeling/" class="md-nav__link">
+      <a href="../23-bitemporal/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 23: Bitemporal Modeling
+    Bitemporal Modeling
   </span>
   
 
@@ -1104,11 +1394,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../24-advanced-topics/" class="md-nav__link">
+      <a href="../24-model-evolution/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 24: Advanced Topics
+    Model Evolution
   </span>
   
 
@@ -1125,11 +1415,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../25-model-evolution/" class="md-nav__link">
+      <a href="../25-brain-architecture/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 25: Model Evolution
+    Brain Architecture
   </span>
   
 
@@ -1146,32 +1436,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../26-brain/" class="md-nav__link">
+      <a href="../26-ai-futures/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 26: Modeling Intelligence: The Brain and Reference Frames
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../27-ai-futures/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Chapter 27: AI and the Future of World Models
+    AI and Graph Futures
   </span>
   
 
@@ -1183,6 +1452,61 @@
             
           </ul>
         </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../learning-graph/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Learning Graph
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
       
     </li>
   
@@ -1253,6 +1577,10 @@
   
     
     
+      
+        
+          
+        
       
         
           
@@ -1449,37 +1777,55 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#defining-customer" class="md-nav__link">
+  <a href="#summary" class="md-nav__link">
     <span class="md-ellipsis">
-      Defining Customer
+      Summary
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#customers-as-individuals" class="md-nav__link">
+  <a href="#concepts-covered" class="md-nav__link">
     <span class="md-ellipsis">
-      Customers as Individuals
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Customers as Individuals">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#locations-and-addresses" class="md-nav__link">
-    <span class="md-ellipsis">
-      Locations and Addresses
+      Concepts Covered
     </span>
   </a>
   
 </li>
+      
+        <li class="md-nav__item">
+  <a href="#learning-objectives" class="md-nav__link">
+    <span class="md-ellipsis">
+      Learning Objectives
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#introduction-the-customer-at-the-center" class="md-nav__link">
+    <span class="md-ellipsis">
+      Introduction: The Customer at the Center
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#customer-definition-what-exactly-is-a-customer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Customer Definition: What Exactly Is a Customer?
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Customer Definition: What Exactly Is a Customer?">
+      <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#modeling-households" class="md-nav__link">
+  <a href="#diagram-customer-entity-types" class="md-nav__link">
     <span class="md-ellipsis">
-      Modeling Households
+      Diagram: Customer Entity Types
     </span>
   </a>
   
@@ -1491,46 +1837,28 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#customers-as-companies" class="md-nav__link">
+  <a href="#individual-customers-the-person-behind-the-purchase" class="md-nav__link">
     <span class="md-ellipsis">
-      Customers as Companies
+      Individual Customers: The Person Behind the Purchase
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#customers-as-organizations" class="md-nav__link">
-    <span class="md-ellipsis">
-      Customers as Organizations
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#modeling-licenses" class="md-nav__link">
-    <span class="md-ellipsis">
-      Modeling Licenses
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#detecting-abuse" class="md-nav__link">
-    <span class="md-ellipsis">
-      Detecting Abuse
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Detecting Abuse">
+    <nav class="md-nav" aria-label="Individual Customers: The Person Behind the Purchase">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#ip-address-and-vpns" class="md-nav__link">
+  <a href="#diagram-individual-customer-node" class="md-nav__link">
     <span class="md-ellipsis">
-      IP address and VPNs
+      Diagram: Individual Customer Node
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#handling-multiple-identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      Handling Multiple Identities
     </span>
   </a>
   
@@ -1538,6 +1866,300 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#customer-locations-where-customers-exist-in-space" class="md-nav__link">
+    <span class="md-ellipsis">
+      Customer Locations: Where Customers Exist in Space
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Customer Locations: Where Customers Exist in Space">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-location-hierarchy" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Location Hierarchy
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#customer-addresses-the-street-level-view" class="md-nav__link">
+    <span class="md-ellipsis">
+      Customer Addresses: The Street-Level View
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Customer Addresses: The Street-Level View">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#shared-addresses" class="md-nav__link">
+    <span class="md-ellipsis">
+      Shared Addresses
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#household-modeling-customers-as-collectives" class="md-nav__link">
+    <span class="md-ellipsis">
+      Household Modeling: Customers as Collectives
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Household Modeling: Customers as Collectives">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-household-structure-microsim" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Household Structure MicroSim
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#household-vs-address" class="md-nav__link">
+    <span class="md-ellipsis">
+      Household vs. Address
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#family-relationships-blood-law-and-choice" class="md-nav__link">
+    <span class="md-ellipsis">
+      Family Relationships: Blood, Law, and Choice
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Family Relationships: Blood, Law, and Choice">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#family-relationships-enable-powerful-queries" class="md-nav__link">
+    <span class="md-ellipsis">
+      Family Relationships Enable Powerful Queries
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Family Relationships Enable Powerful Queries">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-family-relationship-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Family Relationship Graph
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#corporate-customers-when-your-customer-is-a-business" class="md-nav__link">
+    <span class="md-ellipsis">
+      Corporate Customers: When Your Customer Is a Business
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Corporate Customers: When Your Customer Is a Business">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#corporate-hierarchies" class="md-nav__link">
+    <span class="md-ellipsis">
+      Corporate Hierarchies
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Corporate Hierarchies">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-corporate-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Corporate Structure
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#organization-customers-beyond-corporations" class="md-nav__link">
+    <span class="md-ellipsis">
+      Organization Customers: Beyond Corporations
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#license-modeling-who-can-use-what" class="md-nav__link">
+    <span class="md-ellipsis">
+      License Modeling: Who Can Use What
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="License Modeling: Who Can Use What">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-license-assignment-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: License Assignment Model
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#license-compliance-patterns" class="md-nav__link">
+    <span class="md-ellipsis">
+      License Compliance Patterns
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#abuse-detection-when-customers-behave-badly" class="md-nav__link">
+    <span class="md-ellipsis">
+      Abuse Detection: When Customers Behave Badly
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Abuse Detection: When Customers Behave Badly">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-abuse-detection-patterns" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Abuse Detection Patterns
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#building-an-abuse-score" class="md-nav__link">
+    <span class="md-ellipsis">
+      Building an Abuse Score
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ip-address-tracking-the-digital-fingerprint" class="md-nav__link">
+    <span class="md-ellipsis">
+      IP Address Tracking: The Digital Fingerprint
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="IP Address Tracking: The Digital Fingerprint">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-ip-tracking-microsim" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: IP Tracking MicroSim
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ip-address-as-shared-entity" class="md-nav__link">
+    <span class="md-ellipsis">
+      IP Address as Shared Entity
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#bringing-it-all-together-the-complete-customer-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      Bringing It All Together: The Complete Customer Graph
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#summary_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      Summary
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    <span class="md-ellipsis">
+      References
+    </span>
+  </a>
   
 </li>
       
@@ -1564,21 +2186,1471 @@
   
 
 
-<h1 id="chapter-3-modeling-customers">Chapter 3: Modeling Customers</h1>
-<h2 id="defining-customer">Defining Customer</h2>
-<h2 id="customers-as-individuals">Customers as Individuals</h2>
-<h3 id="locations-and-addresses">Locations and Addresses</h3>
-<h3 id="modeling-households">Modeling Households</h3>
-<p>What is a "household"?</p>
-<p>Parents and children.</p>
-<p>Divorces and custody.</p>
-<p>Cohabitation and complex family relationships.</p>
-<h2 id="customers-as-companies">Customers as Companies</h2>
-<h2 id="customers-as-organizations">Customers as Organizations</h2>
-<p>Example: Selling to schools, governments and social networks</p>
-<h2 id="modeling-licenses">Modeling Licenses</h2>
-<h2 id="detecting-abuse">Detecting Abuse</h2>
-<h3 id="ip-address-and-vpns">IP address and VPNs</h3>
+<h1 id="modeling-customers">Modeling Customers</h1>
+<h2 id="summary">Summary</h2>
+<p>This chapter explores how to model customers in a graph database, covering individual customers, households, families, corporate entities, and organizations. We address challenges like license modeling, abuse detection, and tracking customer behavior across multiple touchpoints.</p>
+<h2 id="concepts-covered">Concepts Covered</h2>
+<ol>
+<li>Customer Definition</li>
+<li>Individual Customers</li>
+<li>Customer Locations</li>
+<li>Customer Addresses</li>
+<li>Household Modeling</li>
+<li>Family Relationships</li>
+<li>Corporate Customers</li>
+<li>Organization Customers</li>
+<li>License Modeling</li>
+<li>Abuse Detection</li>
+<li>IP Address Tracking</li>
+</ol>
+<h2 id="learning-objectives">Learning Objectives</h2>
+<p>By the end of this chapter, students will be able to:</p>
+<ul>
+<li>Design a comprehensive customer node with appropriate properties</li>
+<li>Model relationships between individuals, households, and families</li>
+<li>Distinguish between individual and corporate customer models</li>
+<li>Implement license tracking and abuse detection patterns</li>
+<li>Connect customer entities to locations and addresses</li>
+</ul>
+<h2 id="introduction-the-customer-at-the-center">Introduction: The Customer at the Center</h2>
+<p>If there's one thing every business agrees on, it's that customers matter. But here's the dirty little secret that keeps data architects up at night: <em>nobody actually agrees on what a "customer" is</em>. Is it the person who clicks "Buy Now"? The credit card that pays? The household that shares a Netflix account? The corporation that signs a million-dollar contract? The answer, frustratingly and wonderfully, is "yes to all of the above."</p>
+<p>This chapter tackles one of the most common—and most deceptively complex—modeling challenges you'll face in your career. Customer data isn't just important; it's the gravitational center around which most business systems orbit. Get your customer model right, and queries about lifetime value, churn prediction, and personalization become elegant traversals. Get it wrong, and you'll spend your days writing SQL joins that make grown engineers weep.</p>
+<p>The good news? Graph databases are spectacularly well-suited for customer modeling. Unlike relational systems that force you to pick one "customer" table and awkwardly shoehorn everyone into it, graphs let you model the rich, messy reality of how customers actually exist: as individuals who belong to households, who work at companies, who have multiple addresses, who share accounts with family members, and who occasionally try to game your licensing system.</p>
+<p>Let's dive in and build customer models that actually reflect how the real world works.</p>
+<h2 id="customer-definition-what-exactly-is-a-customer">Customer Definition: What Exactly Is a Customer?</h2>
+<p>Before we start creating nodes and edges, we need to answer a surprisingly philosophical question: <strong>what is a customer?</strong> This isn't academic navel-gazing—your answer shapes every modeling decision that follows.</p>
+<p>A <strong>customer</strong> is any entity that has a business relationship with your organization. That relationship might involve:</p>
+<ul>
+<li>Purchasing products or services</li>
+<li>Subscribing to offerings</li>
+<li>Using licensed software</li>
+<li>Receiving communications</li>
+<li>Being tracked for potential future business</li>
+</ul>
+<p>The challenge is that "entity" can mean wildly different things:</p>
+<table>
+<thead>
+<tr>
+<th>Entity Type</th>
+<th>Examples</th>
+<th>Key Characteristics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Individual</td>
+<td>Person buying shoes online</td>
+<td>Single human, personal details</td>
+</tr>
+<tr>
+<td>Household</td>
+<td>Family sharing streaming service</td>
+<td>Multiple people, shared billing</td>
+</tr>
+<tr>
+<td>Corporate</td>
+<td>Company purchasing software licenses</td>
+<td>Legal entity, multiple contacts</td>
+</tr>
+<tr>
+<td>Organization</td>
+<td>Non-profit receiving donations</td>
+<td>May have complex hierarchy</td>
+</tr>
+</tbody>
+</table>
+<p>Most businesses need to model <em>all</em> of these, often with the same person appearing in multiple contexts. Alice might be an individual customer who buys books, part of the Chen household that subscribes to music streaming, <em>and</em> the procurement manager at TechCorp who purchases enterprise software.</p>
+<div class="admonition tip">
+<p class="admonition-title">The Golden Rule of Customer Modeling</p>
+<p>Model customers at the level of granularity that matches your business decisions. If you bill households, model households. If you personalize for individuals, model individuals. If you do both, model both—and connect them with edges.</p>
+</div>
+<h4 id="diagram-customer-entity-types">Diagram: Customer Entity Types</h4>
+<details markdown="1">
+    <summary>Customer Entity Hierarchy</summary>
+    Type: diagram
+
+    Purpose: Show the different types of entities that can be "customers" and their relationships
+
+    Bloom Taxonomy: Understand (L2)
+    Learning Objective: Students will identify and distinguish between different customer entity types
+
+    Components to show:
+    - Four main entity types as distinct shapes:
+        - Individual (circle, blue)
+        - Household (rounded rectangle, green)
+        - Corporate (rectangle, orange)
+        - Organization (hexagon, purple)
+    - Connecting lines showing possible relationships:
+        - Individual MEMBER_OF Household
+        - Individual EMPLOYED_BY Corporate
+        - Individual AFFILIATED_WITH Organization
+        - Corporate SUBSIDIARY_OF Corporate
+        - Organization PARTNERED_WITH Organization
+
+    Visual hierarchy:
+    - Individual at center (most granular)
+    - Household, Corporate, Organization surrounding (aggregations)
+    - Arrows indicating direction of relationship
+
+    Labels for each entity type showing:
+    - Typical properties
+    - Business context
+
+    Style: Modern infographic with clear iconography
+    Color scheme:
+    - Individual: Blue (#4A90D9)
+    - Household: Green (#7CB342)
+    - Corporate: Orange (#FF9800)
+    - Organization: Purple (#9C27B0)
+
+    Implementation: SVG or HTML/CSS diagram
+</details>
+
+<h2 id="individual-customers-the-person-behind-the-purchase">Individual Customers: The Person Behind the Purchase</h2>
+<p>The most fundamental customer type is the <strong>individual customer</strong>—a single human being who interacts with your business. This seems straightforward until you realize how much complexity hides behind "a person."</p>
+<p>An individual customer node typically includes:</p>
+<p><strong>Identity Properties:</strong></p>
+<ul>
+<li><code>customer_id</code>: Your internal unique identifier</li>
+<li><code>email</code>: Primary contact (often used as login)</li>
+<li><code>phone</code>: Contact number(s)</li>
+<li><code>name</code>: Full name or name components (first, last, middle)</li>
+</ul>
+<p><strong>Demographic Properties:</strong></p>
+<ul>
+<li><code>date_of_birth</code>: For age-related personalization or compliance</li>
+<li><code>gender</code>: If relevant and ethically collected</li>
+<li><code>preferred_language</code>: For communications</li>
+</ul>
+<p><strong>Business Properties:</strong></p>
+<ul>
+<li><code>customer_since</code>: When the relationship began</li>
+<li><code>status</code>: Active, inactive, churned, etc.</li>
+<li><code>tier</code>: Loyalty program level</li>
+<li><code>lifetime_value</code>: Calculated total spending</li>
+</ul>
+<p><strong>Consent Properties:</strong></p>
+<ul>
+<li><code>marketing_consent</code>: Can you send promotions?</li>
+<li><code>data_sharing_consent</code>: Can you share with partners?</li>
+<li><code>consent_date</code>: When consent was given</li>
+</ul>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span></pre></div></td><td class="code"><div><pre><span></span><code>// Individual customer node example
+(alice:Customer:Individual {
+    customer_id: &quot;CUST-2024-001&quot;,
+    email: &quot;alice.chen@email.com&quot;,
+    first_name: &quot;Alice&quot;,
+    last_name: &quot;Chen&quot;,
+    date_of_birth: date(&quot;1995-03-15&quot;),
+    customer_since: date(&quot;2020-06-01&quot;),
+    status: &quot;active&quot;,
+    tier: &quot;gold&quot;,
+    lifetime_value: 4523.87,
+    marketing_consent: true,
+    preferred_language: &quot;en-US&quot;
+})
+</code></pre></div></td></tr></table></div>
+<p>Notice the dual labels: <code>:Customer</code> (the general category) and <code>:Individual</code> (the specific type). This pattern lets you query all customers regardless of type, or filter to just individuals when needed.</p>
+<h4 id="diagram-individual-customer-node">Diagram: Individual Customer Node</h4>
+<details markdown="1">
+    <summary>Individual Customer Node Structure</summary>
+    Type: diagram
+
+    Purpose: Visualize the anatomy of an individual customer node with property groups
+
+    Bloom Taxonomy: Remember (L1)
+    Learning Objective: Students will recall the standard property groups for individual customer nodes
+
+    Components:
+    - Central node labeled "Customer:Individual"
+    - Four property group panels radiating out:
+        1. Identity (top): customer_id, email, phone, name fields
+        2. Demographics (right): date_of_birth, gender, language
+        3. Business (bottom): customer_since, status, tier, LTV
+        4. Consent (left): marketing, data_sharing, consent_date
+
+    - Color coding for property groups:
+        - Identity: Blue
+        - Demographics: Green
+        - Business: Orange
+        - Consent: Purple
+
+    - Icons for each group (person, calendar, briefcase, shield)
+
+    Style: Clean node diagram with grouped properties
+
+    Implementation: SVG or p5.js static diagram
+</details>
+
+<h3 id="handling-multiple-identities">Handling Multiple Identities</h3>
+<p>Real customers are messy. The same person might:</p>
+<ul>
+<li>Have three email addresses (personal, work, spam-catcher)</li>
+<li>Use different names (legal name vs. nickname)</li>
+<li>Have multiple phone numbers</li>
+<li>Appear in your system from different acquisition channels</li>
+</ul>
+<p>You have two modeling choices:</p>
+<p><strong>Option 1: Properties as Lists</strong>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span></pre></div></td><td class="code"><div><pre><span></span><code>(alice:Customer:Individual {
+    emails: [&quot;alice@personal.com&quot;, &quot;achen@work.com&quot;],
+    phones: [&quot;+1-555-0101&quot;, &quot;+1-555-0102&quot;]
+})
+</code></pre></div></td></tr></table></div></p>
+<p><strong>Option 2: Separate Identity Nodes</strong>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span></pre></div></td><td class="code"><div><pre><span></span><code>(alice:Customer:Individual)-[:HAS_EMAIL]-&gt;(e1:Email {address: &quot;alice@personal.com&quot;, type: &quot;personal&quot;})
+(alice)-[:HAS_EMAIL]-&gt;(e2:Email {address: &quot;achen@work.com&quot;, type: &quot;work&quot;})
+</code></pre></div></td></tr></table></div></p>
+<p>Option 2 is more verbose but enables richer querying: "Find all customers who have both a work and personal email" becomes a simple pattern match rather than list manipulation.</p>
+<h2 id="customer-locations-where-customers-exist-in-space">Customer Locations: Where Customers Exist in Space</h2>
+<p>Customers don't float in a void—they exist in physical and virtual spaces. <strong>Customer locations</strong> capture the geographic dimension of customer data, enabling everything from shipping logistics to market analysis.</p>
+<p>Location modeling involves several decisions:</p>
+<p><strong>What geographic granularity do you need?</strong></p>
+<ul>
+<li>Country only (for compliance regions)</li>
+<li>State/Province (for tax calculations)</li>
+<li>City (for market analysis)</li>
+<li>Precise coordinates (for delivery optimization)</li>
+</ul>
+<p><strong>How do locations relate to customers?</strong></p>
+<ul>
+<li>Billing location (where invoices go)</li>
+<li>Shipping location (where products go)</li>
+<li>Activity location (where they browse/purchase)</li>
+<li>Residence location (where they live)</li>
+</ul>
+<p>A flexible approach uses <strong>Location nodes</strong> that can represent different granularities:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span></pre></div></td><td class="code"><div><pre><span></span><code>// Location nodes at different levels
+(usa:Location:Country {name: &quot;United States&quot;, iso_code: &quot;US&quot;})
+(wa:Location:State {name: &quot;Washington&quot;, iso_code: &quot;US-WA&quot;})
+(seattle:Location:City {name: &quot;Seattle&quot;, population: 750000})
+(coord:Location:Point {latitude: 47.6062, longitude: -122.3321})
+
+// Hierarchy relationships
+(seattle)-[:LOCATED_IN]-&gt;(wa)
+(wa)-[:LOCATED_IN]-&gt;(usa)
+(coord)-[:WITHIN]-&gt;(seattle)
+</code></pre></div></td></tr></table></div>
+<p>Connecting customers to locations:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span></pre></div></td><td class="code"><div><pre><span></span><code>(alice:Customer:Individual)-[:RESIDES_IN {since: date(&quot;2018-01-01&quot;)}]-&gt;(seattle)
+(alice)-[:PURCHASES_FROM]-&gt;(coord)
+</code></pre></div></td></tr></table></div>
+<table>
+<thead>
+<tr>
+<th>Relationship Type</th>
+<th>Meaning</th>
+<th>Typical Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RESIDES_IN</td>
+<td>Customer's home location</td>
+<td>since, is_primary</td>
+</tr>
+<tr>
+<td>WORKS_IN</td>
+<td>Employment location</td>
+<td>company, role</td>
+</tr>
+<tr>
+<td>PURCHASES_FROM</td>
+<td>Where transactions occur</td>
+<td>frequency, last_purchase</td>
+</tr>
+<tr>
+<td>SHIPS_TO</td>
+<td>Delivery destination</td>
+<td>is_default, delivery_instructions</td>
+</tr>
+</tbody>
+</table>
+<h4 id="diagram-location-hierarchy">Diagram: Location Hierarchy</h4>
+<details markdown="1">
+    <summary>Geographic Location Hierarchy</summary>
+    Type: graph-model
+
+    Purpose: Show how location nodes connect hierarchically and to customers
+
+    Bloom Taxonomy: Understand (L2)
+    Learning Objective: Students will understand how to model geographic hierarchies in a graph
+
+    Node types:
+    1. Country (large hexagon, dark blue)
+       - United States
+    2. State (medium pentagon, medium blue)
+       - Washington, California
+    3. City (small square, light blue)
+       - Seattle, San Francisco
+    4. Customer (circle, green)
+       - Alice, Bob
+
+    Edge types:
+    1. LOCATED_IN (dashed arrow, gray)
+       - City -> State -> Country
+    2. RESIDES_IN (solid arrow, green)
+       - Customer -> City
+    3. PURCHASES_FROM (dotted arrow, orange)
+       - Customer -> City
+
+    Sample structure:
+    - USA (Country)
+      ├── Washington (State)
+      │   └── Seattle (City)
+      │       └── Alice RESIDES_IN
+      └── California (State)
+          └── San Francisco (City)
+              └── Bob RESIDES_IN
+
+    Layout: Hierarchical tree with customers as leaves
+
+    Interactive features:
+    - Click location to see all customers
+    - Hover for population/customer count
+
+    Implementation: vis-network with hierarchical layout
+    Canvas size: 700x500px
+</details>
+
+<h2 id="customer-addresses-the-street-level-view">Customer Addresses: The Street-Level View</h2>
+<p>While locations capture geographic areas, <strong>addresses</strong> provide the precise street-level detail needed for physical mail, deliveries, and legal documentation. Addresses deserve their own nodes because:</p>
+<ol>
+<li>Multiple customers may share an address (household members)</li>
+<li>One customer may have multiple addresses (home, work, vacation)</li>
+<li>Address validation and standardization is a distinct concern</li>
+<li>Addresses change independently of customers</li>
+</ol>
+<p>A well-designed address node includes:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span>
+<span class="normal">19</span>
+<span class="normal">20</span>
+<span class="normal">21</span>
+<span class="normal">22</span>
+<span class="normal">23</span>
+<span class="normal">24</span>
+<span class="normal">25</span></pre></div></td><td class="code"><div><pre><span></span><code>(addr:Address {
+    address_id: &quot;ADDR-001&quot;,
+    line1: &quot;123 Main Street&quot;,
+    line2: &quot;Apartment 4B&quot;,
+    city: &quot;Seattle&quot;,
+    state: &quot;WA&quot;,
+    postal_code: &quot;98101&quot;,
+    country: &quot;US&quot;,
+
+    // Standardized components
+    street_number: &quot;123&quot;,
+    street_name: &quot;Main&quot;,
+    street_type: &quot;Street&quot;,
+    unit_type: &quot;Apartment&quot;,
+    unit_number: &quot;4B&quot;,
+
+    // Validation status
+    is_validated: true,
+    validation_date: date(&quot;2024-01-15&quot;),
+    validation_source: &quot;USPS&quot;,
+
+    // Geocoding
+    latitude: 47.6062,
+    longitude: -122.3321
+})
+</code></pre></div></td></tr></table></div>
+<p>Connecting addresses to customers with context:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code>(alice)-[:HAS_ADDRESS {type: &quot;billing&quot;, is_primary: true}]-&gt;(addr1)
+(alice)-[:HAS_ADDRESS {type: &quot;shipping&quot;, is_primary: true}]-&gt;(addr2)
+(alice)-[:HAS_ADDRESS {type: &quot;shipping&quot;, is_primary: false, label: &quot;Work&quot;}]-&gt;(addr3)
+</code></pre></div></td></tr></table></div>
+<div class="admonition warning">
+<p class="admonition-title">Address Validation Matters</p>
+<p>Invalid addresses cost real money—failed deliveries, returned mail, wasted marketing spend. Always track validation status and consider integrating with address validation services like USPS, Google, or specialized providers.</p>
+</div>
+<h3 id="shared-addresses">Shared Addresses</h3>
+<p>When multiple customers share an address, the graph naturally represents this:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code>(alice)-[:HAS_ADDRESS]-&gt;(home:Address {line1: &quot;123 Main St&quot;})
+(bob)-[:HAS_ADDRESS]-&gt;(home)
+(carol)-[:HAS_ADDRESS]-&gt;(home)
+</code></pre></div></td></tr></table></div>
+<p>This pattern immediately enables queries like "Who else lives at this address?" and "Find all customers at addresses with 3+ residents"—queries that would require self-joins and grouping in a relational system.</p>
+<h2 id="household-modeling-customers-as-collectives">Household Modeling: Customers as Collectives</h2>
+<p>Many business relationships exist not with individuals but with <strong>households</strong>—groups of people who share living arrangements, subscriptions, or purchasing decisions. Streaming services, utilities, insurance companies, and grocery delivery all think in terms of households.</p>
+<p>A household node aggregates individuals:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span><code>(chen_household:Customer:Household {
+    household_id: &quot;HH-2024-001&quot;,
+    name: &quot;Chen Household&quot;,
+    created_date: date(&quot;2020-06-01&quot;),
+    size: 4,
+    type: &quot;family&quot;,
+    combined_ltv: 12500.00,
+    subscription_tier: &quot;premium_family&quot;
+})
+</code></pre></div></td></tr></table></div>
+<p>Connecting individuals to households:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span></pre></div></td><td class="code"><div><pre><span></span><code>(alice)-[:MEMBER_OF {role: &quot;account_owner&quot;, since: date(&quot;2020-06-01&quot;)}]-&gt;(chen_household)
+(bob)-[:MEMBER_OF {role: &quot;member&quot;, since: date(&quot;2020-06-15&quot;)}]-&gt;(chen_household)
+(charlie)-[:MEMBER_OF {role: &quot;member&quot;, since: date(&quot;2021-01-01&quot;)}]-&gt;(chen_household)
+(diana)-[:MEMBER_OF {role: &quot;member&quot;, since: date(&quot;2022-09-01&quot;)}]-&gt;(chen_household)
+</code></pre></div></td></tr></table></div>
+<p>The <code>role</code> property on the MEMBER_OF edge is crucial for understanding household dynamics:</p>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Description</th>
+<th>Business Implications</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>account_owner</td>
+<td>Primary responsible party</td>
+<td>Receives bills, makes decisions</td>
+</tr>
+<tr>
+<td>member</td>
+<td>Regular household member</td>
+<td>Can use services</td>
+</tr>
+<tr>
+<td>authorized_user</td>
+<td>Non-resident with access</td>
+<td>May have spending limits</td>
+</tr>
+<tr>
+<td>dependent</td>
+<td>Child or elder dependent</td>
+<td>Age restrictions may apply</td>
+</tr>
+</tbody>
+</table>
+<h4 id="diagram-household-structure-microsim">Diagram: Household Structure MicroSim</h4>
+<details markdown="1">
+    <summary>Interactive Household Builder</summary>
+    Type: microsim
+
+    Purpose: Let students experiment with building household structures and exploring relationships
+
+    Bloom Taxonomy: Apply (L3)
+    Learning Objective: Students will construct household models with appropriate membership relationships
+
+    Canvas layout:
+    - Left panel (40%): Individual customer palette
+    - Center (40%): Household visualization
+    - Right panel (20%): Relationship properties
+
+    Visual elements:
+    - Draggable individual nodes (circles with names)
+    - Household container (large rounded rectangle)
+    - Connection lines showing membership
+    - Role badges on connections
+
+    Pre-populated individuals:
+    - Alice (adult)
+    - Bob (adult)
+    - Charlie (teen)
+    - Diana (child)
+    - Grandma Rose (senior)
+
+    Interactive controls:
+    - Drag individuals into household
+    - Click connection to set role (dropdown)
+    - Button: "Add New Individual"
+    - Button: "Create Second Household"
+    - Display: Household statistics (size, combined LTV)
+
+    Behavior:
+    - Dropping individual into household creates MEMBER_OF edge
+    - Role defaults to "member", click to change
+    - Same individual can belong to multiple households
+    - Household stats update in real-time
+
+    Default scenario:
+    - Empty household ready for building
+    - All individuals available in palette
+
+    Implementation: p5.js with drag-and-drop functionality
+</details>
+
+<h3 id="household-vs-address">Household vs. Address</h3>
+<p>A common question: "Why have both Household and Address? Isn't a household just 'people at an address'?"</p>
+<p>Not quite! Consider these scenarios:</p>
+<ul>
+<li><strong>College student</strong>: Lives at dorm address but belongs to parents' household for billing</li>
+<li><strong>Divorced parents</strong>: Two addresses, one household for shared custody</li>
+<li><strong>Vacation home</strong>: Same household, multiple addresses</li>
+<li><strong>Multi-generational</strong>: One address, potentially multiple distinct households</li>
+</ul>
+<p>Model both, and connect them:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span></pre></div></td><td class="code"><div><pre><span></span><code>(chen_household)-[:PRIMARY_ADDRESS]-&gt;(addr:Address)
+(chen_household)-[:VACATION_ADDRESS]-&gt;(cabin:Address)
+</code></pre></div></td></tr></table></div>
+<h2 id="family-relationships-blood-law-and-choice">Family Relationships: Blood, Law, and Choice</h2>
+<p>Within and across households, <strong>family relationships</strong> add another dimension to customer modeling. Understanding that Alice and Bob are married, that Charlie is their child, and that Rose is Alice's mother enables powerful personalization and analysis.</p>
+<p>Family relationships are modeled as edges between individual customers:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span></pre></div></td><td class="code"><div><pre><span></span><code>(alice)-[:MARRIED_TO {since: date(&quot;2015-06-20&quot;)}]-&gt;(bob)
+(alice)-[:PARENT_OF]-&gt;(charlie)
+(bob)-[:PARENT_OF]-&gt;(charlie)
+(alice)-[:CHILD_OF]-&gt;(rose)
+</code></pre></div></td></tr></table></div>
+<p>Common family relationship types:</p>
+<table>
+<thead>
+<tr>
+<th>Relationship</th>
+<th>Direction</th>
+<th>Properties</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MARRIED_TO</td>
+<td>Bidirectional</td>
+<td>since, anniversary</td>
+</tr>
+<tr>
+<td>PARENT_OF</td>
+<td>Parent → Child</td>
+<td>biological, adopted</td>
+</tr>
+<tr>
+<td>CHILD_OF</td>
+<td>Child → Parent</td>
+<td></td>
+</tr>
+<tr>
+<td>SIBLING_OF</td>
+<td>Bidirectional</td>
+<td>full, half, step</td>
+</tr>
+<tr>
+<td>GRANDPARENT_OF</td>
+<td>Grandparent → Grandchild</td>
+<td></td>
+</tr>
+<tr>
+<td>GUARDIAN_OF</td>
+<td>Guardian → Ward</td>
+<td>legal_since</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Relationship Direction Convention</p>
+<p>While family relationships are often conceptually bidirectional, pick a consistent direction for edges. "Alice PARENT_OF Charlie" is cleaner than maintaining both PARENT_OF and CHILD_OF edges. Queries can traverse in either direction anyway.</p>
+</div>
+<h3 id="family-relationships-enable-powerful-queries">Family Relationships Enable Powerful Queries</h3>
+<p>Once you have family relationships, you can answer questions that would be nightmarish in relational systems:</p>
+<p><strong>"Find all grandchildren of customer X":</strong>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">MATCH</span><span class="w"> </span><span class="p">(</span><span class="n">grandparent</span><span class="p">:</span><span class="n">Customer</span><span class="w"> </span><span class="p">{</span><span class="n">customer_id</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;X&quot;</span><span class="p">})</span>
+<span class="w">      </span><span class="o">-[</span><span class="p">:</span><span class="n">PARENT_OF</span><span class="o">]-&gt;</span><span class="p">(:</span><span class="n">Customer</span><span class="p">)</span>
+<span class="w">      </span><span class="o">-[</span><span class="p">:</span><span class="n">PARENT_OF</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">grandchild</span><span class="p">:</span><span class="n">Customer</span><span class="p">)</span>
+<span class="k">RETURN</span><span class="w"> </span><span class="n">grandchild</span>
+</code></pre></div></td></tr></table></div></p>
+<p><strong>"Find customers whose spouse also shops with us":</strong>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">MATCH</span><span class="w"> </span><span class="p">(</span><span class="n">c1</span><span class="p">:</span><span class="n">Customer</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">MARRIED_TO</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">c2</span><span class="p">:</span><span class="n">Customer</span><span class="p">)</span>
+<span class="k">WHERE</span><span class="w"> </span><span class="n">c1</span><span class="p">.</span><span class="n">status</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">&#39;active&#39;</span><span class="w"> </span><span class="n">AND</span><span class="w"> </span><span class="n">c2</span><span class="p">.</span><span class="n">status</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">&#39;active&#39;</span>
+<span class="k">RETURN</span><span class="w"> </span><span class="n">c1</span><span class="p">,</span><span class="w"> </span><span class="n">c2</span>
+</code></pre></div></td></tr></table></div></p>
+<p><strong>"Calculate combined family lifetime value":</strong>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">MATCH</span><span class="w"> </span><span class="p">(</span><span class="n">c</span><span class="p">:</span><span class="n">Customer</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">PARENT_OF</span><span class="p">|</span><span class="n">MARRIED_TO</span><span class="p">*</span><span class="m">1</span><span class="p">..</span><span class="m">2</span><span class="o">]-</span><span class="p">(</span><span class="n">family</span><span class="p">:</span><span class="n">Customer</span><span class="p">)</span>
+<span class="k">WHERE</span><span class="w"> </span><span class="n">c</span><span class="p">.</span><span class="n">customer_id</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">&quot;ALICE-001&quot;</span>
+<span class="k">RETURN</span><span class="w"> </span><span class="n">sum</span><span class="p">(</span><span class="n">family</span><span class="p">.</span><span class="n">lifetime_value</span><span class="p">)</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="n">family_ltv</span>
+</code></pre></div></td></tr></table></div></p>
+<h4 id="diagram-family-relationship-graph">Diagram: Family Relationship Graph</h4>
+<details markdown="1">
+    <summary>Extended Family Network Visualization</summary>
+    Type: graph-model
+
+    Purpose: Show how family relationships create rich networks across multiple households
+
+    Bloom Taxonomy: Analyze (L4)
+    Learning Objective: Students will analyze complex family structures and their representation in graph form
+
+    Node types:
+    1. Individual customers (circles)
+       - Different colors for different generations
+       - Blue: Grandparents
+       - Green: Parents
+       - Orange: Children
+
+    Edge types:
+    1. MARRIED_TO (solid red line, no arrow)
+    2. PARENT_OF (solid blue arrow)
+    3. SIBLING_OF (dashed green line)
+    4. MEMBER_OF (dotted gray arrow to household)
+
+    Sample family structure:
+    - Grandparents: Rose (widowed)
+    - Parents: Alice + Bob (married), David + Eva (married)
+    - Alice is Rose's daughter, David is Rose's son
+    - Children: Charlie (Alice+Bob's), Frank (David+Eva's)
+    - Charlie and Frank are cousins
+
+    Households shown:
+    - Chen Household (Alice, Bob, Charlie)
+    - Smith Household (David, Eva, Frank)
+    - Rose's Household (Rose alone)
+
+    Layout: Family tree style with generations in rows
+
+    Interactive features:
+    - Click person to highlight all their relationships
+    - Hover to see relationship path to selected person
+    - Toggle to show/hide household memberships
+
+    Implementation: vis-network with custom layout
+    Canvas size: 900x600px
+</details>
+
+<h2 id="corporate-customers-when-your-customer-is-a-business">Corporate Customers: When Your Customer Is a Business</h2>
+<p>Not all customers are people. <strong>Corporate customers</strong> are legal business entities—companies, LLCs, partnerships—that purchase from your organization. B2B (business-to-business) scenarios often involve corporate customers, and they have fundamentally different modeling needs.</p>
+<p>A corporate customer node includes:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span>
+<span class="normal">19</span>
+<span class="normal">20</span></pre></div></td><td class="code"><div><pre><span></span><code>(techcorp:Customer:Corporate {
+    customer_id: &quot;CORP-2024-001&quot;,
+    legal_name: &quot;TechCorp Industries, LLC&quot;,
+    dba_name: &quot;TechCorp&quot;,
+    tax_id: &quot;12-3456789&quot;,
+    duns_number: &quot;123456789&quot;,
+
+    // Business classification
+    industry: &quot;Technology&quot;,
+    naics_code: &quot;541511&quot;,
+    company_size: &quot;enterprise&quot;,
+    employee_count: 5000,
+    annual_revenue: 500000000,
+
+    // Relationship status
+    customer_since: date(&quot;2019-01-01&quot;),
+    account_tier: &quot;strategic&quot;,
+    contract_value: 2500000,
+    renewal_date: date(&quot;2025-01-01&quot;)
+})
+</code></pre></div></td></tr></table></div>
+<p>Corporate customers connect to individual contacts:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code>(alice)-[:CONTACT_FOR {role: &quot;primary&quot;, department: &quot;Procurement&quot;}]-&gt;(techcorp)
+(bob)-[:CONTACT_FOR {role: &quot;technical&quot;, department: &quot;IT&quot;}]-&gt;(techcorp)
+(carol)-[:CONTACT_FOR {role: &quot;executive&quot;, department: &quot;C-Suite&quot;}]-&gt;(techcorp)
+</code></pre></div></td></tr></table></div>
+<table>
+<thead>
+<tr>
+<th>Contact Role</th>
+<th>Description</th>
+<th>Typical Interactions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>primary</td>
+<td>Main point of contact</td>
+<td>Orders, renewals, issues</td>
+</tr>
+<tr>
+<td>billing</td>
+<td>Handles payments</td>
+<td>Invoices, payment terms</td>
+</tr>
+<tr>
+<td>technical</td>
+<td>Technical decisions</td>
+<td>Implementation, support</td>
+</tr>
+<tr>
+<td>executive</td>
+<td>Strategic sponsor</td>
+<td>Escalations, expansions</td>
+</tr>
+<tr>
+<td>legal</td>
+<td>Contract matters</td>
+<td>Agreements, compliance</td>
+</tr>
+</tbody>
+</table>
+<h3 id="corporate-hierarchies">Corporate Hierarchies</h3>
+<p>Large corporations have complex structures: parent companies, subsidiaries, divisions, departments. Graphs handle this naturally:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code>(megacorp:Customer:Corporate {legal_name: &quot;MegaCorp Global&quot;})
+(techcorp)-[:SUBSIDIARY_OF {ownership_percent: 100}]-&gt;(megacorp)
+(datacorp)-[:SUBSIDIARY_OF {ownership_percent: 51}]-&gt;(megacorp)
+(techcorp_west)-[:DIVISION_OF]-&gt;(techcorp)
+(techcorp_east)-[:DIVISION_OF]-&gt;(techcorp)
+</code></pre></div></td></tr></table></div>
+<p>This hierarchy enables queries like:</p>
+<ul>
+<li>"What's our total revenue from MegaCorp and all its subsidiaries?"</li>
+<li>"If MegaCorp's primary contact changes, which subsidiaries need notification?"</li>
+<li>"Which divisions of TechCorp haven't renewed their licenses?"</li>
+</ul>
+<h4 id="diagram-corporate-structure">Diagram: Corporate Structure</h4>
+<details markdown="1">
+    <summary>Corporate Hierarchy with Contacts</summary>
+    Type: graph-model
+
+    Purpose: Visualize corporate ownership structure and contact relationships
+
+    Bloom Taxonomy: Understand (L2)
+    Learning Objective: Students will understand how to model corporate hierarchies and contact roles
+
+    Node types:
+    1. Parent Corporation (large rectangle, dark blue)
+       - MegaCorp Global
+    2. Subsidiary (medium rectangle, medium blue)
+       - TechCorp Industries
+       - DataCorp Analytics
+    3. Division (small rectangle, light blue)
+       - TechCorp West
+       - TechCorp East
+    4. Contact (circle, green)
+       - Alice, Bob, Carol
+
+    Edge types:
+    1. SUBSIDIARY_OF (solid arrow, black)
+       - Properties: ownership_percent
+    2. DIVISION_OF (dashed arrow, gray)
+    3. CONTACT_FOR (solid arrow, green)
+       - Properties: role
+
+    Layout: Hierarchical with corporate structure at top, contacts at bottom
+
+    Sample data:
+    - MegaCorp owns TechCorp (100%) and DataCorp (51%)
+    - TechCorp has West and East divisions
+    - Alice is primary contact for TechCorp
+    - Bob is technical contact for TechCorp West
+
+    Interactive features:
+    - Click corporation to see all contacts
+    - Hover contact to see all corporations they represent
+    - Expand/collapse hierarchy levels
+
+    Implementation: vis-network with hierarchical layout
+    Canvas size: 800x600px
+</details>
+
+<h2 id="organization-customers-beyond-corporations">Organization Customers: Beyond Corporations</h2>
+<p><strong>Organization customers</strong> encompass entities that don't fit the corporate mold: non-profits, government agencies, educational institutions, associations, and other structured groups. They share some characteristics with corporations but have distinct modeling needs.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span></pre></div></td><td class="code"><div><pre><span></span><code>(university:Customer:Organization {
+    customer_id: &quot;ORG-2024-001&quot;,
+    name: &quot;State University&quot;,
+    type: &quot;educational&quot;,
+    subtype: &quot;public_university&quot;,
+    tax_status: &quot;501c3&quot;,
+
+    // Organization specifics
+    student_count: 45000,
+    faculty_count: 3000,
+    founded_year: 1891,
+    accreditation: [&quot;AACSB&quot;, &quot;ABET&quot;],
+
+    // Relationship
+    customer_since: date(&quot;2010-01-01&quot;),
+    discount_tier: &quot;education&quot;,
+    annual_spend: 150000
+})
+</code></pre></div></td></tr></table></div>
+<p>Organization types and their characteristics:</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Examples</th>
+<th>Key Considerations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Educational</td>
+<td>Universities, schools</td>
+<td>Academic calendars, student pricing</td>
+</tr>
+<tr>
+<td>Government</td>
+<td>Agencies, municipalities</td>
+<td>Procurement rules, fiscal years</td>
+</tr>
+<tr>
+<td>Non-profit</td>
+<td>Charities, foundations</td>
+<td>Tax exemptions, donation tracking</td>
+</tr>
+<tr>
+<td>Association</td>
+<td>Professional groups</td>
+<td>Membership-based, chapters</td>
+</tr>
+<tr>
+<td>Healthcare</td>
+<td>Hospitals, clinics</td>
+<td>HIPAA compliance, complex billing</td>
+</tr>
+</tbody>
+</table>
+<p>Organizations often have internal hierarchies:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code>(state_u:Organization)-[:HAS_COLLEGE]-&gt;(engineering:Organization:College)
+(engineering)-[:HAS_DEPARTMENT]-&gt;(cs:Organization:Department)
+(cs)-[:EMPLOYS]-&gt;(prof_smith:Customer:Individual)
+</code></pre></div></td></tr></table></div>
+<h2 id="license-modeling-who-can-use-what">License Modeling: Who Can Use What</h2>
+<p><strong>License modeling</strong> tracks the agreements that permit customers to use your products or services. In a world of SaaS subscriptions, per-seat pricing, and complex entitlements, license graphs are essential for compliance, billing, and access control.</p>
+<p>A license node represents a specific grant of usage rights:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span>
+<span class="normal">19</span>
+<span class="normal">20</span></pre></div></td><td class="code"><div><pre><span></span><code>(lic:License {
+    license_id: &quot;LIC-2024-001&quot;,
+    product: &quot;DataViz Pro&quot;,
+    edition: &quot;Enterprise&quot;,
+
+    // Terms
+    license_type: &quot;subscription&quot;,
+    seat_count: 50,
+    start_date: date(&quot;2024-01-01&quot;),
+    end_date: date(&quot;2025-01-01&quot;),
+
+    // Status
+    status: &quot;active&quot;,
+    seats_used: 43,
+    last_compliance_check: datetime(&quot;2024-03-15T10:30:00&quot;),
+
+    // Pricing
+    annual_value: 25000,
+    price_per_seat: 500
+})
+</code></pre></div></td></tr></table></div>
+<p>License relationships connect customers, users, and products:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span><code>// Corporate customer owns the license
+(techcorp)-[:HOLDS_LICENSE {contract_id: &quot;CTR-001&quot;}]-&gt;(lic)
+
+// Individual users are assigned to the license
+(alice)-[:ASSIGNED_TO {assigned_date: date(&quot;2024-01-05&quot;), assigned_by: &quot;admin&quot;}]-&gt;(lic)
+(bob)-[:ASSIGNED_TO]-&gt;(lic)
+
+// License covers a product
+(lic)-[:GRANTS_ACCESS_TO]-&gt;(product:Product {name: &quot;DataViz Pro&quot;})
+</code></pre></div></td></tr></table></div>
+<h4 id="diagram-license-assignment-model">Diagram: License Assignment Model</h4>
+<details markdown="1">
+    <summary>License Relationship Diagram</summary>
+    Type: graph-model
+
+    Purpose: Show the relationships between corporate customers, licenses, and individual users
+
+    Bloom Taxonomy: Understand (L2)
+    Learning Objective: Students will understand the tripartite relationship between license holders, licenses, and users
+
+    Node types:
+    1. Corporate Customer (rectangle, orange)
+       - TechCorp
+    2. License (diamond, gold)
+       - Enterprise License (50 seats)
+    3. Individual User (circle, blue)
+       - Alice, Bob, Carol, David (4 users shown)
+    4. Product (hexagon, purple)
+       - DataViz Pro
+
+    Edge types:
+    1. HOLDS_LICENSE (solid arrow, orange)
+       - Corporate -> License
+       - Properties: contract_id, signed_date
+    2. ASSIGNED_TO (solid arrow, blue)
+       - Individual -> License
+       - Properties: assigned_date
+    3. GRANTS_ACCESS_TO (dashed arrow, purple)
+       - License -> Product
+
+    Visual indicators:
+    - License node shows "43/50 seats used"
+    - Progress bar within license node
+    - Assigned users grouped visually
+
+    Layout: Hierarchical with license in center
+
+    Implementation: vis-network with custom shapes
+    Canvas size: 700x500px
+</details>
+
+<h3 id="license-compliance-patterns">License Compliance Patterns</h3>
+<p>Graphs excel at answering license compliance questions:</p>
+<p><strong>"Are we over our seat count?"</strong>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">MATCH</span><span class="w"> </span><span class="p">(</span><span class="n">c</span><span class="p">:</span><span class="n">Corporate</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">HOLDS_LICENSE</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">lic</span><span class="p">:</span><span class="n">License</span><span class="p">)</span>
+<span class="k">MATCH</span><span class="w"> </span><span class="p">(</span><span class="n">u</span><span class="p">:</span><span class="n">Individual</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">ASSIGNED_TO</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">lic</span><span class="p">)</span>
+<span class="k">WITH</span><span class="w"> </span><span class="n">lic</span><span class="p">,</span><span class="w"> </span><span class="n">count</span><span class="p">(</span><span class="n">u</span><span class="p">)</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="n">used_seats</span>
+<span class="k">WHERE</span><span class="w"> </span><span class="n">used_seats</span><span class="w"> </span><span class="p">&gt;</span><span class="w"> </span><span class="n">lic</span><span class="p">.</span><span class="n">seat_count</span>
+<span class="k">RETURN</span><span class="w"> </span><span class="n">lic</span><span class="p">.</span><span class="n">license_id</span><span class="p">,</span><span class="w"> </span><span class="n">lic</span><span class="p">.</span><span class="n">seat_count</span><span class="p">,</span><span class="w"> </span><span class="n">used_seats</span>
+</code></pre></div></td></tr></table></div></p>
+<p><strong>"Who hasn't used their assigned license in 90 days?"</strong>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">MATCH</span><span class="w"> </span><span class="p">(</span><span class="n">u</span><span class="p">:</span><span class="n">Individual</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">ASSIGNED_TO</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">lic</span><span class="p">:</span><span class="n">License</span><span class="p">)</span>
+<span class="k">WHERE</span><span class="w"> </span><span class="k">NOT</span><span class="w"> </span><span class="n">exists</span><span class="p">((</span><span class="n">u</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">USED</span><span class="w"> </span><span class="p">{</span><span class="n">date</span><span class="p">:</span><span class="w"> </span><span class="p">&gt;</span><span class="w"> </span><span class="n">date</span><span class="p">()</span><span class="w"> </span><span class="err">-</span><span class="w"> </span><span class="n">duration</span><span class="p">(</span><span class="s">&#39;P90D&#39;</span><span class="p">)}</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">lic</span><span class="p">))</span>
+<span class="k">RETURN</span><span class="w"> </span><span class="n">u</span><span class="p">.</span><span class="n">name</span><span class="p">,</span><span class="w"> </span><span class="n">lic</span><span class="p">.</span><span class="n">product</span>
+</code></pre></div></td></tr></table></div></p>
+<p><strong>"What products can this user access?"</strong>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">MATCH</span><span class="w"> </span><span class="p">(</span><span class="n">u</span><span class="p">:</span><span class="n">Individual</span><span class="w"> </span><span class="p">{</span><span class="n">email</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;alice@techcorp.com&quot;</span><span class="p">})</span>
+<span class="w">      </span><span class="o">-[</span><span class="p">:</span><span class="n">ASSIGNED_TO</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">lic</span><span class="p">:</span><span class="n">License</span><span class="p">)</span>
+<span class="w">      </span><span class="o">-[</span><span class="p">:</span><span class="n">GRANTS_ACCESS_TO</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">p</span><span class="p">:</span><span class="n">Product</span><span class="p">)</span>
+<span class="k">WHERE</span><span class="w"> </span><span class="n">lic</span><span class="p">.</span><span class="n">status</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">&#39;active&#39;</span><span class="w"> </span><span class="n">AND</span><span class="w"> </span><span class="n">date</span><span class="p">()</span><span class="w"> </span><span class="p">&lt;</span><span class="w"> </span><span class="n">lic</span><span class="p">.</span><span class="n">end_date</span>
+<span class="k">RETURN</span><span class="w"> </span><span class="n">p</span><span class="p">.</span><span class="n">name</span>
+</code></pre></div></td></tr></table></div></p>
+<h2 id="abuse-detection-when-customers-behave-badly">Abuse Detection: When Customers Behave Badly</h2>
+<p>Not all customer behavior is legitimate. <strong>Abuse detection</strong> uses graph patterns to identify customers engaging in fraud, policy violations, or system gaming. Graphs are particularly powerful here because abuse often involves relationships that relational queries struggle to express.</p>
+<p>Common abuse patterns to detect:</p>
+<p><strong>Account Sharing Abuse:</strong>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="c1">// Find licenses being used from too many IP addresses</span>
+<span class="k">MATCH</span><span class="w"> </span><span class="p">(</span><span class="n">u</span><span class="p">:</span><span class="n">Individual</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">ASSIGNED_TO</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">lic</span><span class="p">:</span><span class="n">License</span><span class="p">)</span>
+<span class="k">MATCH</span><span class="w"> </span><span class="p">(</span><span class="n">u</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">ACCESSED_FROM</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">ip</span><span class="p">:</span><span class="n">IPAddress</span><span class="p">)</span>
+<span class="k">WITH</span><span class="w"> </span><span class="n">u</span><span class="p">,</span><span class="w"> </span><span class="n">lic</span><span class="p">,</span><span class="w"> </span><span class="n">count</span><span class="p">(</span><span class="k">DISTINCT</span><span class="w"> </span><span class="n">ip</span><span class="p">)</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="n">ip_count</span>
+<span class="k">WHERE</span><span class="w"> </span><span class="n">ip_count</span><span class="w"> </span><span class="p">&gt;</span><span class="w"> </span><span class="m">10</span><span class="w">  </span><span class="c1">// Threshold for suspicion</span>
+<span class="k">RETURN</span><span class="w"> </span><span class="n">u</span><span class="p">.</span><span class="n">email</span><span class="p">,</span><span class="w"> </span><span class="n">lic</span><span class="p">.</span><span class="n">license_id</span><span class="p">,</span><span class="w"> </span><span class="n">ip_count</span>
+</code></pre></div></td></tr></table></div></p>
+<p><strong>Trial Abuse (Multiple Accounts):</strong>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="c1">// Find individuals with multiple &quot;trial&quot; accounts sharing identifiers</span>
+<span class="k">MATCH</span><span class="w"> </span><span class="p">(</span><span class="n">c1</span><span class="p">:</span><span class="n">Customer</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">HAS_EMAIL</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">e</span><span class="p">:</span><span class="n">Email</span><span class="p">)</span><span class="o">&lt;-[</span><span class="p">:</span><span class="n">HAS_EMAIL</span><span class="o">]-</span><span class="p">(</span><span class="n">c2</span><span class="p">:</span><span class="n">Customer</span><span class="p">)</span>
+<span class="k">WHERE</span><span class="w"> </span><span class="n">c1</span><span class="w"> </span><span class="p">&lt;&gt;</span><span class="w"> </span><span class="n">c2</span>
+<span class="w">  </span><span class="n">AND</span><span class="w"> </span><span class="n">c1</span><span class="p">.</span><span class="n">account_type</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">&#39;trial&#39;</span>
+<span class="w">  </span><span class="n">AND</span><span class="w"> </span><span class="n">c2</span><span class="p">.</span><span class="n">account_type</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">&#39;trial&#39;</span>
+<span class="k">RETURN</span><span class="w"> </span><span class="n">c1</span><span class="p">,</span><span class="w"> </span><span class="n">c2</span><span class="p">,</span><span class="w"> </span><span class="n">e</span><span class="p">.</span><span class="n">address</span>
+</code></pre></div></td></tr></table></div></p>
+<p><strong>Fake Household Abuse:</strong>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="c1">// Find &quot;households&quot; where members have no shared addresses</span>
+<span class="k">MATCH</span><span class="w"> </span><span class="p">(</span><span class="n">h</span><span class="p">:</span><span class="n">Household</span><span class="p">)</span><span class="o">&lt;-[</span><span class="p">:</span><span class="n">MEMBER_OF</span><span class="o">]-</span><span class="p">(</span><span class="n">m</span><span class="p">:</span><span class="n">Individual</span><span class="p">)</span>
+<span class="k">MATCH</span><span class="w"> </span><span class="p">(</span><span class="n">m</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">HAS_ADDRESS</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">a</span><span class="p">:</span><span class="n">Address</span><span class="p">)</span>
+<span class="k">WITH</span><span class="w"> </span><span class="n">h</span><span class="p">,</span><span class="w"> </span><span class="k">collect</span><span class="p">(</span><span class="k">DISTINCT</span><span class="w"> </span><span class="n">a</span><span class="p">)</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="n">addresses</span>
+<span class="k">WHERE</span><span class="w"> </span><span class="n">size</span><span class="p">(</span><span class="n">addresses</span><span class="p">)</span><span class="w"> </span><span class="p">&gt;</span><span class="w"> </span><span class="m">3</span><span class="w">  </span><span class="c1">// Each &quot;member&quot; at different address</span>
+<span class="k">RETURN</span><span class="w"> </span><span class="n">h</span><span class="p">.</span><span class="n">household_id</span><span class="p">,</span><span class="w"> </span><span class="n">size</span><span class="p">(</span><span class="n">addresses</span><span class="p">)</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="n">unique_addresses</span>
+</code></pre></div></td></tr></table></div></p>
+<h4 id="diagram-abuse-detection-patterns">Diagram: Abuse Detection Patterns</h4>
+<details markdown="1">
+    <summary>Abuse Pattern Visualization</summary>
+    Type: diagram
+
+    Purpose: Illustrate common abuse patterns and how they appear in graph structure
+
+    Bloom Taxonomy: Analyze (L4)
+    Learning Objective: Students will analyze graph patterns to identify potential customer abuse
+
+    Three pattern panels:
+
+    Panel 1: Account Sharing
+    - One user node connected to many IP address nodes (suspicious)
+    - Compare to normal: one user, 2-3 IPs
+    - Red highlighting on suspicious pattern
+
+    Panel 2: Trial Abuse
+    - Multiple customer nodes sharing email/device nodes
+    - Star pattern with shared identifier at center
+    - Each customer has "trial" badge
+
+    Panel 3: Fake Household
+    - Household node with member connections
+    - Each member connected to different address
+    - No shared addresses between members
+    - Contrast with legitimate household (shared address)
+
+    Color scheme:
+    - Normal patterns: Green/blue
+    - Suspicious patterns: Red/orange
+    - Shared identifiers: Yellow highlight
+
+    Style: Side-by-side comparison of normal vs. suspicious
+
+    Implementation: SVG or HTML/CSS diagram
+</details>
+
+<h3 id="building-an-abuse-score">Building an Abuse Score</h3>
+<p>Rather than binary "abuser/not abuser" classifications, consider computing an <strong>abuse risk score</strong> based on multiple signals:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span></pre></div></td><td class="code"><div><pre><span></span><code>Abuse Risk Score = (
+    ip_diversity_score × 0.25 +
+    login_velocity_score × 0.20 +
+    sharing_indicator_score × 0.25 +
+    payment_risk_score × 0.15 +
+    behavioral_anomaly_score × 0.15
+)
+</code></pre></div></td></tr></table></div>
+<p>Store this on the customer node and update it periodically:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">MATCH</span><span class="w"> </span><span class="p">(</span><span class="n">c</span><span class="p">:</span><span class="n">Customer</span><span class="p">)</span>
+<span class="k">SET</span><span class="w"> </span><span class="n">c</span><span class="p">.</span><span class="n">abuse_risk_score</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="n">calculateAbuseRisk</span><span class="p">(</span><span class="n">c</span><span class="p">),</span>
+<span class="w">    </span><span class="n">c</span><span class="p">.</span><span class="n">last_risk_assessment</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="n">datetime</span><span class="p">()</span>
+</code></pre></div></td></tr></table></div>
+<h2 id="ip-address-tracking-the-digital-fingerprint">IP Address Tracking: The Digital Fingerprint</h2>
+<p><strong>IP address tracking</strong> connects customers to their digital footprint, enabling location inference, device tracking, and security analysis. IP addresses are first-class entities in a customer graph.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span>
+<span class="normal">19</span>
+<span class="normal">20</span>
+<span class="normal">21</span>
+<span class="normal">22</span>
+<span class="normal">23</span>
+<span class="normal">24</span>
+<span class="normal">25</span></pre></div></td><td class="code"><div><pre><span></span><code>(ip:IPAddress {
+    address: &quot;203.0.113.42&quot;,
+    version: &quot;IPv4&quot;,
+
+    // Geolocation (from IP database)
+    country: &quot;US&quot;,
+    region: &quot;Washington&quot;,
+    city: &quot;Seattle&quot;,
+    postal_code: &quot;98101&quot;,
+    latitude: 47.6062,
+    longitude: -122.3321,
+
+    // Network info
+    isp: &quot;Comcast&quot;,
+    organization: &quot;Comcast Cable&quot;,
+    asn: 7922,
+    connection_type: &quot;Cable/DSL&quot;,
+
+    // Risk indicators
+    is_vpn: false,
+    is_proxy: false,
+    is_tor: false,
+    is_datacenter: false,
+    threat_score: 0.12
+})
+</code></pre></div></td></tr></table></div>
+<p>Connecting customers to IP addresses:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span></pre></div></td><td class="code"><div><pre><span></span><code>(alice)-[:ACCESSED_FROM {
+    first_seen: datetime(&quot;2024-01-15T10:30:00&quot;),
+    last_seen: datetime(&quot;2024-03-20T14:45:00&quot;),
+    access_count: 47,
+    device_type: &quot;desktop&quot;
+}]-&gt;(ip)
+</code></pre></div></td></tr></table></div>
+<p>IP tracking enables valuable queries:</p>
+<p><strong>"Find all customers who've accessed from this IP":</strong>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">MATCH</span><span class="w"> </span><span class="p">(</span><span class="n">c</span><span class="p">:</span><span class="n">Customer</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">ACCESSED_FROM</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">ip</span><span class="p">:</span><span class="n">IPAddress</span><span class="w"> </span><span class="p">{</span><span class="n">address</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;203.0.113.42&quot;</span><span class="p">})</span>
+<span class="k">RETURN</span><span class="w"> </span><span class="n">c</span><span class="p">.</span><span class="n">email</span><span class="p">,</span><span class="w"> </span><span class="n">c</span><span class="p">.</span><span class="n">customer_id</span>
+</code></pre></div></td></tr></table></div></p>
+<p><strong>"Has this customer ever used a VPN?":</strong>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">MATCH</span><span class="w"> </span><span class="p">(</span><span class="n">c</span><span class="p">:</span><span class="n">Customer</span><span class="w"> </span><span class="p">{</span><span class="n">customer_id</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;CUST-001&quot;</span><span class="p">})</span><span class="o">-[</span><span class="p">:</span><span class="n">ACCESSED_FROM</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">ip</span><span class="p">:</span><span class="n">IPAddress</span><span class="p">)</span>
+<span class="k">WHERE</span><span class="w"> </span><span class="n">ip</span><span class="p">.</span><span class="n">is_vpn</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="k">true</span>
+<span class="k">RETURN</span><span class="w"> </span><span class="n">ip</span><span class="p">.</span><span class="n">address</span><span class="p">,</span><span class="w"> </span><span class="n">ip</span><span class="p">.</span><span class="n">first_seen</span>
+</code></pre></div></td></tr></table></div></p>
+<p><strong>"Find customers accessing from multiple countries in one day":</strong>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">MATCH</span><span class="w"> </span><span class="p">(</span><span class="n">c</span><span class="p">:</span><span class="n">Customer</span><span class="p">)</span><span class="o">-[</span><span class="n">r</span><span class="p">:</span><span class="n">ACCESSED_FROM</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">ip</span><span class="p">:</span><span class="n">IPAddress</span><span class="p">)</span>
+<span class="k">WHERE</span><span class="w"> </span><span class="n">date</span><span class="p">(</span><span class="n">r</span><span class="p">.</span><span class="n">last_seen</span><span class="p">)</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="n">date</span><span class="p">()</span>
+<span class="k">WITH</span><span class="w"> </span><span class="n">c</span><span class="p">,</span><span class="w"> </span><span class="k">collect</span><span class="p">(</span><span class="k">DISTINCT</span><span class="w"> </span><span class="n">ip</span><span class="p">.</span><span class="n">country</span><span class="p">)</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="n">countries</span>
+<span class="k">WHERE</span><span class="w"> </span><span class="n">size</span><span class="p">(</span><span class="n">countries</span><span class="p">)</span><span class="w"> </span><span class="p">&gt;</span><span class="w"> </span><span class="m">2</span>
+<span class="k">RETURN</span><span class="w"> </span><span class="n">c</span><span class="p">.</span><span class="n">email</span><span class="p">,</span><span class="w"> </span><span class="n">countries</span>
+</code></pre></div></td></tr></table></div></p>
+<h4 id="diagram-ip-tracking-microsim">Diagram: IP Tracking MicroSim</h4>
+<details markdown="1">
+    <summary>Customer IP Activity Visualizer</summary>
+    Type: microsim
+
+    Purpose: Visualize customer access patterns across IP addresses and detect anomalies
+
+    Bloom Taxonomy: Evaluate (L5)
+    Learning Objective: Students will evaluate IP access patterns to identify normal vs. suspicious behavior
+
+    Canvas layout:
+    - Left panel (30%): Customer selector and info
+    - Center (50%): World map with IP locations
+    - Right panel (20%): Activity timeline and risk indicators
+
+    Visual elements:
+    - World map with plotted IP locations
+    - Lines connecting customer to IP locations
+    - Color-coded risk indicators (green=safe, yellow=moderate, red=high)
+    - Timeline of access events below map
+
+    Interactive controls:
+    - Dropdown: Select customer
+    - Date range slider
+    - Checkboxes: Filter by VPN, Proxy, Datacenter
+    - Toggle: Show travel path animation
+
+    Sample data:
+    - Customer Alice: Seattle (home), Portland (travel), VPN (flagged)
+    - Customer Bob: NYC only (clean pattern)
+    - Customer Charlie: 10 countries in 1 day (highly suspicious)
+
+    Risk calculation displayed:
+    - IP diversity score
+    - Geographic velocity check
+    - VPN/Proxy usage percentage
+    - Overall risk assessment
+
+    Behavior:
+    - Selecting customer shows their IP footprint
+    - Hovering IP shows access details
+    - Risk score updates based on filters
+    - Anomalies highlighted with pulsing effect
+
+    Implementation: p5.js with map visualization (Leaflet or similar)
+</details>
+
+<h3 id="ip-address-as-shared-entity">IP Address as Shared Entity</h3>
+<p>Multiple customers may share IP addresses legitimately (same office, same coffee shop) or suspiciously (credential sharing). The graph makes this visible:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="c1">// Find IP addresses used by multiple customers</span>
+<span class="k">MATCH</span><span class="w"> </span><span class="p">(</span><span class="n">c</span><span class="p">:</span><span class="n">Customer</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">ACCESSED_FROM</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">ip</span><span class="p">:</span><span class="n">IPAddress</span><span class="p">)</span>
+<span class="k">WITH</span><span class="w"> </span><span class="n">ip</span><span class="p">,</span><span class="w"> </span><span class="k">collect</span><span class="p">(</span><span class="n">c</span><span class="p">)</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="n">customers</span>
+<span class="k">WHERE</span><span class="w"> </span><span class="n">size</span><span class="p">(</span><span class="n">customers</span><span class="p">)</span><span class="w"> </span><span class="p">&gt;</span><span class="w"> </span><span class="m">1</span>
+<span class="k">RETURN</span><span class="w"> </span><span class="n">ip</span><span class="p">.</span><span class="n">address</span><span class="p">,</span><span class="w"> </span><span class="o">[</span><span class="n">c</span><span class="w"> </span><span class="k">IN</span><span class="w"> </span><span class="n">customers</span><span class="w"> </span><span class="p">|</span><span class="w"> </span><span class="n">c</span><span class="p">.</span><span class="n">email</span><span class="o">]</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="n">shared_by</span>
+</code></pre></div></td></tr></table></div>
+<p>This query immediately reveals potential account sharing or legitimate shared environments—context that would require multiple subqueries and joins in a relational system.</p>
+<h2 id="bringing-it-all-together-the-complete-customer-graph">Bringing It All Together: The Complete Customer Graph</h2>
+<p>Let's see how all these pieces combine into a comprehensive customer model:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span>
+<span class="normal">19</span>
+<span class="normal">20</span>
+<span class="normal">21</span>
+<span class="normal">22</span>
+<span class="normal">23</span>
+<span class="normal">24</span>
+<span class="normal">25</span>
+<span class="normal">26</span>
+<span class="normal">27</span>
+<span class="normal">28</span>
+<span class="normal">29</span>
+<span class="normal">30</span>
+<span class="normal">31</span>
+<span class="normal">32</span>
+<span class="normal">33</span>
+<span class="normal">34</span>
+<span class="normal">35</span>
+<span class="normal">36</span>
+<span class="normal">37</span>
+<span class="normal">38</span>
+<span class="normal">39</span>
+<span class="normal">40</span>
+<span class="normal">41</span>
+<span class="normal">42</span>
+<span class="normal">43</span>
+<span class="normal">44</span>
+<span class="normal">45</span>
+<span class="normal">46</span>
+<span class="normal">47</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="c1">// Create the household</span>
+<span class="k">CREATE</span><span class="w"> </span><span class="p">(</span><span class="n">hh</span><span class="p">:</span><span class="n">Customer</span><span class="p">:</span><span class="n">Household</span><span class="w"> </span><span class="p">{</span><span class="n">household_id</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;HH-001&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Chen Household&quot;</span><span class="p">})</span>
+
+<span class="c1">// Create individual customers</span>
+<span class="k">CREATE</span><span class="w"> </span><span class="p">(</span><span class="n">alice</span><span class="p">:</span><span class="n">Customer</span><span class="p">:</span><span class="n">Individual</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">customer_id</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;CUST-001&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="n">email</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;alice@email.com&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="n">first_name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Alice&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="n">last_name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Chen&quot;</span>
+<span class="p">})</span>
+<span class="k">CREATE</span><span class="w"> </span><span class="p">(</span><span class="n">bob</span><span class="p">:</span><span class="n">Customer</span><span class="p">:</span><span class="n">Individual</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">customer_id</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;CUST-002&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="n">email</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;bob@email.com&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="n">first_name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Bob&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="n">last_name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Chen&quot;</span>
+<span class="p">})</span>
+
+<span class="c1">// Create corporate customer and connect Alice</span>
+<span class="k">CREATE</span><span class="w"> </span><span class="p">(</span><span class="n">techcorp</span><span class="p">:</span><span class="n">Customer</span><span class="p">:</span><span class="n">Corporate</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">customer_id</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;CORP-001&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="n">legal_name</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;TechCorp Industries&quot;</span>
+<span class="p">})</span>
+
+<span class="c1">// Create address</span>
+<span class="k">CREATE</span><span class="w"> </span><span class="p">(</span><span class="n">home</span><span class="p">:</span><span class="n">Address</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">address_id</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;ADDR-001&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="n">line1</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;123 Main Street&quot;</span><span class="p">,</span>
+<span class="w">    </span><span class="n">city</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;Seattle&quot;</span>
+<span class="p">})</span>
+
+<span class="c1">// Build relationships</span>
+<span class="k">CREATE</span><span class="w"> </span><span class="p">(</span><span class="n">alice</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">MEMBER_OF</span><span class="w"> </span><span class="p">{</span><span class="n">role</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;account_owner&quot;</span><span class="p">}</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">hh</span><span class="p">)</span>
+<span class="k">CREATE</span><span class="w"> </span><span class="p">(</span><span class="n">bob</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">MEMBER_OF</span><span class="w"> </span><span class="p">{</span><span class="n">role</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;member&quot;</span><span class="p">}</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">hh</span><span class="p">)</span>
+<span class="k">CREATE</span><span class="w"> </span><span class="p">(</span><span class="n">alice</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">MARRIED_TO</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">bob</span><span class="p">)</span>
+<span class="k">CREATE</span><span class="w"> </span><span class="p">(</span><span class="n">alice</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">HAS_ADDRESS</span><span class="w"> </span><span class="p">{</span><span class="n">type</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;home&quot;</span><span class="p">}</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">home</span><span class="p">)</span>
+<span class="k">CREATE</span><span class="w"> </span><span class="p">(</span><span class="n">bob</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">HAS_ADDRESS</span><span class="w"> </span><span class="p">{</span><span class="n">type</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;home&quot;</span><span class="p">}</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">home</span><span class="p">)</span>
+<span class="k">CREATE</span><span class="w"> </span><span class="p">(</span><span class="n">hh</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">PRIMARY_ADDRESS</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">home</span><span class="p">)</span>
+<span class="k">CREATE</span><span class="w"> </span><span class="p">(</span><span class="n">alice</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">CONTACT_FOR</span><span class="w"> </span><span class="p">{</span><span class="n">role</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;procurement&quot;</span><span class="p">}</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">techcorp</span><span class="p">)</span>
+
+<span class="c1">// Create license</span>
+<span class="k">CREATE</span><span class="w"> </span><span class="p">(</span><span class="n">lic</span><span class="p">:</span><span class="n">License</span><span class="w"> </span><span class="p">{</span><span class="n">license_id</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;LIC-001&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">seat_count</span><span class="p">:</span><span class="w"> </span><span class="m">50</span><span class="p">})</span>
+<span class="k">CREATE</span><span class="w"> </span><span class="p">(</span><span class="n">techcorp</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">HOLDS_LICENSE</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">lic</span><span class="p">)</span>
+<span class="k">CREATE</span><span class="w"> </span><span class="p">(</span><span class="n">alice</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">ASSIGNED_TO</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">lic</span><span class="p">)</span>
+
+<span class="c1">// Track IP access</span>
+<span class="k">CREATE</span><span class="w"> </span><span class="p">(</span><span class="n">ip</span><span class="p">:</span><span class="n">IPAddress</span><span class="w"> </span><span class="p">{</span><span class="n">address</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;203.0.113.42&quot;</span><span class="p">})</span>
+<span class="k">CREATE</span><span class="w"> </span><span class="p">(</span><span class="n">alice</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">ACCESSED_FROM</span><span class="w"> </span><span class="p">{</span><span class="n">last_seen</span><span class="p">:</span><span class="w"> </span><span class="n">datetime</span><span class="p">()}</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">ip</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+<p>This connected structure enables queries that span all aspects of customer data:</p>
+<p><strong>"What's the total value of Alice's household plus her employer?"</strong>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">MATCH</span><span class="w"> </span><span class="p">(</span><span class="n">alice</span><span class="p">:</span><span class="n">Customer</span><span class="w"> </span><span class="p">{</span><span class="n">email</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;alice@email.com&quot;</span><span class="p">})</span>
+<span class="k">OPTIONAL</span><span class="w"> </span><span class="k">MATCH</span><span class="w"> </span><span class="p">(</span><span class="n">alice</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">MEMBER_OF</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">hh</span><span class="p">:</span><span class="n">Household</span><span class="p">)</span>
+<span class="k">OPTIONAL</span><span class="w"> </span><span class="k">MATCH</span><span class="w"> </span><span class="p">(</span><span class="n">alice</span><span class="p">)</span><span class="o">-[</span><span class="p">:</span><span class="n">CONTACT_FOR</span><span class="o">]-&gt;</span><span class="p">(</span><span class="n">corp</span><span class="p">:</span><span class="n">Corporate</span><span class="p">)</span>
+<span class="k">RETURN</span>
+<span class="w">    </span><span class="n">alice</span><span class="p">.</span><span class="n">lifetime_value</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="n">individual</span><span class="p">,</span>
+<span class="w">    </span><span class="n">hh</span><span class="p">.</span><span class="n">combined_ltv</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="n">household</span><span class="p">,</span>
+<span class="w">    </span><span class="n">corp</span><span class="p">.</span><span class="n">contract_value</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="n">corporate</span><span class="p">,</span>
+<span class="w">    </span><span class="n">coalesce</span><span class="p">(</span><span class="n">alice</span><span class="p">.</span><span class="n">lifetime_value</span><span class="p">,</span><span class="w"> </span><span class="m">0</span><span class="p">)</span><span class="w"> </span><span class="err">+</span>
+<span class="w">    </span><span class="n">coalesce</span><span class="p">(</span><span class="n">hh</span><span class="p">.</span><span class="n">combined_ltv</span><span class="p">,</span><span class="w"> </span><span class="m">0</span><span class="p">)</span><span class="w"> </span><span class="err">+</span>
+<span class="w">    </span><span class="n">coalesce</span><span class="p">(</span><span class="n">corp</span><span class="p">.</span><span class="n">contract_value</span><span class="p">,</span><span class="w"> </span><span class="m">0</span><span class="p">)</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="n">total_relationship_value</span>
+</code></pre></div></td></tr></table></div></p>
+<h2 id="summary_1">Summary</h2>
+<p>This chapter explored the rich complexity of customer modeling in graph databases. We learned that "customer" is not a single concept but a family of related entity types:</p>
+<ul>
+<li><strong>Individual customers</strong> represent single humans with identity, demographic, and consent properties</li>
+<li><strong>Customer locations</strong> and <strong>addresses</strong> place customers in geographic context at different granularities</li>
+<li><strong>Households</strong> aggregate individuals who share billing, subscriptions, or living arrangements</li>
+<li><strong>Family relationships</strong> capture the blood, legal, and chosen bonds between individuals</li>
+<li><strong>Corporate customers</strong> model business entities with complex hierarchies and multiple contacts</li>
+<li><strong>Organization customers</strong> extend corporate concepts to non-profits, government, and educational institutions</li>
+<li><strong>License modeling</strong> tracks usage rights and assignments across the customer graph</li>
+<li><strong>Abuse detection</strong> leverages graph patterns to identify fraud, sharing violations, and policy abuse</li>
+<li><strong>IP address tracking</strong> connects customers to their digital footprint for security and personalization</li>
+</ul>
+<p>The power of graph modeling for customers lies in representing these entities <em>and their connections</em> naturally. Where relational databases would require dozens of tables, junction tables, and complex joins, graphs model the messy reality of customer relationships directly.</p>
+<p>As you continue through this course, you'll see these customer models connect to products, transactions, time, and space—building toward the comprehensive data models that power modern businesses.</p>
+<details class="question">
+<summary>Quick Knowledge Check - Design a Customer Model</summary>
+<p>You're building a graph for a gym/fitness club. Design nodes and edges for:
+- Individual members
+- Family memberships
+- Corporate wellness program memberships
+- Member check-ins at different gym locations</p>
+<p><strong>Answer:</strong></p>
+<p><strong>Nodes:</strong>
+- <code>:Customer:Individual</code> - Individual gym members
+- <code>:Customer:Household:FamilyMembership</code> - Family membership package
+- <code>:Customer:Corporate</code> - Companies with wellness programs
+- <code>:Location:Gym</code> - Physical gym locations
+- <code>:CheckIn</code> - Individual check-in events (optional, could be edge)</p>
+<p><strong>Edges:</strong>
+- <code>(individual)-[:MEMBER_OF {role: "primary"|"family_member"}]-&gt;(familyMembership)</code>
+- <code>(individual)-[:ENROLLED_VIA]-&gt;(corporate)</code> - Corporate wellness enrollment
+- <code>(individual)-[:CHECKED_IN_AT {timestamp, duration}]-&gt;(location)</code>
+- <code>(familyMembership)-[:HAS_HOME_GYM]-&gt;(location)</code>
+- <code>(corporate)-[:PARTNER_AGREEMENT {discount_rate}]-&gt;(gym_chain)</code></p>
+<p><strong>Key insight:</strong> An individual can be both in a family membership AND enrolled through a corporate wellness program—the graph handles this naturally!</p>
+</details>
+<h2 id="references">References</h2>
+<ol>
+<li><strong>Master Data Management and Data Governance</strong> by Alex Berson and Larry Dubov - Comprehensive coverage of customer data integration</li>
+<li><strong>Customer Data Platforms</strong> by Martin Kihn and Christopher O'Hara - Modern approaches to customer data unification</li>
+<li><strong>Graph-Powered Machine Learning</strong> by Alessandro Negro - Using graphs for customer analytics</li>
+<li><strong>GDPR and Customer Data</strong> - European Union regulations affecting customer data modeling</li>
+</ol>
 
 
 
@@ -1619,7 +3691,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../02-concepts/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Chapter 2: Graph Data Modeling Concepts">
+          <a href="../02-graph-fundamentals/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Graph Fundamentals">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -1629,20 +3701,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Chapter 2: Graph Data Modeling Concepts
+                Graph Fundamentals
               </div>
             </div>
           </a>
         
         
           
-          <a href="../04-modeling-products/" class="md-footer__link md-footer__link--next" aria-label="Next: Chapter 4: Modeling Products">
+          <a href="../04-modeling-products/" class="md-footer__link md-footer__link--next" aria-label="Next: Modeling Products">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Chapter 4: Modeling Products
+                Modeling Products
               </div>
             </div>
             <div class="md-footer__button md-icon">

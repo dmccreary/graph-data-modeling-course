@@ -1,0 +1,1451 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="An undergraduate college-level course on graph data modeling with AI. All content licensed Creative Commons ShareAlike Attribution Noncommercial">
+      
+      
+        <meta name="author" content="Dan McCreary">
+      
+      
+        <link rel="canonical" href="https://dmccreary.github.io/graph-data-modeling-course/concepts-covered/">
+      
+      
+      
+      
+      <link rel="icon" href="../img/favicon.ico">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.43">
+    
+    
+      
+        <title>Concepts Covered in This Course - Graph Data Modeling</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.0253249f.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-10LZ0V7V6W"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-10LZ0V7V6W",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-10LZ0V7V6W",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+      
+        <meta  property="og:type"  content="website" >
+      
+        <meta  property="og:title"  content="Concepts Covered in This Course - Graph Data Modeling" >
+      
+        <meta  property="og:description"  content="An undergraduate college-level course on graph data modeling with AI. All content licensed Creative Commons ShareAlike Attribution Noncommercial" >
+      
+        <meta  property="og:image"  content="https://dmccreary.github.io/graph-data-modeling-course/assets/images/social/concepts-covered.png" >
+      
+        <meta  property="og:image:type"  content="image/png" >
+      
+        <meta  property="og:image:width"  content="1200" >
+      
+        <meta  property="og:image:height"  content="630" >
+      
+        <meta  property="og:url"  content="https://dmccreary.github.io/graph-data-modeling-course/concepts-covered/" >
+      
+        <meta  name="twitter:card"  content="summary_large_image" >
+      
+        <meta  name="twitter:title"  content="Concepts Covered in This Course - Graph Data Modeling" >
+      
+        <meta  name="twitter:description"  content="An undergraduate college-level course on graph data modeling with AI. All content licensed Creative Commons ShareAlike Attribution Noncommercial" >
+      
+        <meta  name="twitter:image"  content="https://dmccreary.github.io/graph-data-modeling-course/assets/images/social/concepts-covered.png" >
+      
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="green" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#concepts-covered-in-this-course" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Graph Data Modeling" class="md-header__button md-logo" aria-label="Graph Data Modeling" data-md-component="logo">
+      
+  <img src="../img/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Graph Data Modeling
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Concepts Covered in This Course
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/dmccreary/graph-data-modeling-course" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Graph Data Modeling" class="md-nav__button md-logo" aria-label="Graph Data Modeling" data-md-component="logo">
+      
+  <img src="../img/logo.png" alt="logo">
+
+    </a>
+    Graph Data Modeling
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/dmccreary/graph-data-modeling-course" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../about/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    About
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../course-description/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Course Description
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../chapters/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Chapters
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../learning-graph/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Learning Graph
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../prompts/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Prompts
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../sims/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Sims
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../glossary/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Glossary
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../license/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Creative Commons License
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../feedback/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Feedback
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../how-we-built-this-site/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    How We Built This Site
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../references/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    References
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../contact/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Contact
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#foundation-concepts-chapter-1-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Foundation Concepts (Chapter 1-2)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#customer-modeling-chapter-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      Customer Modeling (Chapter 3)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#product-modeling-chapter-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      Product Modeling (Chapter 4)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#spatial-modeling-chapter-5" class="md-nav__link">
+    <span class="md-ellipsis">
+      Spatial Modeling (Chapter 5)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#temporal-modeling-chapter-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      Temporal Modeling (Chapter 6)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#concept-modeling-chapter-7" class="md-nav__link">
+    <span class="md-ellipsis">
+      Concept Modeling (Chapter 7)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#language-modeling-chapter-8" class="md-nav__link">
+    <span class="md-ellipsis">
+      Language Modeling (Chapter 8)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fraud-detection-chapter-9" class="md-nav__link">
+    <span class="md-ellipsis">
+      Fraud Detection (Chapter 9)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#healthcare-modeling-chapter-10" class="md-nav__link">
+    <span class="md-ellipsis">
+      Healthcare Modeling (Chapter 10)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#entity-resolution-chapter-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      Entity Resolution (Chapter 11)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#digital-twins-chapter-12" class="md-nav__link">
+    <span class="md-ellipsis">
+      Digital Twins (Chapter 12)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#scene-modeling-chapter-13" class="md-nav__link">
+    <span class="md-ellipsis">
+      Scene Modeling (Chapter 13)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#business-rules-chapter-14" class="md-nav__link">
+    <span class="md-ellipsis">
+      Business Rules (Chapter 14)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#code-modeling-chapter-15" class="md-nav__link">
+    <span class="md-ellipsis">
+      Code Modeling (Chapter 15)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#security-modeling-chapter-16" class="md-nav__link">
+    <span class="md-ellipsis">
+      Security Modeling (Chapter 16)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#process-modeling-chapter-17" class="md-nav__link">
+    <span class="md-ellipsis">
+      Process Modeling (Chapter 17)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#learning-modeling-chapter-18" class="md-nav__link">
+    <span class="md-ellipsis">
+      Learning Modeling (Chapter 18)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#causality-modeling-chapter-19" class="md-nav__link">
+    <span class="md-ellipsis">
+      Causality Modeling (Chapter 19)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#lineage-modeling-chapter-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      Lineage Modeling (Chapter 20)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#metadata-modeling-chapter-21" class="md-nav__link">
+    <span class="md-ellipsis">
+      Metadata Modeling (Chapter 21)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#supply-chain-modeling-chapter-22" class="md-nav__link">
+    <span class="md-ellipsis">
+      Supply Chain Modeling (Chapter 22)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#bitemporal-modeling-chapter-23" class="md-nav__link">
+    <span class="md-ellipsis">
+      Bitemporal Modeling (Chapter 23)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#advanced-topics-chapter-24" class="md-nav__link">
+    <span class="md-ellipsis">
+      Advanced Topics (Chapter 24)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#model-evolution-chapter-25" class="md-nav__link">
+    <span class="md-ellipsis">
+      Model Evolution (Chapter 25)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#brain-modeling-chapter-26" class="md-nav__link">
+    <span class="md-ellipsis">
+      Brain Modeling (Chapter 26)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#future-of-graph-in-the-age-of-ai-chapter-27" class="md-nav__link">
+    <span class="md-ellipsis">
+      Future of Graph in the Age of AI (Chapter 27)
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+  
+    <a href="https://github.com/dmccreary/graph-data-modeling-course/blob/master/docs/concepts-covered.md" title="Edit this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="concepts-covered-in-this-course">Concepts Covered in This Course</h1>
+<p>This document lists all concepts covered in the Graph Data Modeling course, organized in logical learning order. Each label is kept under 32 characters for display in learning network graph nodes.</p>
+<h2 id="foundation-concepts-chapter-1-2">Foundation Concepts (Chapter 1-2)</h2>
+<ol>
+<li>Graph Data Model</li>
+<li>World Models</li>
+<li>GraphRAG Pattern</li>
+<li>Vector Stores</li>
+<li>Semantic Indexes</li>
+<li>Real-Time Systems</li>
+<li>Knowledge Triangle</li>
+<li>Data Layer</li>
+<li>Information Layer</li>
+<li>Knowledge Layer</li>
+<li>Sensor Data</li>
+<li>Page Rank Algorithm</li>
+<li>Relational Models</li>
+<li>Analytical Models</li>
+<li>Key-Value Stores</li>
+<li>Document Models</li>
+<li>ISO GQL Standard</li>
+<li>Graph and LLM Integration</li>
+<li>Nodes</li>
+<li>Edges</li>
+<li>Properties</li>
+<li>Simple Data Types</li>
+<li>Complex Data Types</li>
+<li>Paths</li>
+<li>Dependencies</li>
+<li>Graph Quality</li>
+<li>Quality Measures</li>
+<li>Graph Constraints</li>
+<li>Quality Assertions</li>
+<li>Quality Scores</li>
+<li>Quality Dashboards</li>
+</ol>
+<h2 id="customer-modeling-chapter-3">Customer Modeling (Chapter 3)</h2>
+<ol>
+<li>Customer Definition</li>
+<li>Individual Customers</li>
+<li>Customer Locations</li>
+<li>Customer Addresses</li>
+<li>Household Modeling</li>
+<li>Family Relationships</li>
+<li>Corporate Customers</li>
+<li>Organization Customers</li>
+<li>License Modeling</li>
+<li>Abuse Detection</li>
+<li>IP Address Tracking</li>
+</ol>
+<h2 id="product-modeling-chapter-4">Product Modeling (Chapter 4)</h2>
+<ol>
+<li>Product Lists</li>
+<li>Product Groupings</li>
+<li>Product Taxonomies</li>
+<li>Multiple Taxonomies</li>
+<li>Classification Tools</li>
+<li>Product Similarity</li>
+<li>Product Embeddings</li>
+<li>Product Metadata</li>
+</ol>
+<h2 id="spatial-modeling-chapter-5">Spatial Modeling (Chapter 5)</h2>
+<ol>
+<li>Spatial Challenges</li>
+<li>Location Modeling</li>
+<li>Longitude and Latitude</li>
+<li>Distance Calculations</li>
+<li>Address Modeling</li>
+<li>City/County/State Model</li>
+<li>Metropolitan Regions</li>
+<li>Sales Regions</li>
+<li>Urban/Rural Regions</li>
+<li>Social Determinants</li>
+<li>Road Modeling</li>
+<li>Shortest Path</li>
+<li>Traveling Salesperson</li>
+<li>Bus Routes</li>
+<li>Provider Distance</li>
+<li>Geospatial Models</li>
+</ol>
+<h2 id="temporal-modeling-chapter-6">Temporal Modeling (Chapter 6)</h2>
+<ol>
+<li>DateTime Structure</li>
+<li>Time Trees</li>
+<li>Year/Month/Day Hierarchy</li>
+<li>Hour/Minute/Second</li>
+<li>Millisecond Precision</li>
+<li>Financial Time</li>
+<li>Organization Calendar</li>
+<li>Time Exceptions</li>
+<li>Daylight Savings Time</li>
+</ol>
+<h2 id="concept-modeling-chapter-7">Concept Modeling (Chapter 7)</h2>
+<ol>
+<li>Knowledge Graphs</li>
+<li>The Semantic Spectrum</li>
+<li>SKOS Standard</li>
+<li>SKOS in LPG</li>
+<li>Acronyms and Abbreviations</li>
+<li>Business Glossaries</li>
+<li>Taxonomies</li>
+<li>Ontologies</li>
+<li>Concept Nodes</li>
+<li>Concept Labels</li>
+<li>Preferred Labels</li>
+<li>Alternate Labels</li>
+<li>Broader/Narrower</li>
+<li>Semantic Variability</li>
+<li>Concept Schemas</li>
+<li>GraphRAG Challenges</li>
+</ol>
+<h2 id="language-modeling-chapter-8">Language Modeling (Chapter 8)</h2>
+<ol>
+<li>Language in Graphs</li>
+<li>Words in Graphs</li>
+<li>WordNet</li>
+<li>NLP Basics</li>
+<li>Entity Extraction</li>
+<li>Sentence Modeling</li>
+<li>Paragraph Modeling</li>
+<li>Document Modeling</li>
+<li>Document Pipelines</li>
+<li>Synonyms</li>
+<li>Synonym Rings</li>
+<li>Antonyms</li>
+</ol>
+<h2 id="fraud-detection-chapter-9">Fraud Detection (Chapter 9)</h2>
+<ol>
+<li>Fraud/Waste/Abuse</li>
+<li>Anti-Money Laundering</li>
+<li>Unusual Relationships</li>
+<li>Investigations</li>
+</ol>
+<h2 id="healthcare-modeling-chapter-10">Healthcare Modeling (Chapter 10)</h2>
+<ol>
+<li>Patient Modeling</li>
+<li>Clinical Data</li>
+<li>Claims</li>
+<li>Providers</li>
+<li>Population Health</li>
+<li>Disease Spread</li>
+<li>Benefit Plans</li>
+<li>Plan Coverage</li>
+<li>Healthcare Costs</li>
+<li>Value-Based Care</li>
+<li>Patient Similarity</li>
+<li>Care Paths</li>
+<li>FHIR</li>
+<li>Clinical Decision Support</li>
+<li>Modeling Healthcare Knowledge</li>
+<li>FHIR Approach</li>
+<li>FHIR Four Level Model</li>
+<li>L1: Narrative</li>
+<li>L2: Semi-Structures</li>
+<li>L3: Structure</li>
+<li>L4: Executable</li>
+<li>Clinical Quality Language</li>
+</ol>
+<h2 id="entity-resolution-chapter-11">Entity Resolution (Chapter 11)</h2>
+<ol>
+<li>Data Connection</li>
+<li>Identical Attributes</li>
+<li>Similar Attributes</li>
+<li>SoundEx Algorithm</li>
+<li>Nickname Matching</li>
+<li>Similarity Metrics</li>
+<li>Embeddings</li>
+<li>Vector Stores</li>
+<li>Graph Advantage for ER</li>
+</ol>
+<h2 id="digital-twins-chapter-12">Digital Twins (Chapter 12)</h2>
+<ol>
+<li>Digital Twins</li>
+<li>Building Models</li>
+<li>Manufacturing Models</li>
+<li>Supply Chain Models</li>
+<li>Real-time Updates</li>
+<li>Graph Advantages DT</li>
+</ol>
+<h2 id="scene-modeling-chapter-13">Scene Modeling (Chapter 13)</h2>
+<ol>
+<li>Scene Graphs</li>
+<li>Pixel Classification</li>
+<li>Movement Prediction</li>
+<li>Autonomous Vehicles</li>
+<li>Robotics Applications</li>
+</ol>
+<h2 id="business-rules-chapter-14">Business Rules (Chapter 14)</h2>
+<ol>
+<li>Rule Engines</li>
+<li>Context Transfer Challenge</li>
+<li>In-Graph Rules</li>
+<li>Rules and Workflows</li>
+<li>Rule Modeling</li>
+<li>BPMN Notation</li>
+<li>Decision Trees</li>
+<li>Validation Rules</li>
+<li>Data Mining</li>
+<li>Process Mining</li>
+<li>Rule Execution</li>
+<li>Rule Exchange</li>
+<li>Performance Advantage</li>
+</ol>
+<h2 id="code-modeling-chapter-15">Code Modeling (Chapter 15)</h2>
+<ol>
+<li>Code Graphs</li>
+<li>Nodes as Functions</li>
+<li>Edges as Dependencies</li>
+<li>Directed Graphs</li>
+<li>Undirected Graphs</li>
+<li>Weighted Edges</li>
+<li>Call Graphs</li>
+<li>Dead Code Detection</li>
+<li>Recursive Functions</li>
+<li>Circular Dependencies</li>
+<li>Text Coverage Graphs</li>
+<li>Test-Code Mapping</li>
+<li>Hybrid Graphs</li>
+<li>Cyclomatic Complexity</li>
+<li>Code Churn</li>
+<li>Code Hotspots</li>
+<li>Static Analysis</li>
+<li>Dynamic Analysis</li>
+<li>CI/CD Integration</li>
+</ol>
+<h2 id="security-modeling-chapter-16">Security Modeling (Chapter 16)</h2>
+<ol>
+<li>Server Modeling</li>
+<li>Network Modeling</li>
+<li>Threat Modeling</li>
+<li>Threat Prioritization</li>
+<li>Vulnerability Assessment</li>
+<li>Person Roles</li>
+<li>Role-Based Access Control</li>
+<li>RBAC and Performance</li>
+<li>Monitoring Agents</li>
+</ol>
+<h2 id="process-modeling-chapter-17">Process Modeling (Chapter 17)</h2>
+<ol>
+<li>Event Modeling</li>
+<li>Event Mining</li>
+<li>Events and Workflows</li>
+<li>Event Logs</li>
+<li>Event Dashboards</li>
+</ol>
+<h2 id="learning-modeling-chapter-18">Learning Modeling (Chapter 18)</h2>
+<ol>
+<li>Learning Graphs</li>
+<li>Concept Dependencies</li>
+<li>Concept Models</li>
+<li>Content Models</li>
+<li>Learning Paths</li>
+<li>Path Recommendations</li>
+<li>Content Recommendations</li>
+<li>Intelligent Textbooks</li>
+</ol>
+<h2 id="causality-modeling-chapter-19">Causality Modeling (Chapter 19)</h2>
+<ol>
+<li>Correlation vs Causation</li>
+<li>Causal Graphs</li>
+<li>Systems Thinking</li>
+<li>Causality Data Flows</li>
+<li>Causal Loop Diagrams</li>
+<li>Consumer Preference Models</li>
+<li>Bayesian Network Analysis</li>
+</ol>
+<h2 id="lineage-modeling-chapter-20">Lineage Modeling (Chapter 20)</h2>
+<ol>
+<li>Lineage and Provenance</li>
+<li>Entity Definition</li>
+<li>Activity Definition</li>
+<li>Agent Definition</li>
+<li>DM-Prov Model</li>
+<li>W3C Provenance</li>
+</ol>
+<h2 id="metadata-modeling-chapter-21">Metadata Modeling (Chapter 21)</h2>
+<ol>
+<li>Metadata Definition</li>
+<li>Data Governance</li>
+<li>Data Stewards</li>
+<li>Data Domains</li>
+<li>Data Matching</li>
+<li>Schema Matching</li>
+<li>Data Mapping</li>
+</ol>
+<h2 id="supply-chain-modeling-chapter-22">Supply Chain Modeling (Chapter 22)</h2>
+<ol>
+<li>Inventory Management</li>
+<li>Alternate Suppliers</li>
+<li>Supply Chain Disruption</li>
+<li>Transportation Networks</li>
+</ol>
+<h2 id="bitemporal-modeling-chapter-23">Bitemporal Modeling (Chapter 23)</h2>
+<ol>
+<li>Bitemporal Graphs</li>
+<li>Real World Time</li>
+<li>System Time</li>
+</ol>
+<h2 id="advanced-topics-chapter-24">Advanced Topics (Chapter 24)</h2>
+<ol>
+<li>Tradeoff Analysis</li>
+<li>Graph Training</li>
+<li>Graph Performance</li>
+<li>Transactional Integrity</li>
+<li>Scalability</li>
+<li>Sustainability</li>
+<li>Graph Storytelling</li>
+</ol>
+<h2 id="model-evolution-chapter-25">Model Evolution (Chapter 25)</h2>
+<ol>
+<li>Model Expansion</li>
+<li>Complex Adaptive Systems</li>
+<li>Edge of Chaos</li>
+<li>Model Complexity</li>
+<li>Cost-Benefit Analysis</li>
+<li>Initial Project Costs</li>
+<li>Ongoing Project Costs</li>
+<li>Network Effects</li>
+</ol>
+<h2 id="brain-modeling-chapter-26">Brain Modeling (Chapter 26)</h2>
+<ol>
+<li>Brain Architecture</li>
+<li>1000 Brains Theory</li>
+<li>Cortical Columns</li>
+<li>Grid Cells</li>
+<li>Place Cells</li>
+<li>Multiple Representations</li>
+<li>Voting Mechanisms</li>
+<li>Sensory-Motor Networks</li>
+<li>Reference Frames</li>
+<li>Monty Framework</li>
+<li>Graph AI Future</li>
+</ol>
+<h2 id="future-of-graph-in-the-age-of-ai-chapter-27">Future of Graph in the Age of AI (Chapter 27)</h2>
+<ol>
+<li>World Models</li>
+<li>AI and Graph Future</li>
+<li>Graph Query Language</li>
+</ol>
+<hr />
+<p><strong>Total Concepts: 259</strong></p>
+<p><em>Note: All labels are under 32 characters for network graph display.</em></p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2025 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "..", "features": ["content.code.copy", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "toc.follow", "navigation.top", "navigation.footer", "content.action.edit"], "search": "../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.83f73b43.min.js"></script>
+      
+        <script src="../js/extra.js"></script>
+      
+    
+  </body>
+</html>

@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="An undergraduate college-level course on graph data modeling with AI. All content licensed Creative Commons ShareAlike Attribution Noncommercial">
+        <meta name="description" content="Why graph data modeling matters in the age of AI">
       
       
         <meta name="author" content="Dan McCreary">
@@ -18,7 +18,7 @@
         <link rel="prev" href="../">
       
       
-        <link rel="next" href="../02-concepts/">
+        <link rel="next" href="../02-graph-fundamentals/">
       
       
       <link rel="icon" href="../../img/favicon.ico">
@@ -26,7 +26,7 @@
     
     
       
-        <title>Chapter 1: Introduction to Graph Data Modeling - Graph Data Modeling</title>
+        <title>Introduction to Graph Data Modeling - Graph Data Modeling</title>
       
     
     
@@ -73,9 +73,9 @@
       
         <meta  property="og:type"  content="website" >
       
-        <meta  property="og:title"  content="Chapter 1: Introduction to Graph Data Modeling - Graph Data Modeling" >
+        <meta  property="og:title"  content="Introduction to Graph Data Modeling - Graph Data Modeling" >
       
-        <meta  property="og:description"  content="An undergraduate college-level course on graph data modeling with AI. All content licensed Creative Commons ShareAlike Attribution Noncommercial" >
+        <meta  property="og:description"  content="Why graph data modeling matters in the age of AI" >
       
         <meta  property="og:image"  content="https://dmccreary.github.io/graph-data-modeling-course/assets/images/social/chapters/01-introduction/index.png" >
       
@@ -89,9 +89,9 @@
       
         <meta  name="twitter:card"  content="summary_large_image" >
       
-        <meta  name="twitter:title"  content="Chapter 1: Introduction to Graph Data Modeling - Graph Data Modeling" >
+        <meta  name="twitter:title"  content="Introduction to Graph Data Modeling - Graph Data Modeling" >
       
-        <meta  name="twitter:description"  content="An undergraduate college-level course on graph data modeling with AI. All content licensed Creative Commons ShareAlike Attribution Noncommercial" >
+        <meta  name="twitter:description"  content="Why graph data modeling matters in the age of AI" >
       
         <meta  name="twitter:image"  content="https://dmccreary.github.io/graph-data-modeling-course/assets/images/social/chapters/01-introduction/index.png" >
       
@@ -114,7 +114,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#chapter-1-introduction-to-graph-data-modeling" class="md-skip">
+        <a href="#introduction-to-graph-data-modeling" class="md-skip">
           Skip to content
         </a>
       
@@ -149,7 +149,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Chapter 1: Introduction to Graph Data Modeling
+              Introduction to Graph Data Modeling
             
           </span>
         </div>
@@ -437,10 +437,6 @@
           
         
       
-        
-          
-        
-      
     
     
     
@@ -501,7 +497,7 @@
           
   
   <span class="md-ellipsis">
-    Chapter 1: Introduction to Graph Data Modeling
+    Introduction to Graph Data Modeling
   </span>
   
 
@@ -512,7 +508,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 1: Introduction to Graph Data Modeling
+    Introduction to Graph Data Modeling
   </span>
   
 
@@ -534,9 +530,36 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#models-of-the-world" class="md-nav__link">
+  <a href="#summary" class="md-nav__link">
     <span class="md-ellipsis">
-      Models of the World
+      Summary
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#concepts-covered" class="md-nav__link">
+    <span class="md-ellipsis">
+      Concepts Covered
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#learning-objectives" class="md-nav__link">
+    <span class="md-ellipsis">
+      Learning Objectives
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#why-should-you-care-about-graph-data-modeling" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why Should You Care About Graph Data Modeling?
     </span>
   </a>
   
@@ -549,40 +572,13 @@
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#why-is-graph-data-modeling-important" class="md-nav__link">
-    <span class="md-ellipsis">
-      Why is Graph Data Modeling Important?
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#data-information-and-knowledge" class="md-nav__link">
-    <span class="md-ellipsis">
-      Data, Information, and Knowledge
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Data, Information, and Knowledge">
+    <nav class="md-nav" aria-label="What is a Graph Data Model?">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#the-knowledge-triangle" class="md-nav__link">
+  <a href="#diagram-simple-social-graph-model" class="md-nav__link">
     <span class="md-ellipsis">
-      The Knowledge Triangle
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#from-sensor-data-to-concepts" class="md-nav__link">
-    <span class="md-ellipsis">
-      From Sensor Data To Concepts
+      Diagram: Simple Social Graph Model
     </span>
   </a>
   
@@ -594,52 +590,19 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#models-and-algorithms" class="md-nav__link">
+  <a href="#the-data-model-landscape-know-your-options" class="md-nav__link">
     <span class="md-ellipsis">
-      Models and Algorithms
+      The Data Model Landscape: Know Your Options
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Models and Algorithms">
+    <nav class="md-nav" aria-label="The Data Model Landscape: Know Your Options">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#case-study-page-rank" class="md-nav__link">
+  <a href="#relational-models" class="md-nav__link">
     <span class="md-ellipsis">
-      Case Study: Page Rank
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#other-related-models" class="md-nav__link">
-    <span class="md-ellipsis">
-      Other Related Models
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Other Related Models">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#relational" class="md-nav__link">
-    <span class="md-ellipsis">
-      Relational
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#analytical" class="md-nav__link">
-    <span class="md-ellipsis">
-      Analytical
+      Relational Models
     </span>
   </a>
   
@@ -648,7 +611,7 @@
           <li class="md-nav__item">
   <a href="#key-value-stores" class="md-nav__link">
     <span class="md-ellipsis">
-      Key Value Stores
+      Key-Value Stores
     </span>
   </a>
   
@@ -663,60 +626,216 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#analytical-models" class="md-nav__link">
+    <span class="md-ellipsis">
+      Analytical Models
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#the-iso-graph-query-language-gql" class="md-nav__link">
+  <a href="#the-knowledge-triangle-from-data-to-wisdom" class="md-nav__link">
     <span class="md-ellipsis">
-      The ISO Graph Query Language (GQL)
+      The Knowledge Triangle: From Data to Wisdom
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Knowledge Triangle: From Data to Wisdom">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-the-knowledge-triangle" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: The Knowledge Triangle
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-data-layer" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Data Layer
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-information-layer" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Information Layer
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-knowledge-layer" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Knowledge Layer
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Knowledge Layer">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-microsim-knowledge-triangle-explorer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: MicroSim - Knowledge Triangle Explorer
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#world-models-how-we-represent-reality" class="md-nav__link">
+    <span class="md-ellipsis">
+      World Models: How We Represent Reality
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#graph-models-and-llms" class="md-nav__link">
+  <a href="#the-graphrag-pattern-where-graphs-meet-ai" class="md-nav__link">
     <span class="md-ellipsis">
-      Graph Models and LLMs
+      The GraphRAG Pattern: Where Graphs Meet AI
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The GraphRAG Pattern: Where Graphs Meet AI">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-traditional-rag-vs-graphrag-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Traditional RAG vs GraphRAG Architecture
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vector-stores-and-semantic-indexes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Vector Stores and Semantic Indexes
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#real-time-systems-and-the-need-for-speed" class="md-nav__link">
+    <span class="md-ellipsis">
+      Real-Time Systems and the Need for Speed
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#the-future-of-graph-databases" class="md-nav__link">
+  <a href="#the-pagerank-algorithm-a-graph-success-story" class="md-nav__link">
     <span class="md-ellipsis">
-      The Future of Graph Databases
+      The PageRank Algorithm: A Graph Success Story
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The PageRank Algorithm: A Graph Success Story">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-microsim-pagerank-visualizer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: MicroSim - PageRank Visualizer
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#graph-and-llm-integration-the-future-is-hybrid" class="md-nav__link">
+    <span class="md-ellipsis">
+      Graph and LLM Integration: The Future is Hybrid
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#conventions-used-in-this-book" class="md-nav__link">
+  <a href="#the-iso-gql-standard-graphs-go-mainstream" class="md-nav__link">
     <span class="md-ellipsis">
-      Conventions Used In This Book
+      The ISO GQL Standard: Graphs Go Mainstream
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#callouts-and-annotations" class="md-nav__link">
+  <a href="#putting-it-all-together" class="md-nav__link">
     <span class="md-ellipsis">
-      Callouts and Annotations
+      Putting It All Together
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Putting It All Together">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-chapter-concept-map" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Chapter Concept Map
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#whats-next" class="md-nav__link">
+    <span class="md-ellipsis">
+      What's Next?
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#code-highlighting" class="md-nav__link">
+  <a href="#references" class="md-nav__link">
     <span class="md-ellipsis">
-      Code Highlighting
+      References
     </span>
   </a>
   
@@ -738,11 +857,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../02-concepts/" class="md-nav__link">
+      <a href="../02-graph-fundamentals/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 2: Graph Data Modeling Concepts
+    Graph Fundamentals
   </span>
   
 
@@ -763,7 +882,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 3: Modeling Customers
+    Modeling Customers
   </span>
   
 
@@ -784,7 +903,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 4: Modeling Products
+    Modeling Products
   </span>
   
 
@@ -805,7 +924,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 5: Modeling Space
+    Modeling Space
   </span>
   
 
@@ -826,7 +945,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 6: Modeling Time
+    Modeling Time
   </span>
   
 
@@ -843,11 +962,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../07-modeling-concepts/" class="md-nav__link">
+      <a href="../07-knowledge-graphs/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 7: Modeling Concepts
+    Knowledge Graphs and Concepts
   </span>
   
 
@@ -868,7 +987,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 8: Modeling Language
+    Modeling Language
   </span>
   
 
@@ -885,11 +1004,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../09-modeling-fraud/" class="md-nav__link">
+      <a href="../09-fraud-detection/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 9: Modeling Fraud and Investigations
+    Fraud Detection
   </span>
   
 
@@ -906,11 +1025,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../10-modeling-healthcare/" class="md-nav__link">
+      <a href="../10-healthcare-modeling/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 10: Modeling Healthcare
+    Healthcare Modeling
   </span>
   
 
@@ -931,7 +1050,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 11: Entity Resolution
+    Entity Resolution
   </span>
   
 
@@ -952,7 +1071,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 12: Digital Twins
+    Digital Twins
   </span>
   
 
@@ -969,11 +1088,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../13-modeling-scenes/" class="md-nav__link">
+      <a href="../13-scene-graphs/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 13: Modeling Scenes
+    Scene Graphs
   </span>
   
 
@@ -994,7 +1113,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 14: Modeling Business Rules
+    Modeling Rules
   </span>
   
 
@@ -1015,7 +1134,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 15: Modeling Code
+    Modeling Code
   </span>
   
 
@@ -1032,11 +1151,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../16-modeling-security-threats/" class="md-nav__link">
+      <a href="../16-security-threats/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 16: Modeling Security Threats
+    Security Threat Modeling
   </span>
   
 
@@ -1053,11 +1172,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../17-modeling-processes/" class="md-nav__link">
+      <a href="../17-process-events/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 17: Modeling Business Processes
+    Process and Event Modeling
   </span>
   
 
@@ -1074,11 +1193,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../18-modeling-learning/" class="md-nav__link">
+      <a href="../18-learning-systems/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 18: Modeling Learning
+    Learning Systems
   </span>
   
 
@@ -1095,11 +1214,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../19-modeling-causality/" class="md-nav__link">
+      <a href="../19-causality/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 19: Modeling Causality
+    Causality Modeling
   </span>
   
 
@@ -1116,11 +1235,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../20-modeling-linage/" class="md-nav__link">
+      <a href="../20-lineage-provenance/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 20: Modeling Linage
+    Lineage and Provenance
   </span>
   
 
@@ -1141,7 +1260,7 @@
         
   
   <span class="md-ellipsis">
-    Chapter 21: Modeling Metadata
+    Metadata Modeling
   </span>
   
 
@@ -1158,11 +1277,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../22-modeling-supply-chains/" class="md-nav__link">
+      <a href="../22-supply-chains/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 22: Modeling Supply Chains
+    Supply Chain Modeling
   </span>
   
 
@@ -1179,11 +1298,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../23-bitemporal-modeling/" class="md-nav__link">
+      <a href="../23-bitemporal/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 23: Bitemporal Modeling
+    Bitemporal Modeling
   </span>
   
 
@@ -1200,11 +1319,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../24-advanced-topics/" class="md-nav__link">
+      <a href="../24-model-evolution/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 24: Advanced Topics
+    Model Evolution
   </span>
   
 
@@ -1221,11 +1340,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../25-model-evolution/" class="md-nav__link">
+      <a href="../25-brain-architecture/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 25: Model Evolution
+    Brain Architecture
   </span>
   
 
@@ -1242,32 +1361,11 @@
   
   
     <li class="md-nav__item">
-      <a href="../26-brain/" class="md-nav__link">
+      <a href="../26-ai-futures/" class="md-nav__link">
         
   
   <span class="md-ellipsis">
-    Chapter 26: Modeling Intelligence: The Brain and Reference Frames
-  </span>
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../27-ai-futures/" class="md-nav__link">
-        
-  
-  <span class="md-ellipsis">
-    Chapter 27: AI and the Future of World Models
+    AI and Graph Futures
   </span>
   
 
@@ -1279,6 +1377,61 @@
             
           </ul>
         </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../learning-graph/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Learning Graph
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
       
     </li>
   
@@ -1349,6 +1502,10 @@
   
     
     
+      
+        
+          
+        
       
         
           
@@ -1545,9 +1702,36 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#models-of-the-world" class="md-nav__link">
+  <a href="#summary" class="md-nav__link">
     <span class="md-ellipsis">
-      Models of the World
+      Summary
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#concepts-covered" class="md-nav__link">
+    <span class="md-ellipsis">
+      Concepts Covered
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#learning-objectives" class="md-nav__link">
+    <span class="md-ellipsis">
+      Learning Objectives
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#why-should-you-care-about-graph-data-modeling" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why Should You Care About Graph Data Modeling?
     </span>
   </a>
   
@@ -1560,40 +1744,13 @@
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#why-is-graph-data-modeling-important" class="md-nav__link">
-    <span class="md-ellipsis">
-      Why is Graph Data Modeling Important?
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#data-information-and-knowledge" class="md-nav__link">
-    <span class="md-ellipsis">
-      Data, Information, and Knowledge
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Data, Information, and Knowledge">
+    <nav class="md-nav" aria-label="What is a Graph Data Model?">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#the-knowledge-triangle" class="md-nav__link">
+  <a href="#diagram-simple-social-graph-model" class="md-nav__link">
     <span class="md-ellipsis">
-      The Knowledge Triangle
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#from-sensor-data-to-concepts" class="md-nav__link">
-    <span class="md-ellipsis">
-      From Sensor Data To Concepts
+      Diagram: Simple Social Graph Model
     </span>
   </a>
   
@@ -1605,52 +1762,19 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#models-and-algorithms" class="md-nav__link">
+  <a href="#the-data-model-landscape-know-your-options" class="md-nav__link">
     <span class="md-ellipsis">
-      Models and Algorithms
+      The Data Model Landscape: Know Your Options
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Models and Algorithms">
+    <nav class="md-nav" aria-label="The Data Model Landscape: Know Your Options">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#case-study-page-rank" class="md-nav__link">
+  <a href="#relational-models" class="md-nav__link">
     <span class="md-ellipsis">
-      Case Study: Page Rank
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#other-related-models" class="md-nav__link">
-    <span class="md-ellipsis">
-      Other Related Models
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Other Related Models">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#relational" class="md-nav__link">
-    <span class="md-ellipsis">
-      Relational
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#analytical" class="md-nav__link">
-    <span class="md-ellipsis">
-      Analytical
+      Relational Models
     </span>
   </a>
   
@@ -1659,7 +1783,7 @@
           <li class="md-nav__item">
   <a href="#key-value-stores" class="md-nav__link">
     <span class="md-ellipsis">
-      Key Value Stores
+      Key-Value Stores
     </span>
   </a>
   
@@ -1674,60 +1798,216 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#analytical-models" class="md-nav__link">
+    <span class="md-ellipsis">
+      Analytical Models
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#the-iso-graph-query-language-gql" class="md-nav__link">
+  <a href="#the-knowledge-triangle-from-data-to-wisdom" class="md-nav__link">
     <span class="md-ellipsis">
-      The ISO Graph Query Language (GQL)
+      The Knowledge Triangle: From Data to Wisdom
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Knowledge Triangle: From Data to Wisdom">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-the-knowledge-triangle" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: The Knowledge Triangle
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-data-layer" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Data Layer
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-information-layer" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Information Layer
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-knowledge-layer" class="md-nav__link">
+    <span class="md-ellipsis">
+      The Knowledge Layer
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Knowledge Layer">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-microsim-knowledge-triangle-explorer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: MicroSim - Knowledge Triangle Explorer
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#world-models-how-we-represent-reality" class="md-nav__link">
+    <span class="md-ellipsis">
+      World Models: How We Represent Reality
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#graph-models-and-llms" class="md-nav__link">
+  <a href="#the-graphrag-pattern-where-graphs-meet-ai" class="md-nav__link">
     <span class="md-ellipsis">
-      Graph Models and LLMs
+      The GraphRAG Pattern: Where Graphs Meet AI
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The GraphRAG Pattern: Where Graphs Meet AI">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-traditional-rag-vs-graphrag-architecture" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Traditional RAG vs GraphRAG Architecture
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vector-stores-and-semantic-indexes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Vector Stores and Semantic Indexes
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#real-time-systems-and-the-need-for-speed" class="md-nav__link">
+    <span class="md-ellipsis">
+      Real-Time Systems and the Need for Speed
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#the-future-of-graph-databases" class="md-nav__link">
+  <a href="#the-pagerank-algorithm-a-graph-success-story" class="md-nav__link">
     <span class="md-ellipsis">
-      The Future of Graph Databases
+      The PageRank Algorithm: A Graph Success Story
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The PageRank Algorithm: A Graph Success Story">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-microsim-pagerank-visualizer" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: MicroSim - PageRank Visualizer
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#graph-and-llm-integration-the-future-is-hybrid" class="md-nav__link">
+    <span class="md-ellipsis">
+      Graph and LLM Integration: The Future is Hybrid
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#conventions-used-in-this-book" class="md-nav__link">
+  <a href="#the-iso-gql-standard-graphs-go-mainstream" class="md-nav__link">
     <span class="md-ellipsis">
-      Conventions Used In This Book
+      The ISO GQL Standard: Graphs Go Mainstream
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#callouts-and-annotations" class="md-nav__link">
+  <a href="#putting-it-all-together" class="md-nav__link">
     <span class="md-ellipsis">
-      Callouts and Annotations
+      Putting It All Together
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Putting It All Together">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#diagram-chapter-concept-map" class="md-nav__link">
+    <span class="md-ellipsis">
+      Diagram: Chapter Concept Map
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#whats-next" class="md-nav__link">
+    <span class="md-ellipsis">
+      What's Next?
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#code-highlighting" class="md-nav__link">
+  <a href="#references" class="md-nav__link">
     <span class="md-ellipsis">
-      Code Highlighting
+      References
     </span>
   </a>
   
@@ -1756,40 +2036,636 @@
   
 
 
-<h1 id="chapter-1-introduction-to-graph-data-modeling">Chapter 1: Introduction to Graph Data Modeling</h1>
-<h2 id="models-of-the-world">Models of the World</h2>
+<h1 id="introduction-to-graph-data-modeling">Introduction to Graph Data Modeling</h1>
+<h2 id="summary">Summary</h2>
+<p>This chapter introduces the fundamental concepts of graph data modeling and explains why it has become critical in the age of AI. We explore the emerging GraphRAG pattern, world models, and how graph databases serve as an organization's central nervous system for real-time responses to natural language queries. We explain that in the past, building high-quality graph data models was a slow and painful process requiring the close partnership of subject-matter experts and experienced graph data modelers. We show that generative AI and the GraphRAG pattern has accelerated this process, so novice users can now go from a collection of documents on the Intranet to a first draft of a knowledge graph that captures the essential knowledge about your organization.</p>
+<p>However, these initial draft knowledge graphs still must be curated by experts. Without the knowledge you gain from this course, the enterprise knowledge graph can't continually evolve to meet new goals.</p>
+<h2 id="concepts-covered">Concepts Covered</h2>
+<ol>
+<li>Graph Data Model</li>
+<li>World Models</li>
+<li>GraphRAG Pattern</li>
+<li>Vector Stores</li>
+<li>Semantic Indexes</li>
+<li>Real-Time Systems</li>
+<li>Knowledge Triangle</li>
+<li>Data Layer</li>
+<li>Information Layer</li>
+<li>Knowledge Layer</li>
+<li>Sensor Data</li>
+<li>Page Rank Algorithm</li>
+<li>Relational Models</li>
+<li>Analytical Models</li>
+<li>Key-Value Stores</li>
+<li>Document Models</li>
+<li>ISO GQL Standard</li>
+<li>Graph and LLM Integration</li>
+</ol>
+<h2 id="learning-objectives">Learning Objectives</h2>
+<p>By the end of this chapter, students will be able to:</p>
+<ul>
+<li>Define what a graph data model is and its core components</li>
+<li>Explain the GraphRAG pattern and its importance for AI applications</li>
+<li>Describe the Knowledge Triangle and its three layers</li>
+<li>Compare graph databases to other data models (relational, key-value, document)</li>
+<li>Understand how graphs integrate with large language models</li>
+</ul>
+<h2 id="why-should-you-care-about-graph-data-modeling">Why Should You Care About Graph Data Modeling?</h2>
+<p>Here's the deal: if you're reading this book, you're about to gain a superpower. Not the flying kind (sorry), but something arguably more useful in today's tech landscape—the ability to model the messy, interconnected reality of our world in a way that computers can actually understand and reason about.</p>
+<p>Think about your social media feed for a moment. Why does Instagram seem to <em>know</em> that you'd love that cat video, or that LinkedIn article about graph databases (meta, right?)? The answer isn't magic—it's relationships. Everything in our digital world is connected, and the organizations that understand these connections win. Period.</p>
+<p><strong>Graph data modeling</strong> is the art and science of representing these connections in a structured way. And here's the exciting part: with the rise of AI, particularly large language models (LLMs), the demand for graph data models has absolutely exploded. We're living in what some call the "Golden Age of Graphs," and you've got a front-row seat.</p>
 <h2 id="what-is-a-graph-data-model">What is a Graph Data Model?</h2>
-<h2 id="why-is-graph-data-modeling-important">Why is Graph Data Modeling Important?</h2>
-<h2 id="data-information-and-knowledge">Data, Information, and Knowledge</h2>
-<h3 id="the-knowledge-triangle">The Knowledge Triangle</h3>
-<h3 id="from-sensor-data-to-concepts">From Sensor Data To Concepts</h3>
-<h2 id="models-and-algorithms">Models and Algorithms</h2>
-<h3 id="case-study-page-rank">Case Study: Page Rank</h3>
-<p>A story about Google and the Page Rank algorithm developed at Stanford by Larry Page.</p>
-<h2 id="other-related-models">Other Related Models</h2>
-<h3 id="relational">Relational</h3>
-<h3 id="analytical">Analytical</h3>
-<h3 id="key-value-stores">Key Value Stores</h3>
+<p>Let's start with the basics. A <strong>graph data model</strong> represents information as a network of entities (called <strong>nodes</strong>) connected by <strong>relationships</strong> (called <strong>edges</strong>). Both nodes and edges can have <strong>properties</strong>—attributes that describe them.</p>
+<p>Here's a simple example to make this concrete:</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Example</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Node</td>
+<td><code>Person: "Alice"</code></td>
+<td>An entity representing a person</td>
+</tr>
+<tr>
+<td>Node</td>
+<td><code>Company: "TechCorp"</code></td>
+<td>An entity representing a company</td>
+</tr>
+<tr>
+<td>Edge</td>
+<td><code>WORKS_FOR</code></td>
+<td>A relationship connecting Alice to TechCorp</td>
+</tr>
+<tr>
+<td>Property</td>
+<td><code>since: 2020</code></td>
+<td>An attribute on the WORKS_FOR relationship</td>
+</tr>
+</tbody>
+</table>
+<p>Unlike traditional databases that store data in rigid tables, graph databases store data the way you naturally think about it—as things and connections between things.</p>
+<h4 id="diagram-simple-social-graph-model">Diagram: Simple Social Graph Model</h4>
+<details markdown="1">
+    <summary>Simple Social Graph Model</summary>
+    Type: graph-model
+
+    Bloom Taxonomy Level: Remember (L1)
+
+    Learning Objective: Help students visualize the basic components of a graph data model (nodes, edges, and properties) using a familiar social network context.
+
+    Node types:
+    1. Person (blue circles)
+       - Properties: name, age, location
+       - Examples: "Alice", "Bob", "Carol"
+
+    2. Company (orange rectangles)
+       - Properties: name, industry, founded_year
+       - Examples: "TechCorp", "DataInc"
+
+    3. Skill (green diamonds)
+       - Properties: name, category
+       - Examples: "Python", "Graph Modeling", "Machine Learning"
+
+    Edge types:
+    1. WORKS_FOR (solid blue arrows)
+       - Properties: since, role
+       - Direction: Person → Company
+
+    2. KNOWS (dashed gray lines, bidirectional)
+       - Properties: met_year, relationship_type
+       - Direction: Person ↔ Person
+
+    3. HAS_SKILL (dotted green arrows)
+       - Properties: proficiency_level (1-5)
+       - Direction: Person → Skill
+
+    Sample graph:
+    - Alice WORKS_FOR TechCorp (since: 2020, role: "Data Engineer")
+    - Alice KNOWS Bob (met_year: 2019, relationship_type: "colleague")
+    - Alice HAS_SKILL Python (proficiency_level: 4)
+    - Alice HAS_SKILL Graph Modeling (proficiency_level: 5)
+    - Bob WORKS_FOR DataInc (since: 2018, role: "Developer")
+    - Bob HAS_SKILL Python (proficiency_level: 3)
+
+    Layout: Force-directed with Person nodes in center
+    Canvas size: 700x500px
+
+    Interactive features:
+    - Hover over nodes to see all properties
+    - Hover over edges to see relationship properties
+    - Click and drag to rearrange nodes
+    - Zoom with mouse wheel
+
+    Implementation: vis-network JavaScript library
+</details>
+
+<h2 id="the-data-model-landscape-know-your-options">The Data Model Landscape: Know Your Options</h2>
+<p>Before diving deeper into graphs, let's put them in context. You've probably encountered other data models in your database courses. Here's how they compare:</p>
+<h3 id="relational-models">Relational Models</h3>
+<p>The trusty <strong>relational model</strong> has been the backbone of enterprise computing since the 1970s. Data lives in tables with rows and columns, and relationships are expressed through foreign keys. It's great for structured data with predictable access patterns.</p>
+<p>But here's the catch: when you need to traverse relationships—like finding friends of friends of friends—relational databases start to sweat. Each "hop" requires a JOIN operation, and performance degrades exponentially with depth.</p>
+<h3 id="key-value-stores">Key-Value Stores</h3>
+<p><strong>Key-value stores</strong> are the speed demons of the database world. Give them a key, get back a value—blazingly fast. Think Redis or Amazon DynamoDB. They're perfect for caching and simple lookups but struggle with complex queries across multiple entities.</p>
 <h3 id="document-models">Document Models</h3>
-<h2 id="the-iso-graph-query-language-gql">The ISO Graph Query Language (GQL)</h2>
-<h2 id="graph-models-and-llms">Graph Models and LLMs</h2>
-<h2 id="the-future-of-graph-databases">The Future of Graph Databases</h2>
-<h2 id="conventions-used-in-this-book">Conventions Used In This Book</h2>
-<p>We use title case for names of nodes and all uppercase with underscores for the names of edges.  We use lower case for attributes.</p>
-<p>This convention allows us to quickly see the data type when reading queries.</p>
-<h2 id="callouts-and-annotations">Callouts and Annotations</h2>
-<p>In order to enhance the readability of this book we use the following callouts and annotations:</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>Sample note text.</p>
+<p><strong>Document models</strong> like MongoDB store data as JSON-like documents. They're flexible and developer-friendly, great for content management and applications with varied data structures. However, they're not optimized for traversing relationships between documents.</p>
+<h3 id="analytical-models">Analytical Models</h3>
+<p><strong>Analytical models</strong> (think data warehouses and OLAP cubes) are built for aggregating massive amounts of data for business intelligence. They excel at answering "how many" and "what's the total" but aren't designed for real-time relationship queries.</p>
+<table>
+<thead>
+<tr>
+<th>Model Type</th>
+<th>Best For</th>
+<th>Relationship Handling</th>
+<th>Example Use Case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Relational</td>
+<td>Structured transactions</td>
+<td>JOINs (slow for deep traversal)</td>
+<td>Banking systems</td>
+</tr>
+<tr>
+<td>Key-Value</td>
+<td>Simple lookups</td>
+<td>None</td>
+<td>Session caching</td>
+</tr>
+<tr>
+<td>Document</td>
+<td>Flexible content</td>
+<td>Embedded or referenced</td>
+<td>Content management</td>
+</tr>
+<tr>
+<td>Analytical</td>
+<td>Aggregations</td>
+<td>Pre-computed</td>
+<td>Business intelligence</td>
+</tr>
+<tr>
+<td><strong>Graph</strong></td>
+<td>Relationships</td>
+<td>Native (fast!)</td>
+<td>Social networks, fraud detection</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">When to Choose Graphs</p>
+<p>If your queries frequently use phrases like "connected to," "related through," "path between," or "degree of separation," you're probably looking at a graph problem.</p>
 </div>
-<div class="admonition warning">
-<p class="admonition-title">Warning</p>
+<h2 id="the-knowledge-triangle-from-data-to-wisdom">The Knowledge Triangle: From Data to Wisdom</h2>
+<p>Now let's talk about one of the most important frameworks in this course: the <strong>Knowledge Triangle</strong>. This concept helps us understand how raw data transforms into actionable knowledge.</p>
+<h4 id="diagram-the-knowledge-triangle">Diagram: The Knowledge Triangle</h4>
+<details markdown="1">
+    <summary>The Knowledge Triangle</summary>
+    Type: diagram
+
+    Bloom Taxonomy Level: Understand (L2)
+
+    Learning Objective: Help students understand the progression from raw data to knowledge and how each layer builds upon the previous one.
+
+    Visual style: Triangle/pyramid diagram with three horizontal layers
+
+    Layers (bottom to top):
+
+    1. Data Layer (bottom, largest - blue)
+       - Label: "DATA LAYER"
+       - Description: "Raw facts and figures"
+       - Examples on side: "Sensor readings, log files, transactions"
+       - Icon: Binary digits (0s and 1s)
+       - Width: 100% of triangle base
+
+    2. Information Layer (middle - green)
+       - Label: "INFORMATION LAYER"
+       - Description: "Data in context with meaning"
+       - Examples on side: "Customer profiles, product catalogs, event timelines"
+       - Icon: Structured table/list
+       - Width: 66% of base
+
+    3. Knowledge Layer (top, smallest - gold)
+       - Label: "KNOWLEDGE LAYER"
+       - Description: "Information connected with relationships and rules"
+       - Examples on side: "Knowledge graphs, ontologies, semantic networks"
+       - Icon: Network/graph structure
+       - Width: 33% of base
+
+    Arrows:
+    - Upward arrows on both sides showing progression
+    - Left arrow labels: "Processing," "Context," "Relationships"
+    - Right arrow labels: "Structure," "Meaning," "Wisdom"
+
+    Color scheme: Blue (bottom) → Green (middle) → Gold (top)
+
+    Annotations:
+    - At bottom: "Volume: High, Value: Low"
+    - At top: "Volume: Low, Value: High"
+
+    Implementation: SVG or p5.js static diagram
+    Canvas size: 700x500px
+</details>
+
+<h3 id="the-data-layer">The Data Layer</h3>
+<p>At the foundation, we have the <strong>Data Layer</strong>. This is where raw, unprocessed information lives—sensor readings streaming from IoT devices, log files from servers, transaction records from databases. It's like having a pile of LEGO bricks dumped on the floor: lots of potential, but not very useful yet.</p>
+<p><strong>Sensor Data</strong> is a great example of data layer content. A temperature sensor might report "72.3" every second. That number alone doesn't tell you much. Is that Fahrenheit or Celsius? Is it good or bad? Where is the sensor located?</p>
+<h3 id="the-information-layer">The Information Layer</h3>
+<p>The <strong>Information Layer</strong> adds context and structure to raw data. We organize, label, and categorize data so it starts to mean something. That sensor reading becomes "Room 101 temperature: 72.3°F at 2:30 PM" and gets stored in a time-series database with appropriate metadata.</p>
+<p>At this layer, we create customer profiles, product catalogs, and event timelines. The data has meaning, but the connections between entities are still implicit or stored separately.</p>
+<h3 id="the-knowledge-layer">The Knowledge Layer</h3>
+<p>The <strong>Knowledge Layer</strong> is where the magic happens. Here, we explicitly model relationships, create ontologies, and build knowledge graphs that capture how entities relate to each other. That temperature reading is now connected to the room it monitors, the building that contains the room, the HVAC system that controls it, and the maintenance schedule that depends on it.</p>
+<p>This is where graph data models shine. They're purpose-built for representing the knowledge layer, making relationships first-class citizens rather than afterthoughts.</p>
+<h4 id="diagram-microsim-knowledge-triangle-explorer">Diagram: MicroSim - Knowledge Triangle Explorer</h4>
+<details markdown="1">
+    <summary>Knowledge Triangle Interactive Explorer</summary>
+    Type: microsim
+
+    Bloom Taxonomy Level: Apply (L3)
+
+    Learning Objective: Allow students to interactively explore how data transforms through each layer of the Knowledge Triangle, reinforcing the concept that each layer adds value through context and connections.
+
+    Canvas layout (800x600px):
+    - Main area (600x600): Three-panel visualization showing the same information at different layers
+    - Control area (200x600): Right sidebar with controls
+
+    Visual elements:
+    - Three horizontal panels representing each layer
+    - Top panel (Knowledge): Graph visualization with nodes and edges
+    - Middle panel (Information): Structured table/card view
+    - Bottom panel (Data): Raw text/numbers stream
+
+    Sample data scenarios (dropdown selection):
+    1. "Temperature Sensor" - Shows sensor data → structured reading → connected to room/building graph
+    2. "Customer Purchase" - Shows transaction log → purchase record → customer-product relationship graph
+    3. "Social Interaction" - Shows API event → user activity → social network graph
+
+    Interactive controls:
+    - Dropdown: Select scenario
+    - Button: "Add New Data Point" - Animates new data flowing up through layers
+    - Slider: "Animation Speed" (1-5 seconds per transition)
+    - Toggle: "Show Transformations" - Displays arrows and labels between layers
+    - Button: "Reset"
+
+    Behavior:
+    - When "Add New Data Point" clicked:
+      1. New raw data appears at bottom panel (highlighted)
+      2. After delay, transforms into structured info in middle panel
+      3. After delay, connects into graph in top panel
+      4. Connections to existing nodes highlighted briefly
+
+    Default parameters:
+    - Scenario: Temperature Sensor
+    - Animation speed: 2 seconds
+    - Show transformations: On
+
+    Implementation notes:
+    - Use p5.js for rendering
+    - Simple graph visualization in top panel
+    - Animate transitions with easing
+    - Show transformation rules as text during animation
+</details>
+
+<h2 id="world-models-how-we-represent-reality">World Models: How We Represent Reality</h2>
+<p>A <strong>World Model</strong> is a representation of reality that captures the entities, relationships, and rules governing a domain. Think of it as a simplified but useful map of some aspect of the world.</p>
+<p>Your brain maintains world models constantly. You have a model of your home that lets you navigate in the dark. You have a model of social relationships that helps you predict how people will react. Organizations need similar models, stored in computers, to make intelligent decisions.</p>
+<p>Graph databases excel at building world models because:</p>
+<ul>
+<li><strong>Entities map naturally to nodes</strong>: People, places, products, events</li>
+<li><strong>Relationships become edges</strong>: Who knows whom, what depends on what</li>
+<li><strong>Properties capture attributes</strong>: Names, dates, quantities, statuses</li>
+<li><strong>Traversal reveals insights</strong>: Paths, patterns, and predictions</li>
+</ul>
+<div class="admonition quote">
+<p class="admonition-title">The Map is Not the Territory</p>
+<p>As Alfred Korzybski famously noted, models are always simplifications of reality. The art of graph data modeling is choosing <em>which</em> simplifications capture the essential relationships while ignoring irrelevant details.</p>
 </div>
-<div class="admonition prompt">
-<p class="admonition-title">Prompt</p>
+<h2 id="the-graphrag-pattern-where-graphs-meet-ai">The GraphRAG Pattern: Where Graphs Meet AI</h2>
+<p>Here's where things get really exciting. The <strong>GraphRAG pattern</strong> (Graph Retrieval-Augmented Generation) is transforming how organizations deploy AI systems.</p>
+<p>Traditional RAG (Retrieval-Augmented Generation) works like this:</p>
+<ol>
+<li>User asks a question</li>
+<li>System searches a <strong>vector store</strong> for relevant documents</li>
+<li>Retrieved documents are fed to an LLM as context</li>
+<li>LLM generates an answer based on the retrieved context</li>
+</ol>
+<p>This works reasonably well for simple questions. But what about complex queries that require understanding relationships? "Who are the key stakeholders affected if Server-X goes down?" A simple text search won't cut it.</p>
+<p>GraphRAG enhances this pattern by:</p>
+<ol>
+<li>Building a <strong>knowledge graph</strong> from organizational documents</li>
+<li>Using <strong>semantic indexes</strong> to find relevant starting points</li>
+<li><strong>Traversing the graph</strong> to gather connected context</li>
+<li>Feeding this rich, relationship-aware context to the LLM</li>
+</ol>
+<p>The result? AI systems that can reason about connections, dependencies, and impacts—not just find similar text.</p>
+<h4 id="diagram-traditional-rag-vs-graphrag-architecture">Diagram: Traditional RAG vs GraphRAG Architecture</h4>
+<details markdown="1">
+    <summary>Traditional RAG vs GraphRAG Architecture Comparison</summary>
+    Type: diagram
+
+    Bloom Taxonomy Level: Analyze (L4)
+
+    Learning Objective: Help students compare traditional RAG with GraphRAG architecture, understanding how graph traversal enriches the context provided to LLMs.
+
+    Visual style: Side-by-side architecture comparison
+
+    Left side - Traditional RAG:
+    1. User (icon) - "What are the risks if Server-X fails?"
+    2. Arrow down to: Search/Embedding component
+    3. Arrow to: Vector Store (cylinder with document icons)
+    4. Arrow back: "Retrieved documents (text chunks)"
+    5. Arrow to: LLM (brain icon)
+    6. Arrow out: "Answer based on text similarity"
+
+    Label underneath: "Finds similar text, misses relationships"
+
+    Right side - GraphRAG:
+    1. User (icon) - Same question
+    2. Arrow down to: Graph Query Engine
+    3. Arrow to: Knowledge Graph (network visualization)
+    4. Traversal animation showing: Server-X → Applications → Services → Teams
+    5. Arrow back: "Retrieved subgraph with relationships"
+    6. Arrow to: LLM (brain icon)
+    7. Arrow out: "Answer with full dependency context"
+
+    Label underneath: "Traverses relationships, understands impact"
+
+    Color scheme:
+    - Traditional RAG: Grayscale/muted colors
+    - GraphRAG: Vibrant colors highlighting the graph
+
+    Annotations:
+    - Arrow pointing to Vector Store: "Good for: 'Find similar documents'"
+    - Arrow pointing to Knowledge Graph: "Good for: 'What depends on X?'"
+
+    Bottom comparison table:
+    | Aspect | Traditional RAG | GraphRAG |
+    |--------|-----------------|----------|
+    | Query type | Semantic similarity | Relationship traversal |
+    | Context | Text chunks | Connected entities |
+    | Reasoning | Pattern matching | Causal understanding |
+
+    Implementation: Static diagram with annotations
+    Canvas size: 900x600px
+</details>
+
+<h3 id="vector-stores-and-semantic-indexes">Vector Stores and Semantic Indexes</h3>
+<p>Let's clarify some terminology that often gets confused.</p>
+<p><strong>Vector Stores</strong> (like Pinecone, Weaviate, or Milvus) store high-dimensional vectors that represent the semantic meaning of text. When you embed a document or query, you convert it into a numerical vector that captures its meaning. Similar concepts end up close together in vector space.</p>
+<p><strong>Semantic Indexes</strong> are data structures that enable efficient semantic search. They might use vector similarity, keyword matching, or hybrid approaches. The key feature is that they understand meaning, not just exact text matches.</p>
+<p>In a GraphRAG system, vector stores and semantic indexes help you <em>find</em> relevant entry points in the graph. Then graph traversal takes over to <em>explore</em> the connected context.</p>
+<h2 id="real-time-systems-and-the-need-for-speed">Real-Time Systems and the Need for Speed</h2>
+<p>Modern organizations don't just need answers—they need them <em>now</em>. <strong>Real-Time Systems</strong> must respond to queries in milliseconds, not seconds or minutes.</p>
+<p>This is where graph databases have a killer advantage. Remember how relational databases struggle with multi-hop queries? Each JOIN can take longer as the database grows. Graph databases use <strong>index-free adjacency</strong>, meaning each node directly points to its neighbors. Traversing from one node to connected nodes is a constant-time operation, regardless of how big the graph gets.</p>
+<table>
+<thead>
+<tr>
+<th>Hops</th>
+<th>Relational DB (typical)</th>
+<th>Graph DB (typical)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>10ms</td>
+<td>5ms</td>
+</tr>
+<tr>
+<td>2</td>
+<td>150ms</td>
+<td>8ms</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2,500ms</td>
+<td>12ms</td>
+</tr>
+<tr>
+<td>4</td>
+<td>45,000ms</td>
+<td>15ms</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Timeout</td>
+<td>18ms</td>
+</tr>
+</tbody>
+</table>
+<p>This isn't just a nice performance improvement—it's a fundamental capability difference. Real-time fraud detection, recommendation engines, and impact analysis all depend on this speed.</p>
+<h2 id="the-pagerank-algorithm-a-graph-success-story">The PageRank Algorithm: A Graph Success Story</h2>
+<p>No introduction to graph data modeling would be complete without mentioning <strong>PageRank</strong>, the algorithm that powered Google's rise to dominance.</p>
+<p>The insight was brilliant in its simplicity: a web page is important if other important pages link to it. This circular definition creates a system that can be solved iteratively, assigning importance scores to every page based purely on the link structure.</p>
+<p>PageRank demonstrated that the <em>structure</em> of connections often matters more than the <em>content</em> of nodes. A page with few links from authoritative sources beats a page with many links from spam sites.</p>
+<p>This principle applies far beyond web search:</p>
+<ul>
+<li><strong>Social networks</strong>: Influential users are connected to other influential users</li>
+<li><strong>Financial systems</strong>: Important institutions have relationships with other important institutions</li>
+<li><strong>Knowledge graphs</strong>: Central concepts connect to many other concepts</li>
+</ul>
+<h4 id="diagram-microsim-pagerank-visualizer">Diagram: MicroSim - PageRank Visualizer</h4>
+<details markdown="1">
+    <summary>PageRank Algorithm Visualizer</summary>
+    Type: microsim
+
+    Bloom Taxonomy Level: Understand (L2)
+
+    Learning Objective: Demonstrate how the PageRank algorithm propagates importance through a network, showing that a node's rank depends on the ranks of nodes linking to it.
+
+    Canvas layout (800x600px):
+    - Graph area (600x600): Force-directed graph with animated PageRank
+    - Control panel (200x600): Right sidebar
+
+    Visual elements:
+    - 8-12 nodes arranged in a connected network
+    - Node size proportional to current PageRank score
+    - Node color intensity also reflects PageRank (darker = higher)
+    - Directed edges showing link structure
+    - Numerical PageRank scores displayed inside or above nodes
+
+    Initial graph structure:
+    - Node A: Hub connecting to B, C, D
+    - Node B: Connects to E, F
+    - Node C: Connects to F, G
+    - Node D: Connects to G, H
+    - Node E, F, G: Various interconnections
+    - Node H: "Dead end" with no outgoing links
+
+    Interactive controls:
+    - Button: "Run One Iteration" - Performs single PageRank iteration
+    - Button: "Run to Convergence" - Animates until scores stabilize
+    - Button: "Reset" - Restore initial equal ranks
+    - Slider: "Damping Factor" (0.5 to 0.99, default 0.85)
+    - Display: "Iteration count" and "Max change this iteration"
+    - Toggle: "Show rank flow" - Animate rank flowing along edges
+
+    Behavior:
+    - Initially all nodes have equal PageRank (1/N)
+    - Each iteration redistributes rank based on incoming links
+    - Node sizes animate smoothly as ranks change
+    - "Show rank flow" mode: animated particles flowing along edges proportional to rank transferred
+    - Convergence detected when max change < 0.001
+
+    Default parameters:
+    - Damping factor: 0.85
+    - Initial ranks: Equal (1/N)
+    - Animation speed: 500ms per iteration
+
+    Implementation notes:
+    - Use p5.js for rendering
+    - Store graph as adjacency list
+    - Implement iterative PageRank formula: PR(p) = (1-d)/N + d * Σ(PR(i)/L(i))
+    - Smooth animation of node sizes using lerp()
+</details>
+
+<h2 id="graph-and-llm-integration-the-future-is-hybrid">Graph and LLM Integration: The Future is Hybrid</h2>
+<p>We're witnessing a fascinating convergence: <strong>Graph and LLM Integration</strong> is creating systems smarter than either technology alone.</p>
+<p>Large Language Models are incredibly powerful pattern matchers and text generators. They've learned statistical relationships from vast amounts of text. But they have limitations:</p>
+<ul>
+<li>They can hallucinate (confidently state false information)</li>
+<li>Their knowledge is frozen at training time</li>
+<li>They struggle with precise, structured reasoning</li>
+</ul>
+<p>Knowledge graphs complement LLMs perfectly:</p>
+<ul>
+<li>They provide <strong>grounded facts</strong> that reduce hallucination</li>
+<li>They can be <strong>updated continuously</strong> with new information</li>
+<li>They enable <strong>precise traversal</strong> for structured queries</li>
+</ul>
+<p>The most advanced AI systems today use both: LLMs for natural language understanding and generation, graphs for structured knowledge and reasoning.</p>
+<div class="admonition info">
+<p class="admonition-title">The Best of Both Worlds</p>
+<p>Think of it this way: LLMs are great at understanding <em>what you mean</em>. Graphs are great at knowing <em>what's true and connected</em>. Together, they create AI systems that understand your questions AND have accurate, current knowledge to answer them.</p>
 </div>
-<h2 id="code-highlighting">Code Highlighting</h2>
+<h2 id="the-iso-gql-standard-graphs-go-mainstream">The ISO GQL Standard: Graphs Go Mainstream</h2>
+<p>In 2024, something historic happened: the International Organization for Standardization (ISO) published <strong>GQL (Graph Query Language)</strong> as an international standard. This is the first new ISO database query language since SQL in 1987—a 37-year gap!</p>
+<p>Why does this matter? Standards drive adoption. When enterprises can invest in graph technology knowing there's an international standard behind it, adoption accelerates. It also means graph skills become portable across different database products.</p>
+<p>GQL provides standardized syntax for:</p>
+<ul>
+<li>Creating and modifying graph schemas</li>
+<li>Pattern matching for graph queries</li>
+<li>Path-finding and traversal operations</li>
+<li>Graph construction and transformation</li>
+</ul>
+<p>While we won't dive into GQL syntax in this course (we're focused on <em>modeling</em>, not querying), it's worth knowing that the industry has matured to the point of standardization.</p>
+<h2 id="putting-it-all-together">Putting It All Together</h2>
+<p>Let's recap the key concepts we've covered:</p>
+<ol>
+<li>
+<p><strong>Graph Data Models</strong> represent information as nodes (entities) connected by edges (relationships), with properties on both.</p>
+</li>
+<li>
+<p><strong>World Models</strong> use graphs to capture simplified but useful representations of reality.</p>
+</li>
+<li>
+<p><strong>The Knowledge Triangle</strong> shows how raw data becomes valuable knowledge through context and connections.</p>
+</li>
+<li>
+<p><strong>GraphRAG</strong> combines knowledge graphs with LLMs for powerful AI applications.</p>
+</li>
+<li>
+<p><strong>Vector Stores</strong> and <strong>Semantic Indexes</strong> help find relevant entry points for graph exploration.</p>
+</li>
+<li>
+<p><strong>Real-Time Systems</strong> depend on graph databases' constant-time traversal performance.</p>
+</li>
+<li>
+<p><strong>PageRank</strong> demonstrated that graph structure reveals importance and influence.</p>
+</li>
+<li>
+<p><strong>ISO GQL</strong> marks the maturation of graph databases as an industry standard.</p>
+</li>
+</ol>
+<h4 id="diagram-chapter-concept-map">Diagram: Chapter Concept Map</h4>
+<details markdown="1">
+    <summary>Chapter 1 Concept Map</summary>
+    Type: infographic
+
+    Bloom Taxonomy Level: Analyze (L4)
+
+    Learning Objective: Provide a visual summary of how all Chapter 1 concepts relate to each other, reinforcing the interconnected nature of graph data modeling topics.
+
+    Layout: Radial concept map with "Graph Data Model" at center
+
+    Central node:
+    - "Graph Data Model" (large, gold circle)
+
+    First ring (direct connections from center):
+    - "Nodes & Edges" (blue) - basic components
+    - "World Models" (green) - representation concept
+    - "Knowledge Triangle" (purple) - framework
+    - "Database Comparison" (orange) - context
+
+    Second ring (connected to first ring):
+    From "Knowledge Triangle":
+    - "Data Layer" → "Sensor Data"
+    - "Information Layer"
+    - "Knowledge Layer"
+
+    From "Database Comparison":
+    - "Relational Models"
+    - "Key-Value Stores"
+    - "Document Models"
+    - "Analytical Models"
+
+    From "World Models":
+    - "GraphRAG Pattern" → "Vector Stores" → "Semantic Indexes"
+    - "Real-Time Systems"
+    - "LLM Integration"
+
+    Standalone connected nodes:
+    - "PageRank Algorithm" (connected to "Graph Data Model")
+    - "ISO GQL Standard" (connected to "Graph Data Model")
+
+    Visual styling:
+    - Node colors by category (as listed above)
+    - Edge thickness indicates strength of relationship
+    - Animated pulse on hover showing connected concepts
+
+    Interactive features:
+    - Hover: Highlight concept and all connections
+    - Click: Show brief definition tooltip
+    - Zoom: Mouse wheel
+    - Pan: Click and drag
+
+    Implementation: vis-network or D3.js
+    Canvas size: 800x600px
+</details>
+
+<h2 id="whats-next">What's Next?</h2>
+<p>In the next chapter, we'll dive deeper into the fundamental building blocks of graph data models: nodes, edges, properties, and paths. We'll explore data types, constraints, and quality measures that ensure your graphs are robust and reliable.</p>
+<p>But here's the best part: you're not learning this in a vacuum. Throughout this course, you'll work alongside AI tools to accelerate your modeling work. The combination of your growing expertise and AI assistance means you'll be able to create sophisticated graph models faster than ever before.</p>
+<p>Welcome to the Golden Age of Graphs. Let's build something amazing together!</p>
+<details class="question">
+<summary>Chapter 1 Review: Test Your Understanding</summary>
+<ol>
+<li>
+<p>What are the three layers of the Knowledge Triangle, and how does each layer add value?</p>
+</li>
+<li>
+<p>How does GraphRAG differ from traditional RAG, and why does this matter for complex queries?</p>
+</li>
+<li>
+<p>Why do graph databases maintain constant-time traversal performance regardless of graph size?</p>
+</li>
+<li>
+<p>Explain how PageRank demonstrates that graph structure can be more important than node content.</p>
+</li>
+</ol>
+</details>
+<h2 id="references">References</h2>
+<ol>
+<li>Angles, R., &amp; Gutierrez, C. (2008). Survey of graph database models. ACM Computing Surveys.</li>
+<li>Page, L., Brin, S., Motwani, R., &amp; Winograd, T. (1999). The PageRank citation ranking: Bringing order to the web.</li>
+<li>ISO/IEC 39075:2024. Information technology — Database languages — GQL.</li>
+<li>Robinson, I., Webber, J., &amp; Eifrem, E. (2015). Graph Databases: New Opportunities for Connected Data. O'Reilly Media.</li>
+</ol>
 
 
 
@@ -1847,13 +2723,13 @@
         
         
           
-          <a href="../02-concepts/" class="md-footer__link md-footer__link--next" aria-label="Next: Chapter 2: Graph Data Modeling Concepts">
+          <a href="../02-graph-fundamentals/" class="md-footer__link md-footer__link--next" aria-label="Next: Graph Fundamentals">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Chapter 2: Graph Data Modeling Concepts
+                Graph Fundamentals
               </div>
             </div>
             <div class="md-footer__button md-icon">
