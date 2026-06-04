@@ -2,354 +2,362 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/about/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/concepts-covered/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/contact/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/course-description/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/feedback/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/glossary/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/how-we-built-this-site/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/license/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/references/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/01-introduction/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/02-graph-fundamentals/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/03-modeling-customers/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/04-modeling-products/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/05-modeling-space/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/06-modeling-time/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/07-knowledge-graphs/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/08-modeling-language/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/09-fraud-detection/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/10-healthcare-modeling/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/11-entity-resolution/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/12-digital-twins/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/13-scene-graphs/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/14-modeling-rules/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/15-modeling-code/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/16-security-threats/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/17-process-events/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/18-learning-systems/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/19-causality/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/20-lineage-provenance/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/21-metadata-modeling/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/22-supply-chains/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/23-bitemporal/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/24-model-evolution/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/25-brain-architecture/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters/26-ai-futures/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/01-introduction/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/02-concepts/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/03-modeling-customers/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/04-modeling-products/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/05-modeling-space/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/06-modeling-time/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/07-modeling-concepts/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/08-modeling-language/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/09-modeling-fraud/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/10-modeling-healthcare/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/11-entity-resolution/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/12-digital-twins/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/13-modeling-scenes/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/14-modeling-rules/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/15-modeling-code/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/16-modeling-security-threats/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/17-modeling-processes/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/18-modeling-learning/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/19-modeling-causality/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/20-modeling-linage/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/21-metadata-modeling/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/22-modeling-supply-chains/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/23-bitemporal-modeling/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/24-advanced-topics/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/25-model-evolution/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/26-brain/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/chapters-v1/27-ai-futures/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/learning-graph/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/graph-data-modeling-course/learning-graph/book-metrics/</loc>
+         <lastmod>2026-06-04</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/graph-data-modeling-course/learning-graph/chapter-metrics/</loc>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/learning-graph/concept-list/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/learning-graph/concept-taxonomy/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/learning-graph/course-description-assessment/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/learning-graph/quality-metrics/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/learning-graph/taxonomy-distribution/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/prompts/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/prompts/01-course-description/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/prompts/02-concept-enumeration/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/prompts/03-concept-dependencies/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/prompts/04-taxonomy/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/prompts/05-classify/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/prompts/06-glossary/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/prompts/07-chapter-content-generation/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/prompts/10-generating-data-models/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/sims/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/sims/customer-graph/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/sims/customer-graph/TODO/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/sims/customer-models/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/sims/graph-viewer/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/sims/learning-graph/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/sims/templates/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
     <url>
          <loc>https://dmccreary.github.io/graph-data-modeling-course/sims/templates/TODO/</loc>
-         <lastmod>2026-03-20</lastmod>
+         <lastmod>2026-06-04</lastmod>
     </url>
 </urlset>
