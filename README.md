@@ -69,7 +69,10 @@ Visit `http://127.0.0.1:8000` to view the course materials.
 mkdocs build
 
 # Deploy to GitHub Pages (maintainers only)
-mkdocs gh-deploy
+# Deployment is automatic: pushing to `main` triggers the
+# `.github/workflows/docs.yml` Actions workflow, which runs
+# `zensical build --clean` and publishes `site/` to GitHub Pages.
+# `mkdocs gh-deploy` is no longer used.
 ```
 
 ## 🛠️ Development

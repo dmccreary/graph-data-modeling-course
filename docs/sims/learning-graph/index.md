@@ -2,8 +2,10 @@
 title: Learning Graph
 description: Interactive visualization of 150 graph data modeling concepts and their dependencies using vis-network.
 quality_score: 85
-image: /sims/learning-graph/graph-modeling.png
-og:image: /sims/learning-graph/graph-modeling.png
+image: sims/learning-graph/graph-modeling.png
+og:image: sims/learning-graph/graph-modeling.png
+social:
+  cards: false
 ---
 
 # Learning Graph

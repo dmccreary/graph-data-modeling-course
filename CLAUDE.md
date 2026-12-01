@@ -11,7 +11,9 @@ This is an educational repository containing course materials for "Graph Data Mo
 ### Site Generation
 - **Build the site**: `mkdocs build`
 - **Serve locally for development**: `mkdocs serve` (serves at http://127.0.0.1:8000)
-- **Deploy to GitHub Pages**: `mkdocs gh-deploy`
+- **Deploy to GitHub Pages**: automatic on push to `main` via the
+  `.github/workflows/docs.yml` Actions workflow (`zensical build --clean`,
+  then publish `site/`). `mkdocs gh-deploy` is no longer used.
 
 ### Utility Scripts
 - **Generate table of contents**: `cd src/gen-toc && python generate-toc.py`

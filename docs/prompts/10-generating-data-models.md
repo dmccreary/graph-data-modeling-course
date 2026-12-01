@@ -13,7 +13,7 @@ more complex.
     Nodes: Person
     Edges: KNOWS (connects Person to Person)
 
-[Social Network](../sims/templates/social-network-model.html)
+[Social Network](../sims/templates/social-network-template.html)
 
 Note that this version zooms into the person with a scale of 6.
 
@@ -28,4 +28,4 @@ Note that this version zooms into the person with a scale of 6.
 
     Please add the relationships between these nodes and give them a uppercase label and title that describes the relationships.
 
-[Customer Model](../sims/templates/customer-model.html)
+[Customer Model](../sims/templates/customer-simple-template.html)

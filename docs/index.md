@@ -1,3 +1,11 @@
+---
+title: Graph Data Modeling with AI
+description: An undergraduate college-level course on graph data modeling with AI.
+image: img/banner.png
+social:
+  cards: false
+---
+
 # Graph Data Modeling with AI
 
 ![Banner image of AI graph](./img/banner.png)

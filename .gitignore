@@ -1,3 +1,7 @@
 site
 .DS_Store
 ~$*
+# mkdocs-material `social` plugin's build cache -- regenerated on every
+# build, not source content (found accidentally committed, 35MB/143 files,
+# during the Zensical migration).
+.cache

@@ -142,11 +142,14 @@ before you push your code up to the GitHub repo.
 
 
 ```sh
-mkdoc gh-deploy
+git push
 ```
 
-This pushes everything up to the GitHub Pages site.
-Note that it does not commit your code to GitHub.
+Deployment is now automatic: pushing to `main` triggers the
+`.github/workflows/docs.yml` GitHub Actions workflow, which builds the site
+(with [Zensical](https://github.com/zensical/zensical), the Rust-based
+successor to MkDocs) and publishes it to GitHub Pages. The old
+`mkdocs gh-deploy` command is no longer used.
 
 ## Mkdocs Material Social Tags
 
