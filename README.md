@@ -3,6 +3,7 @@
 [![Website](https://img.shields.io/badge/Website-Live-brightgreen)](https://dmccreary.github.io/graph-data-modeling-course/)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 [![Built with MkDocs](https://img.shields.io/badge/Built%20with-MkDocs-blue)](https://www.mkdocs.org/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 
 An undergraduate-level course on graph data modeling that explores how graph databases complement large language models (LLMs) to create robust AI systems.
 
@@ -54,10 +55,12 @@ git clone https://github.com/dmccreary/graph-data-modeling-course.git
 cd graph-data-modeling-course
 
 # Install MkDocs and dependencies
-pip install mkdocs mkdocs-material
+pip install mkdocs mkdocs-material   # the established builder
+pip install zensical                 # the new one
 
 # Serve the site locally
 mkdocs serve
+# or: zensical serve
 ```
 
 Visit `http://127.0.0.1:8000` to view the course materials.
@@ -67,6 +70,7 @@ Visit `http://127.0.0.1:8000` to view the course materials.
 ```bash
 # Build static files
 mkdocs build
+# or: zensical build -s
 
 # Deploy to GitHub Pages (maintainers only)
 # Deployment is automatic: pushing to `main` triggers the
